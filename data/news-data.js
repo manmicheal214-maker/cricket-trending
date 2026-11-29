@@ -1,5 +1,41 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "India takes 3 wickets, New Zealand progresses to 330-8 on Day 2 of the 2nd cricket test",
+    "description": "CHRISTCHURCH, New Zealand (AP) — India took three wickets before lunch Saturday on the second day of the second cricket test but wicketkeeper Tom Blundell continued his impressive role as the leader of the New Zealand rearguard.Blundell was 80 not out at the …",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_28c8ad2c-bd6d-4021-8524-ccb8b8b9c391",
+    "image": null,
+    "publishedAt": "2026-11-28T00:21:47Z",
+    "author": null
+  },
+  {
+    "source": "Slashdot.org",
+    "title": "Record high tides batter California coast and take down part of a historic pier - The Washington Post",
+    "description": "Record high tides batter California coast and take down part of a historic pierThe Washington Post A City Fears the Loss of Its Pier After a Section Collapsed Into the SeaThe New York Times As king tides pummel California coast, leaders fear what's nextABC Ne…",
+    "url": "https://slashdot.org/firehose.pl?op=view&id=186888469",
+    "image": null,
+    "publishedAt": "2026-11-27T23:53:09Z",
+    "author": "feedfeeder"
+  },
+  {
+    "source": "Variety",
+    "title": "Farhan Akhtar, Ashutosh Gowariker and Madhur Bhandarkar Look Back at ‘Dil Chahta Hai,’ ‘Lagaan’ and ‘Chandni Bar’ at 25",
+    "description": "In 2001, three films challenged familiar conventions of Hindi-language cinema in very different ways. Farhan Akhtar’s “Dil Chahta Hai” offered a new screen language for friendship and young adulthood; Ashutosh Gowariker’s “Lagaan” turned a village cricket mat…",
+    "url": "https://variety.com/2026/film/festivals/farhan-akhtar-ashutosh-gowariker-madhur-bhandarkar-iffi-goa-1236959836/",
+    "image": "https://variety.com/wp-content/uploads/2026/11/Farhan-Ashu-Madhur.jpg",
+    "publishedAt": "2026-11-27T23:42:45Z",
+    "author": "Naman Ramachandran"
+  },
+  {
+    "source": "The Times of India",
+    "title": "India defeat Malaysia 6-2 to reach Women's Asian Champions Trophy final, to clash with China for title today",
+    "description": "India beat Malaysia 6-2 to reach Women’s Asian Champions Trophy final; China edged Japan 1-0. India face China today, chasing a record fourth title.",
+    "url": "https://timesofindia.indiatimes.com/city/bhopal/india-defeat-malaysia-6-2-to-reach-womens-asian-champions-trophy-final-to-clash-with-china-for-title-today/articleshow/136232406.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136232400/136232400.jpg",
+    "publishedAt": "2026-11-27T19:07:47Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
     "source": "The Times of India",
     "title": "Harbhajan Singh gets a garland, a toss and a taste of gully cricket in Bengaluru",
     "description": "Harbhajan Singh is all for cricket, no matter how it’s played.",
@@ -232,42 +268,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/d1cec25d827fdb540cc77e84fbf3d1c91e4d8f8960f0d4a4461f22f216b56423/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0066fa242b740f5fb6baf7812cb7af4b",
     "publishedAt": "2026-11-27T12:22:46Z",
     "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "5 titles, poor IPL 2021-23 form and Hardik Pandya fallout: Timeline of how Rohit Sharma lost and regained MI captaincy",
-    "description": "With Hardik Pandya out of the Mumbai Indians and former skipper Rohit Sharma once again the man for the job, here's a look at how the former lost the captaincy in three seasons.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a92e72f9-a2f0-4e5b-b75c-158fd561732a",
-    "image": null,
-    "publishedAt": "2026-11-27T12:20:35Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Rohit Sharma back as Mumbai Indians captain; five-time winner to lead MI in 2027",
-    "description": "Rohit Sharma returns as Mumbai Indians captain for IPL 2027, marking his second stint as the franchise's leader.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/rohit-sharma-back-as-mumbai-indians-captain-five-time-winner-to-lead-mi-in-ipl-2027/articleshow/136221868.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136222002/136222002.jpg",
-    "publishedAt": "2026-11-27T12:19:30Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Jamie Overton tears through Australia as England claim emphatic win in third T20",
-    "description": "Overton starred as England dismissed the hosts for 108 in less than 17 overs",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_248dd9f5-06a4-4eed-803b-c30828d369a7",
-    "image": null,
-    "publishedAt": "2026-11-27T12:13:47Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "Overton tears through Australia in rain-hit T20 as England seize series lead",
-    "description": "BRISBANE, Australia, Nov 27 : England all-rounder Jamie Overton claimed a maiden international five-wicket haul as the tourists beat Australia by seven wickets under the DLS method in a rain-hit match at the Gabba on Friday to move 2-1 ahead in the five-match…",
-    "url": "https://www.channelnewsasia.com/sport/overton-tears-through-australia-in-rain-hit-t20-england-seize-series-lead-6587646",
-    "image": "https://dam.mediacorp.sg/image/upload/s--J91WswX8--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/one-cms/images/2021-06/sport.png?itok=tWViTKI2",
-    "publishedAt": "2026-11-27T12:02:42Z",
-    "author": null
   }
 ]
 ;
