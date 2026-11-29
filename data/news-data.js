@@ -1,5 +1,131 @@
 window.cricketNews = [
   {
+    "source": "101 Great Goals",
+    "title": "Manchester United 0-4 Brentford: Report, result, goals as Bees batter Red Devils",
+    "description": "Callum Wilson's first-half double helped Brentford earn their first Premier League away win of the season and first at Old Trafford since 1937.",
+    "url": "https://www.101greatgoals.com/football/premier-league/manchester-united-brentford-report-result-goals-mauricio-pochettino/",
+    "image": "https://www.101greatgoals.com/wp-content/uploads/2026/11/3FM4E17-2.jpg",
+    "publishedAt": "2026-11-28T17:05:16Z",
+    "author": "Ben Miller"
+  },
+  {
+    "source": "The Times of India",
+    "title": "BCCI U-19 Cooch Behar Trophy: Captain Kushagra Ojha’s unbeaten century, fine bowling by Anil Dara and Prakhar Sharma put Rajasthan in driver’s seat against Himachal",
+    "description": "BCCI U-19 Cooch Behar Trophy: Captain Kushagra Ojha’s unbeaten century, fine bowling by Anil Dara and Prakhar Sharma put Rajasthan in driver’s seat against Himachal",
+    "url": "https://timesofindia.indiatimes.com/city/jaipur/bcci-u-19-cooch-behar-trophy-captain-kushagra-ojhas-unbeaten-century-fine-bowling-by-anil-dara-and-prakhar-sharma-put-rajasthan-in-drivers-seat-against-himachal/articleshow/136251299.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136251296/136251296.jpg",
+    "publishedAt": "2026-11-28T16:24:34Z",
+    "author": "Suhas Nayse"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Mushfiqur Rahim to retire from Test cricket after England series opener in February",
+    "description": "Mushfiqur Rahim, the legendary stalwart of Bangladesh's cricket, is set to bow out of Test matches after the upcoming series against England next February. Since his 2005 debut, he has etched his name in the annals of cricket history with over 7,000 runs and …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mushfiqur-rahim-to-retire-from-test-cricket-after-england-series-opener-in-february/articleshow/136249883.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136249940/136249940.jpg",
+    "publishedAt": "2026-11-28T15:01:54Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Former Bangladesh captain Mushfiqur Rahim to retire in February",
+    "description": "Mushfiqur Rahim, the former captain of Bangladesh, will retire after the upcoming Test match against England. He has retired from ODI and T20I formats earlier in his career. Rahim has played 108 Tests, scoring over 7,000 runs, becoming Bangladesh's highest ru…",
+    "url": "https://m.economictimes.com/news/sports/cricket/former-bangladesh-captain-mushfiqur-rahim-to-retire-in-february/articleshow/136249922.cms",
+    "image": "https://img.etimg.com/thumb/msid-136249935,resizemode-4,width-1200,height-900,imgsize-41116,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-11-28T14:59:39Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Dealcatcher.com",
+    "title": "Amazon - Finequin IPL Hair Removal Device $39.99",
+    "description": "No special codes or coupons are required. Get this IPL hair removal device while supplies last.",
+    "url": "https://www.dealcatcher.com/deals/health-beauty/personal-care/finequin-ipl-hair-removal-device-482872",
+    "image": "https://www.dealcatcher.com/__og-image__/image/deals/health-beauty/personal-care/finequin-ipl-hair-removal-device-482872/og.png?_query=%7B%22utm_source%22:%22rss%22%7D",
+    "publishedAt": "2026-11-28T13:47:59Z",
+    "author": null
+  },
+  {
+    "source": "Sky Sports",
+    "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
+    "description": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson; <strong>watch Chelsea vs Crystal Palace on Sky Sports Cricket from 7pm on Wednesday; ki…",
+    "url": "https://www.skysports.com/football/news/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
+    "image": "https://e0.365dm.com/26/11/2048x1152/skysports-merson-says-premier-league_7414330.jpg?20261123112357",
+    "publishedAt": "2026-11-28T13:31:00Z",
+    "author": "Paul Merson"
+  },
+  {
+    "source": "CNA",
+    "title": "Bangladesh's Mushfiqur to retire from tests in 2027",
+    "description": "Nov 28 : Bangladesh batter Mushfiqur Rahim will retire from test cricket after the first test against England in Mirpur in February, Bangladesh Cricket Board President Tamim Iqbal said on Saturday.That will end an international career spanning more than 21 ye…",
+    "url": "https://www.channelnewsasia.com/sport/bangladeshs-mushfiqur-retire-tests-in-2027-6589526",
+    "image": "https://dam.mediacorp.sg/image/upload/s--uOyW_n_8--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T132447Z_1_LYNXMPEMAR099_RTROPTP_3_CRICKET-CHAMPIONSTROPHY-NZL-BAN.JPG?itok=2rggGBT9",
+    "publishedAt": "2026-11-28T13:24:47Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Never seen talent like this': Cook wants Sooryavanshi to take Test cricket by storm",
+    "description": "Alastair Cook heaped praise on the talented Indian cricketer Vaibhav Sooryavanshi, lauding his impressive power-hitting and unwavering consistency. Cook believes Sooryavanshi possesses the potential to inspire future cricket generations with his all-format pr…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/never-seen-talent-like-this-alastair-cook-wants-vaibhav-sooryavanshi-to-take-test-cricket-by-storm/articleshow/136247815.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136247858/136247858.jpg",
+    "publishedAt": "2026-11-28T13:09:59Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "Khabarhub.com",
+    "title": "Govt aims to prepare Gautam Buddha Cricket Stadium for NPL",
+    "description": "CHITWAN: The government has directed the concerned authorities to upgrade the Gautam Buddha International Cricket Stadium in Chitwan with the aim of making it ready to host matches of the fourth edition of the Nepal Premier League (NPL). Minister for Physical…",
+    "url": "https://english.khabarhub.com/2026/28/577396/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/Gautam-Buddha-International-Cricket-Stadium.jpg",
+    "publishedAt": "2026-11-28T12:56:56Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+    "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-11-28T12:56:53Z",
+    "author": "Heba Habib"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "India squad for Sri Lanka ODI and T20I series 2026: Full team lists for IND vs SL white-ball series",
+    "description": "With India's tour of New Zealand coming to an end soon, Sri Lanka remains India's last assignment for the 2026 calendar. Here's a look at the probable squads for the upcoming white-ball series.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_02408a58-ecb1-47d3-a578-f12b2842dc6c",
+    "image": null,
+    "publishedAt": "2026-11-28T11:43:32Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Kevin Pietersen turns Phulerawasi ahead of 'Panchayat Season 5’ premiere, former England cricketer sips Bhutkun ki chai in new video",
+    "description": "Ahead of 'Panchayat Season 5', which premieres on Prime Video on December 3, Kevin Pietersen embraces Phulera life in a new video, wearing a gamcha and sipping Bhutkun ki chai. He says, \"there's no place in the world quite like Phulera!\" The season stars Jite…",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kevin-pietersen-turns-phulerawasi-ahead-of-panchayat-season-5-premiere-former-england-cricketer-sips-bhutkun-ki-chai-in-new-video/articleshow/136244926.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136244943/136244943.jpg",
+    "publishedAt": "2026-11-28T11:01:38Z",
+    "author": "TOI Entertainment Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Best option': Why Pathan and Chopra see Rinku Singh as the right choice to lead KKR",
+    "description": "As the IPL auction approaches, Kolkata Knight Riders are focused on filling the captaincy void left by Ajinkya Rahane. Irfan Pathan and Aakash Chopra have identified Rinku Singh as a top contender for the leadership position, with Chopra also suggesting Sunil…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/best-option-why-irfan-pathan-and-aakash-chopra-see-rinku-singh-as-the-right-choice-to-lead-kkr/articleshow/136244567.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136244639/136244639.jpg",
+    "publishedAt": "2026-11-28T10:46:38Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Rohit Sharma shares how fatherhood taught him to control his anger",
+    "description": "Cricketer Rohit Sharma reflected on how becoming a father has taught him to manage his anger, before recalling a heartfelt interaction with a fan during an India-New Zealand match at Delhi's Arun Jaitley Stadium on Family Full House.",
+    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/rohit-sharma-shares-how-fatherhood-taught-him-to-control-his-anger/articleshow/136243416.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136243443/136243443.jpg",
+    "publishedAt": "2026-11-28T09:40:50Z",
+    "author": "IANS"
+  },
+  {
     "source": "Economictimes.com",
     "title": "\"My honest thought was that I was not prepared for it right now\": Rohit Sharma on initial hesitation before re-apppointment as MI captain",
     "description": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 after three seasons away from the role, saying he initially hesitated before accepting the challenge of rebuilding a side that has struggled for consistency since its 2020 title. The five-time IP…",
@@ -88,141 +214,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236195/136236195.jpg",
     "publishedAt": "2026-11-28T01:03:04Z",
     "author": "Nitin Naik"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Nathan Lyon is out as Australia's top-choice spin bowler after 13 years",
-    "description": "MELBOURNE, Australia (AP) — Nathan Lyon’s 13-year reign as Australia’s first-choice spinner ended Saturday when the 39-year-old veteran was dropped for the four-test cricket series against New Zealand.Selectors announced a 13-man squad with spinner Corey Rocc…",
-    "url": "https://sports.yahoo.com/cricket/articles/nathan-lyon-australias-top-choice-002849753.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/337efe0d1a339deb421cfa98ef6eaf445af20c1ee4eb8dbb7048334143fa77fb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F39bf2a70a7fc7ef7b427a7eb44372974.jpg",
-    "publishedAt": "2026-11-28T00:28:49Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "CNA",
-    "title": "New Zealand 330 for eight at lunch in second test v India",
-    "description": "Nov 28 : New Zealand were 330 for eight in the first innings at lunch on day two of the second test against India in Christchurch on Saturday, with wicketkeeper Tom Blundell on 80 not out and tailender Matt Henry on five not out. • India took three wickets in…",
-    "url": "https://www.channelnewsasia.com/sport/new-zealand-330-eight-lunch-in-second-test-v-india-6588861",
-    "image": "https://dam.mediacorp.sg/image/upload/s--z8840cBY--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T003050Z_1_LYNXNPEMAR00U_RTROPTP_3_CRICKET-TEST-ENG-NZL.JPG?itok=6zAYii2Z",
-    "publishedAt": "2026-11-28T00:25:55Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "India takes 3 wickets, New Zealand progresses to 330-8 on Day 2 of the 2nd cricket test",
-    "description": "CHRISTCHURCH, New Zealand (AP) — India took three wickets before lunch Saturday on the second day of the second cricket test but wicketkeeper Tom Blundell continued his impressive role as the leader of the New Zealand rearguard.Blundell was 80 not out at the …",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_28c8ad2c-bd6d-4021-8524-ccb8b8b9c391",
-    "image": null,
-    "publishedAt": "2026-11-28T00:21:47Z",
-    "author": null
-  },
-  {
-    "source": "Slashdot.org",
-    "title": "Record high tides batter California coast and take down part of a historic pier - The Washington Post",
-    "description": "Record high tides batter California coast and take down part of a historic pierThe Washington Post A City Fears the Loss of Its Pier After a Section Collapsed Into the SeaThe New York Times As king tides pummel California coast, leaders fear what's nextABC Ne…",
-    "url": "https://slashdot.org/firehose.pl?op=view&id=186888469",
-    "image": null,
-    "publishedAt": "2026-11-27T23:53:09Z",
-    "author": "feedfeeder"
-  },
-  {
-    "source": "Variety",
-    "title": "Farhan Akhtar, Ashutosh Gowariker and Madhur Bhandarkar Look Back at ‘Dil Chahta Hai,’ ‘Lagaan’ and ‘Chandni Bar’ at 25",
-    "description": "In 2001, three films challenged familiar conventions of Hindi-language cinema in very different ways. Farhan Akhtar’s “Dil Chahta Hai” offered a new screen language for friendship and young adulthood; Ashutosh Gowariker’s “Lagaan” turned a village cricket mat…",
-    "url": "https://variety.com/2026/film/festivals/farhan-akhtar-ashutosh-gowariker-madhur-bhandarkar-iffi-goa-1236959836/",
-    "image": "https://variety.com/wp-content/uploads/2026/11/Farhan-Ashu-Madhur.jpg",
-    "publishedAt": "2026-11-27T23:42:45Z",
-    "author": "Naman Ramachandran"
-  },
-  {
-    "source": "The Times of India",
-    "title": "India defeat Malaysia 6-2 to reach Women's Asian Champions Trophy final, to clash with China for title today",
-    "description": "India beat Malaysia 6-2 to reach Women’s Asian Champions Trophy final; China edged Japan 1-0. India face China today, chasing a record fourth title.",
-    "url": "https://timesofindia.indiatimes.com/city/bhopal/india-defeat-malaysia-6-2-to-reach-womens-asian-champions-trophy-final-to-clash-with-china-for-title-today/articleshow/136232406.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136232400/136232400.jpg",
-    "publishedAt": "2026-11-27T19:07:47Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Harbhajan Singh gets a garland, a toss and a taste of gully cricket in Bengaluru",
-    "description": "Harbhajan Singh is all for cricket, no matter how it’s played.",
-    "url": "https://timesofindia.indiatimes.com/city/bengaluru/harbhajan-singh-gets-a-garland-a-toss-and-a-taste-of-gully-cricket-in-bengaluru/articleshow/136231298.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136231269/136231269.jpg",
-    "publishedAt": "2026-11-27T18:30:00Z",
-    "author": "Karthikeyan S"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Harbhajan Singh gets a garland, a toss and a taste of gully cricket in Bengaluru",
-    "description": "Harbhajan Singh gets a garland, a toss and a taste of gully cricket in Bengaluru",
-    "url": "https://timesofindia.indiatimes.com/entertainment/events/bangalore/harbhajan-singh-gets-a-garland-a-toss-and-a-taste-of-gully-cricket-in-bengaluru/articleshow/136231159.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136231269/136231269.jpg",
-    "publishedAt": "2026-11-27T18:14:25Z",
-    "author": "Karthikeyan S"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "RCB's Krunal Pandya wins ‘Sporting Excellence’ honour: Meet the other GQ India Men of the Year awardees",
-    "description": "RCB's Krunal Pandya continues to turn 2026 into his year as after his IPL win earlier this year, the all-rounder has now been chosen for the Sporting Excellence honour by GQ,",
-    "url": "https://www.cricketnews.com/en/cricket/news/rcb-krunal-pandya-wins-sporting-excellence-gq-india-men-year-award/6192ab5a7f0904e1cd72a53f",
-    "image": "https://s.yimg.com/lo/mysterio/api/b7b7ef3067feb6a5c5b410d1155a66b22f34d7fabbdad31828ec3304db94e582/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0c69e29df52c3046071d05a618eff46d",
-    "publishedAt": "2026-11-27T18:00:01Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Rohit Sharma back as Mumbai Indians captain; five-time winner to lead MI in IPL 2027",
-    "description": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 following Hardik Pandya's trade to Punjab Kings. The five-time IPL-winning skipper, who was replaced by Hardik ahead of the 2024 season, returns to the leadership role after three seasons. Rohit,…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5910b8da-8fab-4aeb-871e-15a04cacfd39",
-    "image": null,
-    "publishedAt": "2026-11-27T17:49:00Z",
-    "author": null
-  },
-  {
-    "source": "Pypi.org",
-    "title": "python-lcms2 0.4.4",
-    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
-    "url": "https://pypi.org/project/python-lcms2/0.4.4/",
-    "image": null,
-    "publishedAt": "2026-11-27T17:46:24Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Why India’s captain wants saliva back in cricket",
-    "description": "India captain Shubman Gill wants cricket’s Covid-era saliva ban relaxed after a five-day Test in Wellington.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/why-indias-captain-wants-saliva-back-in-cricket",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795801189.jpg?resize=1920%2C1080&quality=80",
-    "publishedAt": "2026-11-27T17:39:57Z",
-    "author": null
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Graham Thorpe's widow sues NHS Trust over 'failings' in care of legendary England cricketer before he took his own life aged 55",
-    "description": "The widow of former England cricketer Graham Thorpe is suing an NHS Trust after an inquest identified 'failings' and 'shortcomings' in his mental health care before he took his own life.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16327237/Graham-Thorpes-widow-sues-NHS-Trust-failings-care-England-cricketer-suicide.html",
-    "image": "https://i.dailymail.com/1s/2026/11/27/17/112770033-0-image-m-85_1795800476655.jpg",
-    "publishedAt": "2026-11-27T17:31:35Z",
-    "author": "Ben Willcocks"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Deepika scores twice as India outclass Malaysia to enter Women's Asian Champions Trophy final",
-    "description": "India showcased their prowess in the Women's Asian Champions Trophy semifinals, triumphing over Malaysia with a 6-2 scoreline. Their penalty corner execution was exceptional, netting five goals from set pieces. Deepika was a standout player, scoring twice, wh…",
-    "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/deepika-scores-twice-as-india-outclass-malaysia-to-enter-womens-asian-champions-trophy-final/articleshow/136228025.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136228246/136228246.jpg",
-    "publishedAt": "2026-11-27T16:28:44Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "From one Patna boy to another, Ishan has a prayer for Vaibhav in Deoghar",
-    "description": "Ishan Kishan visits Deoghar’s Baba Baidyanath Dham, prays for fellow Patna cricketer Vaibhav Sooryavanshi’s success and world records.",
-    "url": "https://timesofindia.indiatimes.com/city/ranchi/from-one-patna-boy-to-another-ishan-has-a-prayer-for-vaibhav-in-deoghar/articleshow/136227988.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136227983/136227983.jpg",
-    "publishedAt": "2026-11-27T16:16:02Z",
-    "author": "Rajesh Kumar Pandey"
   }
 ]
 ;
