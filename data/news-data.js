@@ -1,5 +1,113 @@
 window.cricketNews = [
   {
+    "source": "Economictimes.com",
+    "title": "\"My honest thought was that I was not prepared for it right now\": Rohit Sharma on initial hesitation before re-apppointment as MI captain",
+    "description": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 after three seasons away from the role, saying he initially hesitated before accepting the challenge of rebuilding a side that has struggled for consistency since its 2020 title. The five-time IP…",
+    "url": "https://m.economictimes.com/news/sports/cricket/my-honest-thought-was-that-i-was-not-prepared-for-it-right-now-rohit-sharma-on-initial-hesitation-before-re-apppointment-as-mi-captain/articleshow/136241338.cms",
+    "image": "https://img.etimg.com/thumb/msid-136241337,resizemode-4,width-1200,height-900,imgsize-351897,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-11-28T07:24:35Z",
+    "author": "ANI"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'I am not prepared': Rohit Sharma reveals how he agreed to return as Mumbai Indians captain",
+    "description": "The five-time IPL-winning captain Rohit Sharma says he initially felt he was not prepared to take charge again, but a sense of responsibility towards the team he had built over 10 years made him accept the challenge. Rohit, who became Mumbai captain in 2013, …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/i-am-not-prepared-rohit-sharma-reveals-how-he-agreed-to-return-as-mumbai-indians-captain/articleshow/136240971.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136241313/136241313.jpg",
+    "publishedAt": "2026-11-28T07:20:07Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Felt this team needed direction' - Rohit Sharma opens up on why he returned as MI captain for IPL 2027",
+    "description": "Rohit Sharma revealed he initially felt unprepared when Akash Ambani called, before deciding Mumbai Indians \"needed a direction\" ahead of IPL 2027.",
+    "url": "https://www.cricketnews.com/en/cricket/news/rohit-sharma-opens-why-he-returned-mi-captain-ipl-2027/9f767560810609733306792a",
+    "image": "https://s.yimg.com/lo/mysterio/api/351fd2356894e0ada1d9b98f81ee1b5f10c1665b7732d5ce3a507a7125fec566/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5c8438cf8c3b6a509f34bcb280f1a9d3",
+    "publishedAt": "2026-11-28T06:32:19Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Pro Football Network",
+    "title": "‘Certainly a Way to Do It,’ ‘Probably Some Strategy Behind It’ — 2-Time Pro Bowler Theorizes on Real Reason for Aaron Rodgers’ ‘Wild’ Mike McCarthy Rant",
+    "description": "Aaron Rodgers’ fallout with Mike McCarthy ended with the quarterback out of Pittsburgh less than 24 hours after he publicly aired his grievances on “The Pat McAfee Show. ” Former Minnesota Vikings running back Robert Smith suspects it may not have been accide…",
+    "url": "https://www.profootballnetwork.com/robert-smith-aaron-rodgers-mccarthy-theory/",
+    "image": "https://s.yimg.com/lo/mysterio/api/31dd683cbc620f519487e639c3ec1a4866db992b40cc4c714807294c9a560653/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F3a97caef9c148f42f9a153f9026fecfa.jpg",
+    "publishedAt": "2026-11-28T06:06:45Z",
+    "author": "Saino Zachariah"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'He has seen the best days, worst days': Rohit Sharma explains why Kieron Pollard is the right man for Mumbai Indians",
+    "description": "Kieron Pollard, who has been associated with MI for several years, will take over as head coach after serving as the team's batting coach. Rohit, who is set to lead Mumbai Indians again in IPL 2027, feels Pollard's long association with the franchise makes hi…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/he-has-seen-the-best-days-worst-days-rohit-sharma-explains-why-kieron-pollard-is-the-right-man-for-mumbai-indians/articleshow/136239650.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136239707/136239707.jpg",
+    "publishedAt": "2026-11-28T05:49:34Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Jasprit Bumrah overlooked for MI captaincy, reportedly rejects Rohit Sharma's deputy role: Is his future with MI in doubt?",
+    "description": "Jasprit Bumrah reportedly turned down Mumbai Indians' vice-captaincy offer under Rohit Sharma for IPL 2027, raising questions over his long-term MI future.",
+    "url": "https://www.cricketnews.com/en/cricket/news/jasprit-bumrah-mi-captaincy-rejects-rohit-sharma-deputy-role/3a5855b796bfa6b978581f00",
+    "image": "https://s.yimg.com/lo/mysterio/api/c1d4f0e1a20d6c9822fcc04482d077a1c39ea3e543fd8006c0630c92bfc1710d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5d55e9aa959162a8a0c5e9abfd186d50_up.jpg",
+    "publishedAt": "2026-11-28T03:25:07Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "CNA",
+    "title": "O'Rourke returns to New Zealand squad for test tour of Australia",
+    "description": "Nov 28 : Fast bowler Will O'Rourke has returned to New Zealand's test squad for the four-match tour of Australia after missing the ongoing series against India as part of workload management.• Selectors pick Matt Fisher and Michael Rae as reserve quicks in th…",
+    "url": "https://www.channelnewsasia.com/sport/orourke-returns-new-zealand-squad-test-tour-australia-6589006",
+    "image": "https://dam.mediacorp.sg/image/upload/s--iZnMDP5e--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T025256Z_1_LYNXNPEMAR02E_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=CxA6l16X",
+    "publishedAt": "2026-11-28T02:52:56Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Yashasvi Jaiswal overtakes Virat Kohli for unwanted WTC record",
+    "description": "Yashasvi Jaiswal faced a disappointing dismissal, falling for a six-ball duck against New Zealand in Christchurch. This dismissal made him the Indian batter with the most ducks in World Test Championship history. Previously, Jaiswal had scored an impressive 8…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/yashasvi-jaiswal-overtakes-virat-kohli-for-unwanted-wtc-record-after-christchurch-duck/articleshow/136236676.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236707/136236707.jpg",
+    "publishedAt": "2026-11-28T02:38:19Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Leader Brother Mentor': Suryakumar Yadav's special message as Rohit Sharma returns as MI captain",
+    "description": "Suryakumar Yadav welcomed Rohit Sharma's return as captain of Mumbai Indians ahead of IPL 2027. He shared his excitement on social media with heartfelt messages and blue heart emojis. Rohit replaces Hardik Pandya after three seasons as captain, leading to spe…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/leader-brother-mentor-suryakumar-yadavs-special-message-as-rohit-sharma-returns-as-mi-captain/articleshow/136236233.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236240/136236240.jpg",
+    "publishedAt": "2026-11-28T01:19:37Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Times of India",
+    "title": "IND vs NZ 2nd Test: Akash Deep triggers New Zealand collapse, but Tom Blundell leads fightback against India",
+    "description": "Wicketkeeper-batter Tom Blundell was instrumental in that recovery, scoring an unbeaten 53 and featuring in two key partnerships — a 74-run stand with Daryl Mitchell (31) for the fifth wicket and an unbroken 62-run association with Glenn Phillips (36*).",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/ind-vs-nz-2nd-test-akash-deep-triggers-new-zealand-collapse-but-tom-blundell-leads-fightback-against-india/articleshow/136236182.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236195/136236195.jpg",
+    "publishedAt": "2026-11-28T01:03:04Z",
+    "author": "Nitin Naik"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Nathan Lyon is out as Australia's top-choice spin bowler after 13 years",
+    "description": "MELBOURNE, Australia (AP) — Nathan Lyon’s 13-year reign as Australia’s first-choice spinner ended Saturday when the 39-year-old veteran was dropped for the four-test cricket series against New Zealand.Selectors announced a 13-man squad with spinner Corey Rocc…",
+    "url": "https://sports.yahoo.com/cricket/articles/nathan-lyon-australias-top-choice-002849753.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/337efe0d1a339deb421cfa98ef6eaf445af20c1ee4eb8dbb7048334143fa77fb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F39bf2a70a7fc7ef7b427a7eb44372974.jpg",
+    "publishedAt": "2026-11-28T00:28:49Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "CNA",
+    "title": "New Zealand 330 for eight at lunch in second test v India",
+    "description": "Nov 28 : New Zealand were 330 for eight in the first innings at lunch on day two of the second test against India in Christchurch on Saturday, with wicketkeeper Tom Blundell on 80 not out and tailender Matt Henry on five not out. • India took three wickets in…",
+    "url": "https://www.channelnewsasia.com/sport/new-zealand-330-eight-lunch-in-second-test-v-india-6588861",
+    "image": "https://dam.mediacorp.sg/image/upload/s--z8840cBY--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T003050Z_1_LYNXNPEMAR00U_RTROPTP_3_CRICKET-TEST-ENG-NZL.JPG?itok=6zAYii2Z",
+    "publishedAt": "2026-11-28T00:25:55Z",
+    "author": null
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "India takes 3 wickets, New Zealand progresses to 330-8 on Day 2 of the 2nd cricket test",
     "description": "CHRISTCHURCH, New Zealand (AP) — India took three wickets before lunch Saturday on the second day of the second cricket test but wicketkeeper Tom Blundell continued his impressive role as the leader of the New Zealand rearguard.Blundell was 80 not out at the …",
@@ -115,159 +223,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136227983/136227983.jpg",
     "publishedAt": "2026-11-27T16:16:02Z",
     "author": "Rajesh Kumar Pandey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'He will win games single-handedly': Ex-cricketer backs Vaibhav Sooryavanshi for 2027 ODI World Cup",
-    "description": "Kris Srikkanth emphasized the potential of teenage cricketer Vaibhav Sooryavanshi for international formats. He urged the Indian team management to include Sooryavanshi in upcoming ODI series against Sri Lanka. Srikkanth believes that Sooryavanshi should be p…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/he-will-win-games-single-handedly-ex-cricketer-backs-vaibhav-sooryavanshi-for-2027-odi-world-cup/articleshow/136226740.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136227088/136227088.jpg",
-    "publishedAt": "2026-11-27T15:33:06Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "‘He didn't talk to me for a week’: Babar Azam's reaction after being confronted for batting slowly revealed by ex-PAK coach",
-    "description": "Former Pakistani coach Mickey Arthur reveals Babar Azam's reaction after he confronted the Pakistani batter for taking too much time to reach his hundred before the 2019 World Cup.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_855eb241-130c-48f5-ab47-752d589117fb",
-    "image": null,
-    "publishedAt": "2026-11-27T15:12:07Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Ball-tampering: Five memorable cricketing controversies from Atherton to Du Plessis",
-    "description": "As Australia's use of sandpaper to alter the ball in 2018 dominates the cricket headlines, BBC Sport looks at other ball-tampering incidents.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cmjeqy454zwdo",
-    "image": "https://s.yimg.com/lo/mysterio/api/5e5b249279e91695d2e41bdb006de7f6b2c61fd9ade6c02955cc693db670640a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F80736b0caa2bd7a6208f53c4daeb9ec1.jpg",
-    "publishedAt": "2026-11-27T14:37:35Z",
-    "author": "BBC"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Cricket-'Stan Stan' the man for Christchurch amateurs as Pant stars with incognito innings",
-    "description": "(Corrects paragraph 9 to reflect that Open House Swingers won the match by 12 runs, after organisers updated the result on their website.",
-    "url": "https://sports.yahoo.com/cricket/articles/cricket-stan-stan-man-christchurch-142005998.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-    "publishedAt": "2026-11-27T14:20:05Z",
-    "author": "Reuters"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "‘Rohit Sharma is also a great captain’: CSK CEO opens up on MS Dhoni and relationship with IPL rivals Mumbai Indians",
-    "description": "CSK CEO Kasi Viswanathan discussed MS Dhoni and Rohit Sharma's relationship, revealing how CSK and MI maintain friendships despite their IPL rivalry.",
-    "url": "https://www.cricketnews.com/en/cricket/news/rohit-sharma-great-captain-csk-ceo-ms-dhoni-relationship-mumbai/151297968240286869810ec7",
-    "image": "https://s.yimg.com/lo/mysterio/api/4efac1663b475a0e669fa0a6939e8ef11825592de2bb64642f0096edc15a59c5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F45d9fdbfaec469ca6f188ae611eeb05a",
-    "publishedAt": "2026-11-27T14:20:02Z",
-    "author": "Saino Zachariah"
-  },
-  {
-    "source": "BBC News",
-    "title": "CA may not like sandpaper forum findings - Vaughan",
-    "description": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan.",
-    "url": "https://www.bbc.com/sport/cricket/articles/c5pv903jvy2po",
-    "image": "https://s.yimg.com/lo/mysterio/api/816c7808d2a819224d34e42ba2737d4f4e62e71591e6b9d0011500e0f6eb5564/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F6ba58e14dee14cf6352a289ab527dd44.jpg",
-    "publishedAt": "2026-11-27T14:19:47Z",
-    "author": "Stephan Shemilt"
-  },
-  {
-    "source": "BBC News",
-    "title": "Ball-tampering: Five memorable cricketing controversies from Atherton to Du Plessis",
-    "description": "As Australia's use of sandpaper to alter the ball in 2018 dominates the cricket headlines, BBC Sport looks at other ball-tampering incidents.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmjeqy454zwdo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/58a0/live/2c597420-ea71-11f1-a828-d384c0290f6b.jpg",
-    "publishedAt": "2026-11-27T14:16:58Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Cricket Australia may not like sandpaper forum findings - Vaughan",
-    "description": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/abf3/live/e7861ae0-ea68-11f1-a828-d384c0290f6b.jpg",
-    "publishedAt": "2026-11-27T14:05:57Z",
-    "author": "Stephan Shemilt"
-  },
-  {
-    "source": "CNA",
-    "title": "Rohit Sharma to captain Mumbai in 2027 IPL",
-    "description": "Nov 27 : Rohit Sharma will captain Mumbai Indians in the 2027 Indian Premier League season after the five-times champions traded former skipper Hardik Pandya to Punjab Kings, the franchise said on Friday.Sharma last captained Mumbai in 2023, when they reached…",
-    "url": "https://www.channelnewsasia.com/sport/rohit-sharma-captain-mumbai-in-2027-ipl-6587851",
-    "image": "https://dam.mediacorp.sg/image/upload/s--Lk3GXpnr--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-27T133043Z_1_LYNXNPEMAQ14L_RTROPTP_3_CRICKET-IPL-KKR-MI.JPG?itok=ZvfUJfxU",
-    "publishedAt": "2026-11-27T13:30:43Z",
-    "author": null
-  },
-  {
-    "source": "DW (English)",
-    "title": "Duterte's ICC trial: What is at stake for the Philippines?",
-    "description": "Former Philippine President Rodrigo Duterte faces trial in The Hague over his deadly war on drugs. The proceedings could also determine the political fortunes of one of the Philippines' most powerful dynasties.",
-    "url": "https://www.dw.com/en/dutertes-icc-trial-what-is-at-stake-for-the-philippines/a-80075657",
-    "image": "https://static.dw.com/image/79602176_804.jpg",
-    "publishedAt": "2026-11-27T13:23:00Z",
-    "author": "David Hutt"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "England’s Overton takes 5-12 as Australia bowled out for record low in T20",
-    "description": "Australia are bowled out for 108 as Jamie Overton claims career-best figures in England's seven-wicket win in Brisbane.",
-    "url": "https://www.aljazeera.com/sports/2026/11/27/englands-overton-takes-5-12-as-australia-bowled-out-for-record-low-in-t20",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T112619Z_29236000_RC29WOA685BJ_RTRMADP_3_CRICKET-T20-AUS-ENGI-1795782605.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-11-27T13:06:54Z",
-    "author": "AFP"
-  },
-  {
-    "source": "The Times of India",
-    "title": "From Sachin Tendulkar to Rohit Sharma: All 10 Mumbai Indians captains and their records",
-    "description": "After the trade of Hardik Pandya to Punjab Kings, Rohit Sharma is back as captain of the Mumbai Indians for the team's 20th IPL season. Since its launch in 2008, the franchise has cycled through ten captains. Rohit has achieved remarkable success, leading the…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/from-sachin-tendulkar-to-rohit-sharma-all-10-mumbai-indians-captains-and-their-records/articleshow/136219814.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136223365/136223365.jpg",
-    "publishedAt": "2026-11-27T13:06:36Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Returning to bring the glory': Fans rejoice as MI aim for sixth IPL title with Rohit Sharma back as captain after 1078 days",
-    "description": "With Rohit Sharma announced to be reinstated as the skipper by the Mumbai Indians, it didn't take long for MI fans to go absolutely wild as they see this as what will bring the sixth IPL trophy to the side.",
-    "url": "https://www.cricketnews.com/en/ipl/news/returning-bring-glory-fans-rejoice-mi-aim-sixth-ipl-title-rohit-sharma-back-captain-after-1078-days/4a0a935491a27e4bfb82954b",
-    "image": "https://s.yimg.com/lo/mysterio/api/9c6f4f4d9e992c93dc018b8648f27e1e3bdfcf68cebcad3a629e131f9ad6a641/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F7ccf4ec78bb568dfe0fc32770ee016ea_up.jpg",
-    "publishedAt": "2026-11-27T13:01:44Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Business Standard",
-    "title": "IPL 2027: Rohit Sharma returns as MI's captain after Pandya's departure",
-    "description": "Mumbai Indians reappoint Rohit Sharma as captain for IPL 2027 after Hardik Pandya's trade to Punjab Kings. Check Rohit's MI captaincy stats and team record.",
-    "url": "https://www.business-standard.com/sports/business/ipl-2027-rohit-sharma-returns-mumbai-indians-captain-hardik-pandya-exit-126112701025_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/27/full/1795783625-6824.jpg",
-    "publishedAt": "2026-11-27T12:51:53Z",
-    "author": "Anish Kumar"
-  },
-  {
-    "source": "DW (English)",
-    "title": "Philippines: VP Duterte says father's ICC case 'not a fair trial'",
-    "description": "Sara Duterte has said the ICC will not give her father a fair trial and that the Hague-based court wants to \"make a statement.\" Duterte alleges the case against her father is politically motivated. The Vice President of the Philippines, Sara Duterte, criticiz…",
-    "url": "https://www.dw.com/en/philippines-vp-duterte-says-fathers-icc-case-not-a-fair-trial/a-80074359",
-    "image": "https://static.dw.com/image/80075315_804.jpg",
-    "publishedAt": "2026-11-27T12:51:00Z",
-    "author": "Jenipher Camino Gonzalez"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "England batter Australia in Brisbane: Jamie Overton's career-best haul delivers a shellacking of the highest order at the Gabba against abysmal Aussies",
-    "description": "LAWRENCE BOOTH AT THE GABBA: After the cakewalk in Carrara, the battering in Brisbane. Two thrashings of Australia in four days? England fans could get used to this.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16326721/England-batter-Australia-Brisbane-Jamie-Overtons-career-best-haul-delivers-shellacking-highest-order-Gabba-against-abysmal-Aussies.html",
-    "image": "https://i.dailymail.com/1s/2026/11/27/12/112762631-0-image-m-29_1795783213355.jpg",
-    "publishedAt": "2026-11-27T12:44:48Z",
-    "author": "Lawrence Booth"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "New MI captain: Rohit Sharma appointed as Mumbai Indians skipper replacing Hardik Pandya ahead of IPL 2027",
-    "description": "The 2027 IPL season marks the return of Rohit Sharma as the Mumbai Indians skipper after three seasons under the captaincy of Hardik Pandya.",
-    "url": "https://www.cricketnews.com/en/cricket/news/new-mi-captain-rohit-sharma-appointed-replacing-hardik-pandya-ipl-2027/26689634a960cf6037bdc2ea",
-    "image": "https://s.yimg.com/lo/mysterio/api/d1cec25d827fdb540cc77e84fbf3d1c91e4d8f8960f0d4a4461f22f216b56423/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0066fa242b740f5fb6baf7812cb7af4b",
-    "publishedAt": "2026-11-27T12:22:46Z",
-    "author": "Deepanjan Mitra"
   }
 ]
 ;
