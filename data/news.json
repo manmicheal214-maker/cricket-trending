@@ -1,5 +1,86 @@
 [
   {
+    "source": "Pypi.org",
+    "title": "labelzoom-sdk 2.0.1",
+    "description": "Official Python SDK for the LabelZoom API. Converts barcode labels between ZPL, EPL, IPL, TSPL, DPL, SBPL, CPCL, PDF, images and LabelZoom XML/JSON, reads ESC/Label, Fingerprint, EZPL, TPCL, NiceLabel, BarTender and DYMO files, and prints them with Cloud Prin…",
+    "url": "https://pypi.org/project/labelzoom-sdk/2.0.1/",
+    "image": null,
+    "publishedAt": "2026-11-28T23:31:57Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "'World Cups are special, ODIs will be here for a long time': Chris Harris | Exclusive",
+    "description": "In this TimesofIndia.com exclusive, Chris Harris shares his insights on how cricket has transformed, particularly in the realms of batting and bowling strategies. He points out the trend towards player specialisation, resulting in a decline in genuine all-rou…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/world-cups-are-so-special-odis-will-be-here-for-a-long-time-chris-harris-exclusive/articleshow/136254990.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136257663/136257663.jpg",
+    "publishedAt": "2026-11-28T23:30:00Z",
+    "author": "Sahil Malhotra"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'World Cups are so special... ODIs will be here for a long time': Chris Harris | Exclusive",
+    "description": "In this TimesofIndia.com exclusive, Chris Harris shares his insights on how cricket has transformed, particularly in the realms of batting and bowling strategies. He points out the trend towards player specialisation, resulting in a decline in genuine all-rou…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/world-cups-are-so-special-odis-will-be-here-for-a-long-time-chris-harris-exclusive/articleshow/136254990.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136255012/136255012.jpg",
+    "publishedAt": "2026-11-28T20:25:38Z",
+    "author": "Sahil Malhotra"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.4.5",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.4.5/",
+    "image": null,
+    "publishedAt": "2026-11-28T19:29:43Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Asia calling after Achsah aces England",
+    "description": "Surat all-rounder Achsah Parmar becomes SDCA’s first woman selected for India U-19 Women’s Asia Cup after two T20 fifties vs England U-19.",
+    "url": "https://timesofindia.indiatimes.com/city/surat/asia-calling-after-achsah-aces-england/articleshow/136254557.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136112821/136112821.jpg",
+    "publishedAt": "2026-11-28T18:59:41Z",
+    "author": "Yagnesh Bharat Mehta"
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+    "description": "The Norwegian airline Norse Atlantic has filed for bankruptcy for its main operating unit, cancelling all flights and halting ticket sales, as soaring jet fuel prices triggered by the United States-Israel war on Iran claim another operator.\nThe long-haul, low…",
+    "url": "https://biztoc.com/x/919c923cb1b5aa10",
+    "image": "https://cdn.biztoc.com/919c923cb1b5aa10_s.webp",
+    "publishedAt": "2026-11-28T18:24:28Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "India rule Asia again, five-minute closing fury turns final on its head",
+    "description": "India beat China 3-1 in the Women’s Asian Champions Trophy final in Bhopal, sealing a third straight and record fourth title after a third-quarter surge.",
+    "url": "https://timesofindia.indiatimes.com/city/bhopal/india-rule-asia-again-five-minute-closing-fury-turns-final-on-its-head/articleshow/136253672.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136253669/136253669.jpg",
+    "publishedAt": "2026-11-28T18:17:13Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
+    "source": "Slashdot.org",
+    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation - Al Jazeera",
+    "description": "Norse Atlantic ends flights: How Iran war continues to batter aviationAl Jazeera Norse Atlantic filing for bankruptcy, all flights canceledUSA Today Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costsReuters Norse Atlantic Airw…",
+    "url": "https://slashdot.org/firehose.pl?op=view&id=186897971",
+    "image": null,
+    "publishedAt": "2026-11-28T18:12:25Z",
+    "author": "feedfeeder"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Urja Stadium to get 10k-seat gallery: CM",
+    "description": "Patna CM Samrat Choudhary announces 10,000-seat gallery at Urja Stadium; Amit Shah to launch Moin-ul-Haq Stadium redevelopment into intl cricket venue.",
+    "url": "https://timesofindia.indiatimes.com/city/patna/urja-stadium-to-get-10k-seat-gallery-cm/articleshow/136252716.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136253450/136253450.jpg",
+    "publishedAt": "2026-11-28T18:04:37Z",
+    "author": "Sheezan Nezami"
+  },
+  {
     "source": "101 Great Goals",
     "title": "Manchester United 0-4 Brentford: Report, result, goals as Bees batter Red Devils",
     "description": "Callum Wilson's first-half double helped Brentford earn their first Premier League away win of the season and first at Old Trafford since 1937.",
@@ -160,59 +241,5 @@
     "image": "https://s.yimg.com/lo/mysterio/api/31dd683cbc620f519487e639c3ec1a4866db992b40cc4c714807294c9a560653/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F3a97caef9c148f42f9a153f9026fecfa.jpg",
     "publishedAt": "2026-11-28T06:06:45Z",
     "author": "Saino Zachariah"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'He has seen the best days, worst days': Rohit Sharma explains why Kieron Pollard is the right man for Mumbai Indians",
-    "description": "Kieron Pollard, who has been associated with MI for several years, will take over as head coach after serving as the team's batting coach. Rohit, who is set to lead Mumbai Indians again in IPL 2027, feels Pollard's long association with the franchise makes hi…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/he-has-seen-the-best-days-worst-days-rohit-sharma-explains-why-kieron-pollard-is-the-right-man-for-mumbai-indians/articleshow/136239650.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136239707/136239707.jpg",
-    "publishedAt": "2026-11-28T05:49:34Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Jasprit Bumrah overlooked for MI captaincy, reportedly rejects Rohit Sharma's deputy role: Is his future with MI in doubt?",
-    "description": "Jasprit Bumrah reportedly turned down Mumbai Indians' vice-captaincy offer under Rohit Sharma for IPL 2027, raising questions over his long-term MI future.",
-    "url": "https://www.cricketnews.com/en/cricket/news/jasprit-bumrah-mi-captaincy-rejects-rohit-sharma-deputy-role/3a5855b796bfa6b978581f00",
-    "image": "https://s.yimg.com/lo/mysterio/api/c1d4f0e1a20d6c9822fcc04482d077a1c39ea3e543fd8006c0630c92bfc1710d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5d55e9aa959162a8a0c5e9abfd186d50_up.jpg",
-    "publishedAt": "2026-11-28T03:25:07Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "CNA",
-    "title": "O'Rourke returns to New Zealand squad for test tour of Australia",
-    "description": "Nov 28 : Fast bowler Will O'Rourke has returned to New Zealand's test squad for the four-match tour of Australia after missing the ongoing series against India as part of workload management.• Selectors pick Matt Fisher and Michael Rae as reserve quicks in th…",
-    "url": "https://www.channelnewsasia.com/sport/orourke-returns-new-zealand-squad-test-tour-australia-6589006",
-    "image": "https://dam.mediacorp.sg/image/upload/s--iZnMDP5e--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T025256Z_1_LYNXNPEMAR02E_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=CxA6l16X",
-    "publishedAt": "2026-11-28T02:52:56Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Yashasvi Jaiswal overtakes Virat Kohli for unwanted WTC record",
-    "description": "Yashasvi Jaiswal faced a disappointing dismissal, falling for a six-ball duck against New Zealand in Christchurch. This dismissal made him the Indian batter with the most ducks in World Test Championship history. Previously, Jaiswal had scored an impressive 8…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/yashasvi-jaiswal-overtakes-virat-kohli-for-unwanted-wtc-record-after-christchurch-duck/articleshow/136236676.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236707/136236707.jpg",
-    "publishedAt": "2026-11-28T02:38:19Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Leader Brother Mentor': Suryakumar Yadav's special message as Rohit Sharma returns as MI captain",
-    "description": "Suryakumar Yadav welcomed Rohit Sharma's return as captain of Mumbai Indians ahead of IPL 2027. He shared his excitement on social media with heartfelt messages and blue heart emojis. Rohit replaces Hardik Pandya after three seasons as captain, leading to spe…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/leader-brother-mentor-suryakumar-yadavs-special-message-as-rohit-sharma-returns-as-mi-captain/articleshow/136236233.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236240/136236240.jpg",
-    "publishedAt": "2026-11-28T01:19:37Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IND vs NZ 2nd Test: Akash Deep triggers New Zealand collapse, but Tom Blundell leads fightback against India",
-    "description": "Wicketkeeper-batter Tom Blundell was instrumental in that recovery, scoring an unbeaten 53 and featuring in two key partnerships — a 74-run stand with Daryl Mitchell (31) for the fifth wicket and an unbroken 62-run association with Glenn Phillips (36*).",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/ind-vs-nz-2nd-test-akash-deep-triggers-new-zealand-collapse-but-tom-blundell-leads-fightback-against-india/articleshow/136236182.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136236195/136236195.jpg",
-    "publishedAt": "2026-11-28T01:03:04Z",
-    "author": "Nitin Naik"
   }
 ]
