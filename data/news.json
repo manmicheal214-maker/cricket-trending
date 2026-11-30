@@ -1,5 +1,113 @@
 [
   {
+    "source": "New Zealand Herald",
+    "title": "Black Caps v India: The opposition batter that could have cost New Zealand this series - Opinion",
+    "description": "OPINION: With bad weather to affect day five, India could be about to escape undefeated.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-the-opposition-batter-that-could-have-cost-new-zealand-this-series-opinion/premium/OJWOGIHWQNFLRCA6A5BPGUUQK4/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/5E2KWUXTNJGBDDOC3JDV6OQZWE.JPG?auth=14e9bbac9654a3570218f317c5a8d82755da9f576de27f8bc948f83f2417769d",
+    "publishedAt": "2026-11-29T06:30:00Z",
+    "author": "Andrew Alderson"
+  },
+  {
+    "source": "The Times of India",
+    "title": "“It is important to be a bit careless”: MS Dhoni explains why Gen Z should stop worrying about what everyone thinks of them to be successful; “When I started playing cricket…”",
+    "description": "9 MS Dhoni urges young people to focus less on the noise of social media chatter. He stresses the significance of taking care of personal responsibilities rather than chasing approval from the online world. Acknowledging that not everyone will agree, Dhoni hi…",
+    "url": "https://timesofindia.indiatimes.com/life-style/people/it-is-important-to-be-a-bit-careless-ms-dhoni-explains-why-gen-z-should-stop-worrying-about-what-everyone-thinks-of-them-to-be-successful-when-i-started-playing-cricket/articleshow/136240831.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136241194/136241194.jpg",
+    "publishedAt": "2026-11-29T06:15:05Z",
+    "author": "TOI Lifestyle Desk"
+  },
+  {
+    "source": "Abcnews.com",
+    "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+    "description": "Former Philippine President Rodrigo Duterte goes on trial Monday, facing charges of overseeing extrajudicial killings in his “war on drugs.”",
+    "url": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
+    "image": "https://i.abcnewsfe.com/a/607e976f-c586-4bee-badd-d362956685b5/wirestory_86803ee7840063326621e63be5ef78bf_16x9.jpg?w=1600",
+    "publishedAt": "2026-11-29T06:13:42Z",
+    "author": "MIKE CORDER Associated Press, JIM GOMEZ Associated Press"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Highest successful run chases in Test cricket at Hagley Oval, Christchurch: Full list of records",
+    "description": "Check the full list of highest successful run chases in Test cricket at Hagley Oval, Christchurch, led by New Zealand's 285/8—as India eye a series win vs NZ.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4b9151f2-ab65-4d28-8e21-27a930b15a32",
+    "image": null,
+    "publishedAt": "2026-11-29T06:00:31Z",
+    "author": null
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.4.6",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.4.6/",
+    "image": null,
+    "publishedAt": "2026-11-29T05:45:32Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Philippines drug war killings: Ex-president Rodrigo Duterte faces ICC trial",
+    "description": "Former Philippine president Rodrigo Duterte is set to face trial at the International Criminal Court (ICC) on Monday over alleged crimes against humanity",
+    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/philippines-drug-war-killings-ex-president-rodrigo-duterte-faces-icc-trial/articleshow/136259902.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136260270/136260270.jpg",
+    "publishedAt": "2026-11-29T05:25:58Z",
+    "author": "Subhadra Srivastava"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Rodrigo Duterte Trial: Former Philippine President faces ICC charges over drug war killings, could face life imprisonment",
+    "description": "Rodrigo Duterte is poised to face trial at the International Criminal Court, where he is charged with crimes against humanity in connection to his controversial anti-drug initiatives in the Philippines. As families of the victims express hope for justice, the…",
+    "url": "https://m.economictimes.com/news/international/world-news/rodrigo-duterte-trial-former-philippine-president-faces-icc-charges-over-drug-war-killings-could-face-life-imprisonment/articleshow/136259506.cms",
+    "image": "https://img.etimg.com/thumb/msid-136259565,resizemode-4,width-1200,height-900,imgsize-185804,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-11-29T04:21:25Z",
+    "author": "AP"
+  },
+  {
+    "source": "The Times of India",
+    "title": "From a letter written during the Kargil War to Christchurch's applause: Dhruv Jurel's father lives his dream",
+    "description": "A letter written during the Kargil War, a son’s journey to the India team and a father watching him nearly reach a Test century in Christchurch. For Dhruv Jurel’s father, Nem Chand, the trip to New Zealand was a dream that went beyond cricket.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/from-a-letter-written-during-the-kargil-war-to-christchurchs-applause-dhruv-jurels-father-lives-his-dream/articleshow/136259001.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136259117/136259117.jpg",
+    "publishedAt": "2026-11-29T03:40:43Z",
+    "author": "Sahil Malhotra"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "labelzoom-sdk 2.1.0",
+    "description": "Official Python SDK for the LabelZoom API. Converts barcode labels between ZPL, EPL, IPL, TSPL, DPL, SBPL, CPCL, EZPL, TPCL, PDF, images and LabelZoom XML/JSON, reads ESC/Label, Fingerprint, NiceLabel, BarTender and DYMO files, and prints them with Cloud Prin…",
+    "url": "https://pypi.org/project/labelzoom-sdk/2.1.0/",
+    "image": null,
+    "publishedAt": "2026-11-29T02:24:16Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "‘Look at money spent advertising IPL and franchise cricket, Test cricket needs that help too’: Alastair Cook",
+    "description": "In an exclusive interview with TOI, Alastair Cook, who visited the Queen Elizabeth’s School, Gurugram, for an interactive experience with the students and their parents on Saturday, spoke about the changing art of Test batting, Joe Root's pursuit of Sachin Te…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/look-at-the-money-spent-advertising-the-ipl-and-franchise-cricket-test-cricket-needs-that-help-too-alastair-cook/articleshow/136258092.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136258107/136258107.jpg",
+    "publishedAt": "2026-11-29T01:15:02Z",
+    "author": "Hindol Basu"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Dhruv Jurel enters record books, joins MS Dhoni with rare feat in New Zealand",
+    "description": "Dhruv Jurel played a crucial role in India’s innings by scoring an unbeaten 55 runs. His half-century helped India reach 206/8, still trailing New Zealand’s 356 runs. Jurel became the third Indian batter to score multiple Test fifties while batting at No. 7 o…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/dhruv-jurel-enters-record-books-joins-ms-dhoni-with-rare-feat-in-new-zealand/articleshow/136258095.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136258108/136258108.jpg",
+    "publishedAt": "2026-11-29T01:14:04Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "India avoids the follow-on but trails New Zealand by 150 at lunch on day 3 of the 3rd test",
+    "description": "CHRISTCHURCH, New Zealand (AP) — Dhruv Jurel's fourth half century helped India avoid the follow-on but it trailed New Zealand by 150 runs on the first innings at lunch Sunday on the third day of the second cricket test.Jurel put on 46 for India's eighth wick…",
+    "url": "https://sports.yahoo.com/cricket/articles/india-avoids-trails-zealand-150-002304236.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/74412ca1b9898d5636bf5fa064ab55f9eaaeea25665a7ff764ffb25c6950cda7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F07b02205662d2e0923174e72bbed1010.jpg",
+    "publishedAt": "2026-11-29T00:23:04Z",
+    "author": "Associated Press"
+  },
+  {
     "source": "Pypi.org",
     "title": "labelzoom-sdk 2.0.1",
     "description": "Official Python SDK for the LabelZoom API. Converts barcode labels between ZPL, EPL, IPL, TSPL, DPL, SBPL, CPCL, PDF, images and LabelZoom XML/JSON, reads ESC/Label, Fingerprint, EZPL, TPCL, NiceLabel, BarTender and DYMO files, and prints them with Cloud Prin…",
@@ -124,122 +232,5 @@
     "image": "https://www.dealcatcher.com/__og-image__/image/deals/health-beauty/personal-care/finequin-ipl-hair-removal-device-482872/og.png?_query=%7B%22utm_source%22:%22rss%22%7D",
     "publishedAt": "2026-11-28T13:47:59Z",
     "author": null
-  },
-  {
-    "source": "Sky Sports",
-    "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
-    "description": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson; <strong>watch Chelsea vs Crystal Palace on Sky Sports Cricket from 7pm on Wednesday; ki…",
-    "url": "https://www.skysports.com/football/news/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
-    "image": "https://e0.365dm.com/26/11/2048x1152/skysports-merson-says-premier-league_7414330.jpg?20261123112357",
-    "publishedAt": "2026-11-28T13:31:00Z",
-    "author": "Paul Merson"
-  },
-  {
-    "source": "CNA",
-    "title": "Bangladesh's Mushfiqur to retire from tests in 2027",
-    "description": "Nov 28 : Bangladesh batter Mushfiqur Rahim will retire from test cricket after the first test against England in Mirpur in February, Bangladesh Cricket Board President Tamim Iqbal said on Saturday.That will end an international career spanning more than 21 ye…",
-    "url": "https://www.channelnewsasia.com/sport/bangladeshs-mushfiqur-retire-tests-in-2027-6589526",
-    "image": "https://dam.mediacorp.sg/image/upload/s--uOyW_n_8--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-28T132447Z_1_LYNXMPEMAR099_RTROPTP_3_CRICKET-CHAMPIONSTROPHY-NZL-BAN.JPG?itok=2rggGBT9",
-    "publishedAt": "2026-11-28T13:24:47Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Never seen talent like this': Cook wants Sooryavanshi to take Test cricket by storm",
-    "description": "Alastair Cook heaped praise on the talented Indian cricketer Vaibhav Sooryavanshi, lauding his impressive power-hitting and unwavering consistency. Cook believes Sooryavanshi possesses the potential to inspire future cricket generations with his all-format pr…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/never-seen-talent-like-this-alastair-cook-wants-vaibhav-sooryavanshi-to-take-test-cricket-by-storm/articleshow/136247815.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136247858/136247858.jpg",
-    "publishedAt": "2026-11-28T13:09:59Z",
-    "author": "Hijam Raju Singh"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "Govt aims to prepare Gautam Buddha Cricket Stadium for NPL",
-    "description": "CHITWAN: The government has directed the concerned authorities to upgrade the Gautam Buddha International Cricket Stadium in Chitwan with the aim of making it ready to host matches of the fourth edition of the Nepal Premier League (NPL). Minister for Physical…",
-    "url": "https://english.khabarhub.com/2026/28/577396/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/Gautam-Buddha-International-Cricket-Stadium.jpg",
-    "publishedAt": "2026-11-28T12:56:56Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-    "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
-    "publishedAt": "2026-11-28T12:56:53Z",
-    "author": "Heba Habib"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "India squad for Sri Lanka ODI and T20I series 2026: Full team lists for IND vs SL white-ball series",
-    "description": "With India's tour of New Zealand coming to an end soon, Sri Lanka remains India's last assignment for the 2026 calendar. Here's a look at the probable squads for the upcoming white-ball series.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_02408a58-ecb1-47d3-a578-f12b2842dc6c",
-    "image": null,
-    "publishedAt": "2026-11-28T11:43:32Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Kevin Pietersen turns Phulerawasi ahead of 'Panchayat Season 5’ premiere, former England cricketer sips Bhutkun ki chai in new video",
-    "description": "Ahead of 'Panchayat Season 5', which premieres on Prime Video on December 3, Kevin Pietersen embraces Phulera life in a new video, wearing a gamcha and sipping Bhutkun ki chai. He says, \"there's no place in the world quite like Phulera!\" The season stars Jite…",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kevin-pietersen-turns-phulerawasi-ahead-of-panchayat-season-5-premiere-former-england-cricketer-sips-bhutkun-ki-chai-in-new-video/articleshow/136244926.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136244943/136244943.jpg",
-    "publishedAt": "2026-11-28T11:01:38Z",
-    "author": "TOI Entertainment Desk"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Best option': Why Pathan and Chopra see Rinku Singh as the right choice to lead KKR",
-    "description": "As the IPL auction approaches, Kolkata Knight Riders are focused on filling the captaincy void left by Ajinkya Rahane. Irfan Pathan and Aakash Chopra have identified Rinku Singh as a top contender for the leadership position, with Chopra also suggesting Sunil…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/best-option-why-irfan-pathan-and-aakash-chopra-see-rinku-singh-as-the-right-choice-to-lead-kkr/articleshow/136244567.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136244639/136244639.jpg",
-    "publishedAt": "2026-11-28T10:46:38Z",
-    "author": "Hijam Raju Singh"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Rohit Sharma shares how fatherhood taught him to control his anger",
-    "description": "Cricketer Rohit Sharma reflected on how becoming a father has taught him to manage his anger, before recalling a heartfelt interaction with a fan during an India-New Zealand match at Delhi's Arun Jaitley Stadium on Family Full House.",
-    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/rohit-sharma-shares-how-fatherhood-taught-him-to-control-his-anger/articleshow/136243416.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136243443/136243443.jpg",
-    "publishedAt": "2026-11-28T09:40:50Z",
-    "author": "IANS"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "\"My honest thought was that I was not prepared for it right now\": Rohit Sharma on initial hesitation before re-apppointment as MI captain",
-    "description": "Rohit Sharma will return as Mumbai Indians captain for IPL 2027 after three seasons away from the role, saying he initially hesitated before accepting the challenge of rebuilding a side that has struggled for consistency since its 2020 title. The five-time IP…",
-    "url": "https://m.economictimes.com/news/sports/cricket/my-honest-thought-was-that-i-was-not-prepared-for-it-right-now-rohit-sharma-on-initial-hesitation-before-re-apppointment-as-mi-captain/articleshow/136241338.cms",
-    "image": "https://img.etimg.com/thumb/msid-136241337,resizemode-4,width-1200,height-900,imgsize-351897,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-11-28T07:24:35Z",
-    "author": "ANI"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'I am not prepared': Rohit Sharma reveals how he agreed to return as Mumbai Indians captain",
-    "description": "The five-time IPL-winning captain Rohit Sharma says he initially felt he was not prepared to take charge again, but a sense of responsibility towards the team he had built over 10 years made him accept the challenge. Rohit, who became Mumbai captain in 2013, …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/i-am-not-prepared-rohit-sharma-reveals-how-he-agreed-to-return-as-mumbai-indians-captain/articleshow/136240971.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136241313/136241313.jpg",
-    "publishedAt": "2026-11-28T07:20:07Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Felt this team needed direction' - Rohit Sharma opens up on why he returned as MI captain for IPL 2027",
-    "description": "Rohit Sharma revealed he initially felt unprepared when Akash Ambani called, before deciding Mumbai Indians \"needed a direction\" ahead of IPL 2027.",
-    "url": "https://www.cricketnews.com/en/cricket/news/rohit-sharma-opens-why-he-returned-mi-captain-ipl-2027/9f767560810609733306792a",
-    "image": "https://s.yimg.com/lo/mysterio/api/351fd2356894e0ada1d9b98f81ee1b5f10c1665b7732d5ce3a507a7125fec566/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5c8438cf8c3b6a509f34bcb280f1a9d3",
-    "publishedAt": "2026-11-28T06:32:19Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Pro Football Network",
-    "title": "‘Certainly a Way to Do It,’ ‘Probably Some Strategy Behind It’ — 2-Time Pro Bowler Theorizes on Real Reason for Aaron Rodgers’ ‘Wild’ Mike McCarthy Rant",
-    "description": "Aaron Rodgers’ fallout with Mike McCarthy ended with the quarterback out of Pittsburgh less than 24 hours after he publicly aired his grievances on “The Pat McAfee Show. ” Former Minnesota Vikings running back Robert Smith suspects it may not have been accide…",
-    "url": "https://www.profootballnetwork.com/robert-smith-aaron-rodgers-mccarthy-theory/",
-    "image": "https://s.yimg.com/lo/mysterio/api/31dd683cbc620f519487e639c3ec1a4866db992b40cc4c714807294c9a560653/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F3a97caef9c148f42f9a153f9026fecfa.jpg",
-    "publishedAt": "2026-11-28T06:06:45Z",
-    "author": "Saino Zachariah"
   }
 ]
