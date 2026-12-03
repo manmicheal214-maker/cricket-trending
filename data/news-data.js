@@ -1,264 +1,264 @@
 window.cricketNews = [
   {
-    "source": "BBC News",
-    "title": "Australia players together for NZ Tests - Head",
-    "description": "Australia batter Travis Head hopes \"the cricket can do the talking\" when the Test series against New Zealand starts next week amid the sandpaper fallout.",
-    "url": "https://www.bbc.com/sport/cricket/articles/ck9q818d85n5o",
-    "image": "https://s.yimg.com/lo/mysterio/api/e1cc147c942ec5896f4fc2d3dcf5b83fe04668317ab77909c6e1fabd977f31e5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fc913c039d783590a264c31b2b809f4f2.jpg",
-    "publishedAt": "2026-12-01T08:42:14Z",
-    "author": "Mike Peter"
-  },
-  {
-    "source": "BBC News",
-    "title": "Australia players are one room together - Head",
-    "description": "Australia batter Travis Head hopes \"the cricket can do the talking\" when the Test series against New Zealand starts next week amid the sandpaper fallout.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ck9q818d85n5o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d679/live/878738c0-ed62-11f1-99b6-a35a62fa4264.jpg",
-    "publishedAt": "2026-12-01T08:42:09Z",
-    "author": "Mike Peter"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Respect the man's decision': Smith, Steyn back Marco Jansen's call to step away from IPL",
-    "description": "Graeme Smith and Dale Steyn have backed Marco Jansen's decision to step away from the IPL, urging people not to speculate about his reasons. While Smith highlighted the personal nature of such career choices, Steyn said the South African all-rounder should be…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/sa20/respect-the-mans-decision-graeme-smith-dale-steyn-back-marco-jansens-call-to-step-away-from-ipl/articleshow/136320904.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136321122/136321122.jpg",
-    "publishedAt": "2026-12-01T08:31:41Z",
-    "author": "TOI Sports Desk"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'This guy replaced Rahul Dravid': Sanjay Manjrekar's brutal reply to Gautam Gambhir after India coach attacked commentators and ex-Cricketers",
-    "description": "Ex-India stars Venkatesh Prasad and Sanjay Manjrekar hit back at Gautam Gambhir and team management, calling India \"poor in Test cricket\" and in denial.",
-    "url": "https://www.cricketnews.com/en/cricket/news/guy-replaced-rahul-dravid-sanjay-manjrekar-brutal-reply-gambhir/dde40807b38248ab8912b907",
-    "image": "https://s.yimg.com/lo/mysterio/api/6c2e66f41bfe7d9e7c8b8811d96c579241f59e8040d592e124b87e5d006745ab/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ff3f83cfa4655e29d499ab87a30592267",
-    "publishedAt": "2026-12-01T08:23:58Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Just never got to play with each other': Kane Williamson picks Virat Kohli as dream teammate",
-    "description": "Kane Williamson names Virat Kohli as the Indian cricketer he would love to have in his team, revealing that despite years of competing against each other, the two have never played together. The former New Zealand captain also picks Dharamsala as his favourit…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/sa20/just-never-managed-to-play-with-each-other-kane-williamson-picks-virat-kohli-as-his-ideal-indian-teammate/articleshow/134429124.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136320200/136320200.jpg",
-    "publishedAt": "2026-12-01T08:03:19Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Bowlers need to upskill': Hashim Amla in awe of Vaibhav Sooryavanshi's 204 off 53 balls",
-    "description": "Hashim Amla was left amazed by Vaibhav Sooryavanshi's extraordinary 204 off just 53 balls in a List A match. The former South Africa batter praised the teenager's fearless approach and phenomenal confidence, while pointing out that the new generation's attack…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/sa20/bowlers-need-to-upskill-hashim-amla-in-awe-of-vaibhav-sooryavanshis-204-off-53-balls/articleshow/136319470.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136319638/136319638.jpg",
-    "publishedAt": "2026-12-01T07:49:12Z",
-    "author": "TOI Sports Desk"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Graeme Smith backs South Africa's diverse conditions to make ODI World Cup a test of adaptability",
-    "description": "Graeme Smith believes South Africa's contrasting coastal and high-altitude venues will add a unique dimension to next year's ODI World Cup, testing teams' adaptability and skills. With England's tour, SA20 and the global tournament lined up over the next eigh…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/sa20/graeme-smith-backs-south-africas-diverse-conditions-to-make-world-cup-a-test-of-adaptability/articleshow/136318425.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136318631/136318631.jpg",
-    "publishedAt": "2026-12-01T07:30:17Z",
-    "author": "TOI Sports Desk"
-  },
-  {
     "source": "CNA",
-    "title": "Head hopes test cricket will heal fresh scars of Australia's Sandpapergate dispute",
-    "description": "SYDNEY, Dec 1 : Travis Head is hoping that getting the Australia team back together to prepare for the upcoming test series against New Zealand will help heal the scars caused by three weeks of debate about the Sandpapergate ball-tampering scandal.The 32-year…",
-    "url": "https://www.channelnewsasia.com/sport/head-hopes-test-cricket-will-heal-fresh-scars-australias-sandpapergate-dispute-6595371",
-    "image": "https://dam.mediacorp.sg/image/upload/s--uOaBlsmJ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T063126Z_1_LYNXMPEMB02ED_RTROPTP_3_CRICKET-ASHES.JPG?itok=OXVLodyC",
-    "publishedAt": "2026-12-01T06:31:26Z",
-    "author": null
-  },
-  {
-    "source": "Fangraphs.com",
-    "title": "Reviewing Batter Barrel Rate Gainers & Decliners — April 27, 2026",
-    "description": "Where did their Barrel% marks end up rest of season?\nSource",
-    "url": "https://fantasy.fangraphs.com/reviewing-batter-barrel-rate-gainers-decliners-april-27-2026/",
-    "image": "https://fantasy.fangraphs.com/wp-content/uploads/sites/3/2026/11/2026-09-12T005310Z_1163698338_MT1USATODAY29793101_RTRMADP_3_MLB-COLORADO-ROCKIES-AT-DETROIT-TIGERS-scaled-e1796072128270.jpg",
-    "publishedAt": "2026-12-01T06:07:04Z",
-    "author": "Mike Podhorzer"
-  },
-  {
-    "source": "Free Malaysia Today",
-    "title": "Duterte’s defence to make case at landmark ICC trial",
-    "description": "British lawyer Peter Haynes is expected to argue the killings should be tried in a domestic court and do not meet the bar of crimes against humanity at the International Criminal Court.",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/duterte-defence-to-make-case-at-landmark-icc-trial",
-    "image": null,
-    "publishedAt": "2026-12-01T06:03:01Z",
-    "author": "AFP"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Confusion reigns for players and officials ahead of sandpaper forum",
-    "description": "Former Cricket Australia chief executive James Sutherland has not thought about giving a submission to the sandpaper forum, while the Australian Cricket Association is telling players to hold off on committing to it.",
-    "url": "https://www.abc.net.au/news/2026-12-01/cricketers-association-tells-players-to-wait-on-sandpaper-forum/107446680",
-    "image": "https://live-production.wcms.abc-cdn.net.au/8a2e52acd82d292d34504bcfe45222e5?impolicy=wcms_crop_resize&cropH=1657&cropW=2946&xPos=0&yPos=194&width=862&height=485",
-    "publishedAt": "2026-12-01T05:54:20Z",
-    "author": "David Mark"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Suryakumar Yadav's home is a cricketer's dream set in neutral tones with a tinge of colour: from a bat-shaped ball rack to faux grass on the balcony, 4 decor to steal from SKY's Mumbai home",
-    "description": "Suryakumar Yadav, the celebrated Indian cricketer, lives in a beautifully designed house with his wife, Devisha Shetty. Their home showcases creative decor, including a bat-shaped ball rack and a faux grass balcony, complemented by bright blue and turquoise s…",
-    "url": "https://timesofindia.indiatimes.com/life-style/home-garden/suryakumar-yadavs-home-is-a-cricketers-dream-set-in-neutral-tones-with-a-tinge-of-colour-from-a-bat-shaped-ball-rack-to-faux-grass-on-the-balcony-4-decor-to-steal-from-skys-mumbai-home/articleshow/136314180.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136314704/136314704.jpg",
-    "publishedAt": "2026-12-01T05:06:32Z",
-    "author": "TOI Lifestyle Desk"
-  },
-  {
-    "source": "CNA",
-    "title": "Duterte defence to make case at landmark ICC trial",
-    "description": "The defence team of Rodrigo Duterte is expected to argue the killings should be tried in a domestic court.",
-    "url": "https://www.channelnewsasia.com/world/icc-trial-rodrigo-duterte-defence-war-drugs-6595191",
-    "image": "https://dam.mediacorp.sg/image/upload/s--GBLTGhLE--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/30/duterte_icc_criminal_trial_livestream_families_2_mod.jpg?itok=xXdpfeUt",
-    "publishedAt": "2026-12-01T04:58:04Z",
+    "title": "Duterte killings began 'within hours': Nobel Peace Prize winner to ICC",
+    "description": "\"When the victims are hog-tied, are gagged, are bound, dumped on the sidewalk with a cardboard sign, it's not normal,\" said veteran journalist Maria Ressa.",
+    "url": "https://www.channelnewsasia.com/asia/duterte-icc-trial-maria-ressa-witness-6599171",
+    "image": "https://dam.mediacorp.sg/image/upload/s--cLyHwtRf--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/02/duterte_icc_trial_1.jpg?itok=pxE_9XwA",
+    "publishedAt": "2026-12-02T10:57:20Z",
     "author": null
   },
   {
     "source": "Yahoo Entertainment",
-    "title": "‘It creates an imbalance’: PBKS co-owner Ness Wadia seeks BCCI action after Marco Jansen's retirement",
-    "description": "Ness Wadia, co-owner of Punjab Kings, has voiced support for Marco Jansen's decision to retire from the IPL. Jansen cited his demanding international schedule and mental well-being as reasons for his retirement. Wadia emphasized the need for better communicat…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_813d0202-4ef2-4261-af1f-720ec7cde500",
+    "title": "Marion Star Preseason Girls Bowler of the Year Poll for 2026-27, vote!",
+    "description": "Fans can decide the winner of the Marion Star Preseason Girls Bowler of the Year for 2026-27 by voting now through the morning of Dec. 9.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_97be94e1-5ed2-4e15-8847-c10e7007bffc",
     "image": null,
-    "publishedAt": "2026-12-01T04:57:00Z",
+    "publishedAt": "2026-12-02T10:03:19Z",
     "author": null
   },
   {
-    "source": "Economictimes.com",
-    "title": "\"Shreyas will remain our Sarpanch\": Ness Wadia dismisses Hardik Pandya captaincy speculation at PBKS ahead of IPL 2027",
-    "description": "Punjab Kings co-owner Ness Wadia has confirmed that Shreyas Iyer will continue leading the team. He praised Iyer as a dynamic batter and crucial team player. Hardik Pandya recently joined PBKS as part of a significant trade with Mumbai Indians. Wadia acknowle…",
-    "url": "https://m.economictimes.com/news/sports/cricket/shreyas-will-remain-our-sarpanch-ness-wadia-dismisses-hardik-pandya-captaincy-speculation-at-pbks-ahead-of-ipl-2027/articleshow/136314114.cms",
-    "image": "https://img.etimg.com/thumb/msid-136314176,resizemode-4,width-1200,height-900,imgsize-1380119,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-12-01T04:46:16Z",
-    "author": "ANI"
-  },
-  {
     "source": "The Times of India",
-    "title": "SMAT: Prasad powers Andhra past Mumbai",
-    "description": "T20 cricket can throw up new heroes. On Monday, Andhra’s hitherto little-known wicketkeeper-batter Singupuram Durga Naga Vara Prasad overshadowed no less than Suryakumar Yadav, ensuring that the opening day of the Syed Mushtaq Ali Trophy’s Super League stage …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/smat-prasad-powers-andhra-past-mumbai/articleshow/136313837.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136313985/136313985.jpg",
-    "publishedAt": "2026-12-01T04:39:58Z",
-    "author": "Gaurav Gupta"
+    "title": "KL Rahul, Devdutt Padikkal, Dhruv Jurel make big gains in ICC Test rankings; Adil Rashid joins Rashid Khan at No. 1 in T20Is",
+    "description": "In the latest ICC Test rankings, KL Rahul, Devdutt Padikkal, and Dhruv Jurel have surged forward after stellar performances. With Rahul now at 19th and Padikkal at 31st, their unbeaten half-centuries in a recent draw have been pivotal. Following his century a…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/kl-rahul-devdutt-padikkal-dhruv-jurel-make-big-gains-in-icc-test-rankings-adil-rashid-joins-rashid-khan-at-no-1-in-t20is/articleshow/136368488.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136368658/136368658.jpg",
+    "publishedAt": "2026-12-02T09:56:05Z",
+    "author": "Hijam Raju Singh"
   },
   {
-    "source": "Economictimes.com",
-    "title": "India’s IPL is getting too rich for cricket",
-    "description": "The IPL's billion-plus audience is masking a growing business problem as soaring media rights costs squeeze broadcasters and threaten the economics of India's biggest cricket league. With television advertising declining and pay-TV subscribers shrinking, the …",
-    "url": "https://m.economictimes.com/industry/media/entertainment/media/indias-ipl-is-getting-too-rich-for-cricket-bcci-indian-premier-league-media-rights-reliance-ambani-ipl-more-teams-to-join/articleshow/136313597.cms",
-    "image": "https://img.etimg.com/thumb/msid-136313654,resizemode-4,width-1200,height-900,imgsize-150400,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-12-01T04:33:15Z",
-    "author": "Bloomberg"
+    "source": "BBC News",
+    "title": "Jersey name squad for Cricket World Cup Qualifier Play-off",
+    "description": "Jersey will be without professional players Nick Greenwood and Asa Tribe for their ICC Cricket World Cup Qualifier Play-off in Nepal.",
+    "url": "https://www.bbc.com/sport/cricket/articles/cqr7gljrnnrgo",
+    "image": "https://s.yimg.com/lo/mysterio/api/f957f0d1b1d77f3e2f282433160133b00259318ee1421a37be66dfcb1ebe0e0a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Ff0b6042d8b67c523aa622a77b44c8097.jpg",
+    "publishedAt": "2026-12-02T09:33:21Z",
+    "author": "BBC"
   },
   {
-    "source": "The Times of India",
-    "title": "WTC 2025-27 Points Table: Where do India stand after New Zealand draw?",
-    "description": "India remain fourth in the ICC World Test Championship 2025-27 standings after their second Test against New Zealand ended in a draw. With 76 points and a points percentage of 48.71, the Indian team faces an uphill battle to reach the final. South Africa cont…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/wtc-2025-27-points-table-where-do-india-stand-after-new-zealand-draw/articleshow/136313401.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136313616/136313616.jpg",
-    "publishedAt": "2026-12-01T04:23:36Z",
-    "author": "Jyotirmoy Halder"
+    "source": "Livemint",
+    "title": "IPL googly: How the BCCI's pursuit of higher value could undermine the tournament's economics",
+    "description": "Although the Indian Premier League (IPL) draws over a billion viewers, broadcasters and streaming platforms like Amazon and YouTube have been hesitant to bid for media rights. The BCCI's deployment of an asymmetric model with costly media rights risks hurting…",
+    "url": "https://www.livemint.com/opinion/online-views/ipl-googly-how-the-bccis-pursuit-of-higher-value-could-undermine-the-tournaments-economics-11796129141681.html",
+    "image": "https://www.livemint.com/lm-img/img/2026/12/02/1600x900/logo/Dhoni-s-avatar-as-the-man-in-yellow--superstar--l_1796198085624_rj7x_1796198085884_6nvM_5387890c-579e-4361-8b0b-fdeb5ea6582a_4EiA.jpg",
+    "publishedAt": "2026-12-02T09:30:07Z",
+    "author": "Srinivasan Sivabalan"
   },
   {
-    "source": "USA Today",
-    "title": "Eagles release heartfelt statement on the death of Haloti Ngata at 42",
-    "description": "The Philadelphia Eagles released a heartfelt statement mourning the death of former defensive tackle and five-time Pro Bowler Haloti Ngata",
-    "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/11/30/eagles-statement-haloti-ngata-death-former-defensive-tackle/93027642007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/23208d86485b0308fbd6af860adc8914e95cfc5f9a0fe1991f88a35d73ea6c26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fphiladelphia_eagles_wire_usa_today_sports_articles_352%2Face6027fee762f8a1e1f7ab85640f411.jpg",
-    "publishedAt": "2026-12-01T03:17:16Z",
-    "author": "Glenn Erby, Eagles Wire"
-  },
-  {
-    "source": "New York Post",
-    "title": "UCLA’s practice might be an inside job before Big Ten title game",
-    "description": "UCLA may go inside before it goes inside. With storms expected to batter Southern California on Tuesday, the Bruins have made contingency plans to use facilities other than their outdoor practice facility on campus. A tarp covers UCLA’s practice field as rain…",
-    "url": "https://nypost.com/2026/11/30/sports/ucla-makes-alternate-plans-as-rain-threatens-big-ten-title-game-prep/",
-    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-yceoxc8k4-1796092774145.jpg?quality=75&strip=all&1796074790&w=1200",
-    "publishedAt": "2026-12-01T02:40:30Z",
-    "author": "Ben Bolch"
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "IPL: South Africa’s Marco Jansen retires from Punjab Kings to prioritise mental health",
-    "description": "Marco Jansen cited mental wellbeing and a focus on international cricket for decision.",
-    "url": "https://www.nzherald.co.nz/sport/ipl-south-africas-marco-jansen-retires-from-punjab-kings-to-prioritise-mental-health/M6LKOTE7UFDUNBWKM7X62JYPD4/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/HGV6LGE76BCLVL3BAIKTHIUHGM.jpg?auth=42402dfc933e361081a22fd9621c806128460a03f4e133470d275cc79bc71adb",
-    "publishedAt": "2026-12-01T02:01:00Z",
-    "author": "AFP"
+    "source": "Pro Football Network",
+    "title": "‘We Can’t Continue To Do This,’ ‘It Can’t Always Be Bad Luck’ — Pro Bowler Takes Aim at Injured Lamar Jackson for ‘Costing’ Ravens Playoff Opportunities",
+    "description": "Lamar Jackson gave Baltimore Ravens fans a look at his surgically repaired right thumb on Tuesday. But with the team sitting at 4-8 after seven consecutive defeats, former Cincinnati Bengals Pro Bowler T.",
+    "url": "https://www.profootballnetwork.com/houshmandzadeh-lamar-jackson-injuries-ravens/",
+    "image": "https://s.yimg.com/lo/mysterio/api/1e093ec5e79a4d72bf07b33d0e8d58c5dbcc7be2d2768951b6410bbf2452d3bb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F70db88aa0b218100e46eb0c874a2c241.jpg",
+    "publishedAt": "2026-12-02T08:27:54Z",
+    "author": "Saino Zachariah"
   },
   {
     "source": "Yahoo Entertainment",
-    "title": "Ravens legend and Super Bowl champion Haloti Ngata dies at age 42",
-    "description": "Ravens legend Haloti Ngata, a five-time Pro Bowler, Super Bowl champion and member of Baltimore's Ring of Honor, has died at the age of 42",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a02edc9f-06c1-4547-8ff2-f0b3c368c9a5",
-    "image": null,
-    "publishedAt": "2026-12-01T01:51:03Z",
-    "author": null
-  },
-  {
-    "source": "Biztoc.com",
-    "title": "The Punisher on trial: How Philippines' Duterte ended up at the ICC",
-    "description": "Former Philippine leader Rodrigo Duterte denied charges of murder and attempted murder at the International Criminal Court for alleged crimes against humanity from a bloody anti-drug campaign. Here's a look at what the ex-president, known at home as \"The Puni…",
-    "url": "https://biztoc.com/x/6ae0a3ccbec83ec3",
-    "image": "https://cdn.biztoc.com/6ae0a3ccbec83ec3_s.webp",
-    "publishedAt": "2026-12-01T01:30:23Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Ben Stokes is a worse gamble': Ashwin names the player CSK must target at IPL 2027 auction",
-    "description": "Ravichandran Ashwin has expressed his strong belief that Chennai Super Kings should prioritize acquiring Trent Boult in the forthcoming IPL auction. Given the team's recent trade of Khaleel Ahmed, there is a pressing need to bolster their bowling lineup. Whil…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ben-stokes-is-a-worse-gamble-ashwin-names-the-player-csk-must-target-at-ipl-2027-auction/articleshow/136310676.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136310715/136310715.jpg",
-    "publishedAt": "2026-12-01T00:51:22Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "India negotiates the first hour vs New Zealand before rain on the last day of 2nd test",
-    "description": "CHRISTCHURCH, New Zealand (AP) — India navigated the first hour without loss against New Zealand on the final day of the second cricket test before rain arrived and the umpires called an early lunch on Tuesday. Rahul took his score from 50 overnight to 62 and…",
-    "url": "https://sports.yahoo.com/cricket/articles/india-negotiates-first-hour-vs-235606361.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-    "publishedAt": "2026-11-30T23:56:06Z",
+    "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
+    "description": "CANBERRA, Australia (AP) — Australia skipper Mitch Marsh won the toss and opted to bat Wednesday in the hope of narrowing the margin in the Twenty20 international cricket series that England has already clinched with three wins in the opening four games.Marsh…",
+    "url": "https://sports.yahoo.com/cricket/articles/marsh-wins-toss-australia-bats-080653359.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/aae9a38f43d0595142c13567496127aaf0b60e7a77f9fdba73c7ab1ab9636fba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F63b05f7ae1950219e6790c7eff56e714.jpg",
+    "publishedAt": "2026-12-02T08:06:53Z",
     "author": "Associated Press"
   },
   {
+    "source": "Gossiplankanews.com",
+    "title": "No welcome ceremony when Asian Emerging Star Cricket Champions arrive in Sri Lanka",
+    "description": "Putting an end to a long eight-year silence, a cricket team bringing an Asian championship back to the motherland should usually be met with a warm welcome. However, the Sri Lanka 'A' cricket team, which won the championship of the ACC Men's Emerging Teams As…",
+    "url": "https://english.gossiplankanews.com/2026/12/no-welcome-ceremony-when-asian-emerging.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vaFmvNMZHAv4w-Tu-oiy4ncW9A3BY2JqHOEwSdtuNIs4WqqnfcfYsVvUXFZ6eMr2aPvD5pvmS9Ls8VMbgifuwKct8aqNVxmdXmSgQNQzzrZS7shy3Zk5HsSQ9-7zH-gT10QHY8akGUMMLyWKx8Uhzq_milIIZzUkZOHKU=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-02T08:05:08Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "Khabarhub.com",
+    "title": "Nepal announces squad for ACC U-19 Women’s Asia Cup",
+    "description": "KATHMANDU: The Cricket Association of Nepal (CAN) has announced a 15-member national squad for the ACC U-19 Women’s Asia Cup Cricket Tournament, scheduled to take place in Dubai, the United Arab Emirates, from December 8 to 20. Soni Pakhrin has been named cap…",
+    "url": "https://english.khabarhub.com/2026/02/577745/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2021/06/1200px-Cricket_Association_of_Nepal_logo.svg_.png",
+    "publishedAt": "2026-12-02T07:35:10Z",
+    "author": null
+  },
+  {
     "source": "The Times of India",
-    "title": "'Disrupts the entire IPL ecosystem': PBKS co-owner Ness Wadia seeks BCCI action after Marco Jansen's retirement",
-    "description": "Ness Wadia, co-owner of Punjab Kings, has voiced support for Marco Jansen's decision to retire from the IPL. Jansen cited his demanding international schedule and mental well-being as reasons for his retirement. Wadia emphasized the need for better communicat…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/disrupts-the-entire-ipl-ecosystem-pbks-co-owner-ness-wadia-seeks-bcci-action-after-marco-jansens-retirement/articleshow/136310025.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136310037/136310037.jpg",
-    "publishedAt": "2026-11-30T23:27:36Z",
-    "author": "Pranav Shukla"
+    "title": "'I love Indian cricket': Sunil Gavaskar holds back, for now, to avoid further 'turmoil' after Gautam Gambhir's veiled 'NRI' jibe",
+    "description": "He, however, indicated that he could respond after the Border-Gavaskar series between India and Australia, which is India's last scheduled series in the current World Test Championship (WTC) cycle.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-love-indian-cricket-sunil-gavaskar-holds-back-for-now-to-avoid-further-turmoil-after-gautam-gambhirs-veiled-nri-jibe/articleshow/136363989.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136364007/136364007.jpg",
+    "publishedAt": "2026-12-02T07:16:38Z",
+    "author": "Shubhanshu Dwivedi"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Ashwin backs IPL pay model, says league does 'way more' for players",
+    "description": "R Ashwin addressed Marco Jansen's unexpected retirement from the IPL, emphasizing the league's financial support for players. He compared the IPL's remuneration model to that of other leagues, highlighting significant differences in structure and player commi…",
+    "url": "https://m.economictimes.com/news/sports/cricket/ashwin-backs-ipl-pay-model-says-league-does-way-more-for-players/articleshow/136361755.cms",
+    "image": "https://img.etimg.com/thumb/msid-136361834,resizemode-4,width-1200,height-900,imgsize-71338,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-12-02T06:14:40Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Foreign Policy",
+    "title": "Duterte in the Dock",
+    "description": "On trial at the ICC, the former Philippine president remains a popular figure at home.",
+    "url": "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
+    "image": "https://foreignpolicy.com/wp-content/uploads/2026/11/duterte-icc-GettyImages-2294997909.jpg?resize=1200,1200",
+    "publishedAt": "2026-12-02T06:00:16Z",
+    "author": "Joseph Rachman"
   },
   {
     "source": "Dailymail.com",
-    "title": "Fiery private texts, furious cricket WAGs and a 'warning shot' from Pat Cummins' wife: Inside the bitter feud tearing Australian cricket wives apart",
-    "description": "Fiery texts, furious cricket WAGs and Pat Cummins' wife accused of firing a public 'warning shot' at Candice Warner.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16331701/Fiery-private-texts-furious-cricket-WAGs-warning-shot-Pat-Cummins-wife-Inside-bitter-feud-tearing-Australian-cricket-wives-apart.html",
-    "image": "https://i.dailymail.com/1s/2026/11/30/22/112818199-0-image-m-38_1796079297505.jpg",
-    "publishedAt": "2026-11-30T23:00:03Z",
+    "title": "High-profile manager behind cricket greats Ricky Ponting and Justin Langer dies at 63 - after helping secure Tasmania its own AFL team",
+    "description": "James Henderson, the agent who represented Ricky Ponting, Justin Langer and Alastair Clarkson and helped secure Tasmania's AFL team, has died aged 63",
+    "url": "https://www.dailymail.com/sport/cricket/article-16338083/High-profile-manager-cricket-greats-Ricky-Ponting-Justin-Langer-dies-63-helping-secure-Tasmania-AFL-team.html",
+    "image": "https://i.dailymail.com/1s/2026/12/02/04/112848811-0-image-m-73_1796184381579.jpg",
+    "publishedAt": "2026-12-02T04:15:14Z",
     "author": "Josh Alston"
   },
   {
-    "source": "Theme Park Insider",
-    "title": "Here's what to do on a really rainy day at Disneyland",
-    "description": "By Robert Niles: Anyone planning on visiting Disneyland on Tuesday? Bring a poncho. If you have not heard already, the Los Angeles area is expecting a massive storm, starting tonight. Rain and wind will batter the region, with up to six inches of rain expecte…",
-    "url": "https://www.themeparkinsider.com/flume/202611/12793/",
-    "image": "https://www.themeparkinsider.com/art/flume/12793.jpg",
-    "publishedAt": "2026-11-30T21:23:00Z",
+    "source": "The Times of India",
+    "title": "'IPL really compensate you financially very well': R Ashwin amid debate over players skipping league",
+    "description": "Ravichandran Ashwin defended the IPL's payment structure, saying players are compensated extremely well and the league need not worry about overseas stars opting out. Responding to Marco Jansen's decision to step away from the tournament, Ashwin highlighted I…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-really-compensate-you-financially-very-well-r-ashwin-amid-debate-over-players-skipping-league/articleshow/136357099.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136357333/136357333.jpg",
+    "publishedAt": "2026-12-02T03:47:50Z",
+    "author": "Jyotirmoy Halder"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Test cricket is not about expressing yourself,' says Gautam Gambhir",
+    "description": "India head coach Gautam Gambhir appeared to take a veiled swipe at the flamboyant approach associated with Rishabh Pant as he spelt out his philosophy for Test batting: absorb pressure rather than express yourself.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/test-cricket-is-not-about-expressing-yourself-says-gautam-gambhir/articleshow/136356875.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136357078/136357078.jpg",
+    "publishedAt": "2026-12-02T03:36:40Z",
+    "author": "Nitin Naik"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Sunil Gavaskar Sir is one of the greatest': Ex-India cricketer backs Indian legend amid Gautam Gambhir controversy",
+    "description": "Former India batter Manoj Tiwary criticised Gautam Gambhir over his controversial remarks about commentators after India's Test series against New Zealand ended in a draw. Tiwary urged the head coach to maintain respect and composure while defending Sunil Gav…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sunil-gavaskar-sir-is-one-of-the-greatest-ex-india-cricketer-backs-indian-legend-amid-gautam-gambhir-controversy/articleshow/136355303.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136355935/136355935.jpg",
+    "publishedAt": "2026-12-02T02:51:23Z",
+    "author": "Jyotirmoy Halder"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Varanasi's new international cricket stadium gets its first match before 2027 international debut, UP to face Puducherry in U-19 Cooch Behar Trophy from Dec 3; bouncy pitch offers early test for batters",
+    "description": "The newly built International Cricket Stadium in Ganjari will begin hosting competitive matches soon. Uttar Pradesh and Puducherry will play in the under-19 Cooch Behar Trophy from December 3 to 6. The second match, scheduled between Uttar Pradesh and Chhatti…",
+    "url": "https://timesofindia.indiatimes.com/city/varanasi/varanasis-new-international-cricket-stadium-gets-its-first-match-before-2027-international-debut-up-to-face-puducherry-in-u-19-cooch-behar-trophy-from-dec-3-bouncy-pitch-offers-early-test-for-batters/articleshow/136355349.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136355458/136355458.jpg",
+    "publishedAt": "2026-12-02T02:38:36Z",
+    "author": "Rajeev Dikshit,Fazal Khan"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Cricketer Varun Chakravarthy's village moments with his children offer a simple parenting lesson: Why being present, sharing everyday experiences and making time for little adventures can matter more than expensive family outings",
+    "description": "Varun Chakravarthy's recent video features him enjoying simple family activities in Gingee, Tamil Nadu. He showcases moments like riding a bicycle and driving a tractor with his children. These relatable experiences emphasize the value of everyday interaction…",
+    "url": "https://timesofindia.indiatimes.com/life-style/parenting/moments/cricketer-varun-chakravarthys-village-moments-with-his-children-offer-a-simple-parenting-lesson-why-being-present-sharing-everyday-experiences-and-making-time-for-little-adventures-can-matter-more-than-expensive-family-outings/articleshow/136320687.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136320722/136320722.jpg",
+    "publishedAt": "2026-12-02T00:59:44Z",
+    "author": "TOI Lifestyle Desk"
+  },
+  {
+    "source": "The Daily Caller",
+    "title": "Von Miller Waived By Cowboys",
+    "description": "Pass rusher Von Miller, an eight-time Pro Bowler and future Hall of Famer, has been waived by the Dallas Cowboys with only five games remaining.",
+    "url": "https://dailycaller.com/2026/12/01/dallas-cowboys-von-miller-waived-nfl-future-hall-of-famer/",
+    "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FGettyImages-2305727699_cropped.jpg",
+    "publishedAt": "2026-12-02T00:22:16Z",
+    "author": "Andrew Powell"
+  },
+  {
+    "source": "New York Post",
+    "title": "Steelers’ Cam Heyward peels back curtain on Aaron Rodgers-Mike McCarthy drama",
+    "description": "Seven-time Pro Bowler Cam Heyward joined the \"Rich Eisen Show\" on Tuesday to give his side of Rodgers' tempestuous Steelers end.",
+    "url": "https://nypost.com/2026/12/01/sports/steelers-cam-heyward-peels-back-curtain-on-aaron-rodgers-mike-mccarthy-drama/",
+    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42298234.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-02T00:15:24Z",
+    "author": "Andrew Battifarano"
+  },
+  {
+    "source": "The Times of India",
+    "title": "HS2 excavation uncovers Roman settlement with 28kg of pottery and ancient corn dryers at cricket ground",
+    "description": "Recent excavations at Wendover Cricket Ground, part of the HS2 railway project's preparations, unearthed a significant Roman settlement. Archaeologists found over 28kg of pottery, showcasing extensive trade networks. The discovery also included corn dryers, h…",
+    "url": "https://timesofindia.indiatimes.com/science/archaeology/an-excavation-ahead-of-britains-hs2-railway-project-uncovered-the-remains-of-a-roman-settlement-at-a-cricket-ground-with-more-than-28kg-of-ancient-pottery-and-three-stone-built-corn-dryers-among-the-finds/articleshow/136334685.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136335053/136335053.jpg",
+    "publishedAt": "2026-12-01T23:25:00Z",
+    "author": "TOI Science Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Road rage: Auto driver beaten up by 2 men, woman & minor girl with cricket stump in Bengaluru",
+    "description": "Bengaluru road rage: Police arrested 2 men and a woman after an auto driver was assaulted with a cricket stump in HSR Layout; a minor girl was sent to juvenile home.",
+    "url": "https://timesofindia.indiatimes.com/city/bengaluru/road-rage-auto-driver-beaten-up-by-2-men-woman-minor-girl-with-cricket-stump-in-bengaluru/articleshow/136345332.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-01T23:17:00Z",
+    "author": "Times News Network"
+  },
+  {
+    "source": "The Detroit News",
+    "title": "Lions have 10-time Pro Bowler Bobby Wagner in for visit",
+    "description": "Two other players had tryouts with the Lions as they look for a boost on defense.",
+    "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/01/bobby-wagner-detroit-lions-visit-linebacker-seattle-seahawks/93039315007/",
+    "image": "https://s.yimg.com/lo/mysterio/api/247895167a36e50830b809d034bba73c2d4e8cc08ffd5780539a9f96e22956ad/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_news_articles_230%2F34abf55a0540b15460ddb7e7eb8376b4.jpg",
+    "publishedAt": "2026-12-01T22:26:11Z",
+    "author": "Richard Silva"
+  },
+  {
+    "source": "New York Post",
+    "title": "Cowboys waive Von Miller after Thanksgiving calamity to end lackluster tenure",
+    "description": "The eight-time Pro Bowler grew up near Dallas.",
+    "url": "https://nypost.com/2026/12/01/sports/cowboys-waive-von-miller-after-thanksgiving-calamity/",
+    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-z9i1jusaj-1796162159690.jpg?quality=75&strip=all&1796144251&w=1200",
+    "publishedAt": "2026-12-01T22:21:00Z",
+    "author": "Dylan Svoboda"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Cowboys waive Von Miller after Thanksgiving calamity to end lackluster tenure",
+    "description": "The eight-time Pro Bowler grew up near Dallas.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_133bdc7d-f65d-47b3-a3ab-3b79cadc738a",
+    "image": null,
+    "publishedAt": "2026-12-01T22:21:00Z",
     "author": null
   },
   {
-    "source": "ABC News (AU)",
-    "title": "Australia's Lyon replacement labels himself a 'failed wicketkeeper'",
-    "description": "Corey Rocchiccioli has travelled an uncommon path to making Australia's Test squad.",
-    "url": "https://www.abc.net.au/news/2026-12-01/cricket-corey-rocchiccioli-bunnings-keeper-test-squad-lyon/107445370",
-    "image": "https://live-production.wcms.abc-cdn.net.au/ce3fd61b427cff5a42418855a8089510?impolicy=wcms_crop_resize&cropH=2113&cropW=3756&xPos=0&yPos=47&width=862&height=485",
-    "publishedAt": "2026-11-30T20:47:36Z",
+    "source": "Yahoo Entertainment",
+    "title": "ECB, PCB enter long-term strategic partnership to boost cricket development in UAE",
+    "description": "The Emirates Cricket Board and the Pakistan Cricket Board are thrilled to announce their long-term partnership aimed at revitalizing cricket in the UAE. This collaboration will facilitate regular training camps and matches for Pakistani teams while designatin…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_78d01375-a83a-4526-b1ef-494d62a54956",
+    "image": null,
+    "publishedAt": "2026-12-01T22:16:00Z",
     "author": null
+  },
+  {
+    "source": "The New Republic",
+    "title": "ICC Urged to Investigate Trump and Rubio for Aiding Israel’s Crimes",
+    "description": "A human rights group has petitioned the International Criminal Court to hold President Donald Trump and Secretary of State Marco Rubio accountable for their role in Israel’s devastation of Gaza.Democracy for the Arab World Now, a nonprofit organization also r…",
+    "url": "https://newrepublic.com/post/218488/icc-investigate-trump-rubio-israel-crimes",
+    "image": "https://images.newrepublic.com/e91dde6ec5666b765b5c13e3808cb642e539b701.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+    "publishedAt": "2026-12-01T21:37:39Z",
+    "author": "Ellie Quinlan Houghtaling"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+    "description": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+    "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-01T21:13:49Z",
+    "author": "Joseph Stepansky"
+  },
+  {
+    "source": "The Big Lead",
+    "title": "Von Miller facing retirement after Cowboys waive 8-time Pro Bowler",
+    "description": "Could Von Miller be facing retirement after the Dallas Cowboys waive 8-time Pro Bowler?",
+    "url": "https://www.thebiglead.com/von-miller-facing-retirement-cowboys-waive-8-time-pro-bowler/",
+    "image": "https://s.yimg.com/lo/mysterio/api/e4b9912fac049eb6aae57073f17e432512668ef46568bf903ca15107027b4b47/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F00e0056789fc88cc092fddec3532b8fb.jpg",
+    "publishedAt": "2026-12-01T21:13:12Z",
+    "author": "Daniel Sanya"
   }
 ]
 ;
