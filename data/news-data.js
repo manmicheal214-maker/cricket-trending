@@ -1,5 +1,248 @@
 window.cricketNews = [
   {
+    "source": "The Times of India",
+    "title": "Inside Priya Saroj's family home in Karkhiyaon, Varanasi: a large white house with classical columns and a mix of old and new design touches",
+    "description": "On December 4, 2026, Lucknow buzzed with excitement as Priya Saroj, a rising star in the Samajwadi Party, wed cricketer Rinku Singh. Their families orchestrated this grand celebration, a testament to Priya's political ascent since 2022. The couple's backgroun…",
+    "url": "https://timesofindia.indiatimes.com/life-style/home-garden/inside-priya-sarojs-family-home-in-karkhiyaon-varanasi-a-large-white-house-with-classical-columns-and-a-mix-of-old-and-new-design-touches/articleshow/136459149.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136459412/136459412.jpg",
+    "publishedAt": "2026-12-04T15:50:14Z",
+    "author": "TOI Lifestyle Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'They should have spoken up': Paul Farbrace questions Usman Khawaja's delayed ball-tampering claims",
+    "description": "Paul Farbrace also questioned Cricket Australia's decision to reopen the 2017-18 Ashes episode as part of its investigation into the Sandpapergate scandal. He believes it will be difficult to establish the truth after so many years and has asked what the inve…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/they-should-have-spoken-up-paul-farbrace-questions-usman-khawajas-delayed-ball-tampering-claims/articleshow/136459028.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136459177/136459177.jpg",
+    "publishedAt": "2026-12-04T15:43:41Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "BBC News",
+    "title": "Essex paceman Porter agrees contract extension",
+    "description": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/50f5/live/1bb5c490-eff1-11f1-94e8-f5fc2bd6120d.jpg",
+    "publishedAt": "2026-12-04T15:17:59Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "The long rope cut short for Sanju Samson",
+    "description": "Sanju Samson's most prolific phase came earlier this year, during India's title-winning march at the T20 World Cup. He scored an unbeaten 97 against West Indies in a must-win game, then followed it with 89 against England in the semi-final, and struck another…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/the-long-rope-cut-short-for-sanju-samson/articleshow/136458636.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136458741/136458741.jpg",
+    "publishedAt": "2026-12-04T15:16:37Z",
+    "author": "Vishal Menon"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Sanju Samson's 2028 T20 World Cup chances: How damaging could being dropped from India's T20I squad vs SL be?",
+    "description": "With Sanju Samson being dropped for the T20 series against Sri Lanka, here's a look at the opening batter's chances of being part of the 2028 T20 World Cup.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_deef699b-80bc-4334-aa53-2cd8e41ac328",
+    "image": null,
+    "publishedAt": "2026-12-04T15:09:53Z",
+    "author": null
+  },
+  {
+    "source": "BusinessLine",
+    "title": "FSSAI finds expired flavouring at Reliance bottler of ex-cricketer Muttiah Muralitharan",
+    "description": "India’s FSSAI finds expired flavouring at Muralitharan-linked bottler for Reliance Campa soda, prompting disposal and scrutiny.",
+    "url": "https://www.thehindubusinessline.com/news/fssai-finds-expired-flavouring-at-reliance-bottler-of-ex-cricketer-muttiah-muralitharan/article71777965.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/5xobmg/article71778070.ece/alternates/LANDSCAPE_1200/IMG_BL27_Corp_Campa_2_1_EKE0SN8I.jpg",
+    "publishedAt": "2026-12-04T15:08:04Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "CNA",
+    "title": "India replace Iyer with KL Rahul as ODI vice-captain",
+    "description": "Dec 4 : India have handed KL Rahul the one-day international vice-captaincy for the upcoming home white-ball series against Sri Lanka, replacing Shreyas Iyer in the role, the Board of Control for Cricket in India announced on Friday.• Iyer will continue to le…",
+    "url": "https://www.channelnewsasia.com/sport/india-replace-iyer-kl-rahul-odi-vice-captain-6605456",
+    "image": "https://dam.mediacorp.sg/image/upload/s--g5S7cr4O--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T144011Z_1_LYNXMPEMB319L_RTROPTP_3_CRICKET-ODI-IND-ENG.JPG?itok=XpCUrVji",
+    "publishedAt": "2026-12-04T14:40:11Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "IPL 2027 auction: Five star players from SMAT 2026-27 who could get big bids at mini-auction",
+    "description": "With the IPL 2027 mini-auction just two weeks away, here's a look at a few star players from the 2026-27 Syed Mushtaq Ali Trophy for whom teams might be contending.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_06ca7b18-19d6-47e6-af3e-d80ab7fb94d0",
+    "image": null,
+    "publishedAt": "2026-12-04T13:44:19Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Sanju Samson dropped; KL Rahul named vice-captain as India announce squads for Sri Lanka series",
+    "description": "The selection for India's cricket team has been finalised for the upcoming ODI and T20I series against Sri Lanka. Shubman Gill will take the reins as captain of the ODI side, with KL Rahul supporting him as vice-captain. Shreyas Iyer is appointed to lead the …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sanju-samson-dropped-kl-rahul-named-vice-captain-as-india-announce-squads-for-sri-lanka-series/articleshow/136456069.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136456259/136456259.jpg",
+    "publishedAt": "2026-12-04T13:43:47Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Mondoweiss",
+    "title": "As winter storms batter Gaza, displaced families desperately improvise ways to survive the deadly rains",
+    "description": "With every rainfall in Gaza, displaced Palestinians are at risk of flooding, landslides, disease outbreaks, and other disasters that should be preventable.",
+    "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains/",
+    "image": "https://mondoweiss.net/wp-content/uploads/2026/12/021226_Khan_Yunis_TM_0010.jpg",
+    "publishedAt": "2026-12-04T13:35:20Z",
+    "author": "Tareq S. Hajjaj"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "FSSAI finds expired flavouring at Reliance's Campa bottler of ex-cricketer Muralitharan",
+    "description": "India's food safety regulator found expired flavouring at Muthiah Beverage factory, which bottles Reliance's Campa soft drinks. The investigation reveals 215 kg of expired flavouring stored inadequately, risking its use in production. Reliance Consumer Produc…",
+    "url": "https://m.economictimes.com/industry/cons-products/food/fssai-finds-expired-flavouring-at-reliances-campa-bottler-of-ex-cricketer-muralitharan/articleshow/136454649.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-338950,resizemode-75,msid-136454649/industry/cons-products/food/fssai-finds-expired-flavouring-at-reliances-campa-bottler-of-ex-cricketer-muralitharan.jpg",
+    "publishedAt": "2026-12-04T13:03:32Z",
+    "author": "ET Online"
+  },
+  {
+    "source": "CNA",
+    "title": "Bavuma back to lead South Africa in England test series",
+    "description": "Dec 4 : South Africa captain Temba Bavuma and pace bowler Lungi Ngidi have returned to the test squad for this month's home series against England following injuries, Cricket South Africa (CSA) announced on Friday.• Bavuma suffered a calf strain while batting…",
+    "url": "https://www.channelnewsasia.com/sport/bavuma-back-lead-south-africa-in-england-test-series-6605166",
+    "image": "https://dam.mediacorp.sg/image/upload/s--J5QnbydX--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-04T122444Z_1_LYNXMPEMB310C_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=M4EhYyMn",
+    "publishedAt": "2026-12-04T12:24:44Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Bangladesh wins toss and opts to bowl against South Africa in second ODI",
+    "description": "GQEBERHA, South Africa (AP) — Bangladesh captain Litton Das won the coin toss and opted to bowl against South Africa in the second ODI on Friday.The Proteas won the first ODI in East London by six wickets to take a 1-0 lead in the three-match series.",
+    "url": "https://sports.yahoo.com/cricket/articles/bangladesh-wins-toss-opts-bowl-112153742.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+    "publishedAt": "2026-12-04T11:21:53Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "The Times of India",
+    "title": "South Africa vs Bangladesh, SA vs BAN Live Score, 2nd ODI",
+    "description": "Latest cricket news and updates.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-2nd-odi-commentary/liveblog/136451383.cms",
+    "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
+    "publishedAt": "2026-12-04T11:14:34Z",
+    "author": null
+  },
+  {
+    "source": "Dealnews.com",
+    "title": "Blackstone Adventure Ready Collapsible Breakfast Kit for $3 + free shipping w/ $35",
+    "description": "At Walmart, get this Blackstone Adventure Ready Collapsible Breakfast Kit for $3.35. It's the best price we could find by $8. It comes with a 32-oz. collapsible silicone batter dispenser and two adjustable egg rings that connect for omelets, and the whole kit…",
+    "url": "https://www.dealnews.com/Blackstone-Adventure-Ready-Collapsible-Breakfast-Kit-for-3-free-shipping-w-35/22464602.html",
+    "image": "https://d.dlnws.com/64599/1796381901-product-trimmed.jpg?h=996&w=1024",
+    "publishedAt": "2026-12-04T10:58:29Z",
+    "author": null
+  },
+  {
+    "source": "Rock Paper Shotgun",
+    "title": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
+    "description": "The Witcher 3 online multiplayer mod, which first emerged in January and was soon home to towers of stacked Gerries from the River, is finishing out the year strong. Its latest update not only offers the chance to batter your fellow Geralts in arena battles a…",
+    "url": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
+    "image": "https://assetsio.gnwcdn.com/witcher-3-online-mod-pvp-arena-update-02.webp?width=1200&height=1200&fit=crop&quality=100&format=png&enable=upscale&auto=webp",
+    "publishedAt": "2026-12-04T10:34:20Z",
+    "author": "Mark Warren"
+  },
+  {
+    "source": "BBC News",
+    "title": "ECB could block players from Afghanistan league",
+    "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
+    "url": "https://www.bbc.com/sport/cricket/articles/c9vg2d627gn6o",
+    "image": "https://s.yimg.com/lo/mysterio/api/9dbcd8b4a9a708952928709a7538bb9ee8aa3fecc108e61ef4008d4c18e0a863/lightyear_networkapi/resizefill_w1022_h575%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F62b266b3aed0694ab6b3f043bf1bbcfd.jpg_up.jpg",
+    "publishedAt": "2026-12-04T10:17:43Z",
+    "author": "Timothy"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'We finally got some proof': England secretly filmed Australia over ball-tampering suspicions during Ashes",
+    "description": "Paul Farbrace, England's assistant coach during the series, has revealed that the England and Wales Cricket Board (ECB) camera crew was specifically instructed to film Australian fielders. England wanted to understand how Australia were getting the ball to re…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/we-finally-got-some-proof-england-secretly-filmed-australia-over-ball-tampering-suspicions-during-ashes/articleshow/136449019.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136449225/136449225.jpg",
+    "publishedAt": "2026-12-04T10:15:59Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "BBC News",
+    "title": "ECB could block players from Afghanistan league",
+    "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8891/live/e17aaeb0-ef4d-11f1-8981-7532b4bad465.jpg",
+    "publishedAt": "2026-12-04T09:58:59Z",
+    "author": "Stephan Shemilt, Timothy Abraham"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Lhuan-dré Pretorius included, Matthew Breetzke dropped as South Africa announce 16-member squad for England Tests",
+    "description": "Lhuan-dré Pretorius has been included in South Africa's 16-member squad for the three-Test series against England later this month. The young batter will now prepare for the red-ball assignment after being released from the T20I squad for the upcoming Banglad…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/lhuan-dr-pretorius-included-matthew-breetzke-dropped-as-south-africa-announce-16-member-squad-for-england-tests/articleshow/136447761.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136447931/136447931.jpg",
+    "publishedAt": "2026-12-04T09:35:42Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Fox News",
+    "title": "Why Raw Cookie Dough Is Unsafe",
+    "description": "Health experts warn holiday bakers that untreated raw flour in homemade cookie dough and cake batter can carry harmful bacteria like E. coli and salmonella. \n\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+    "url": "https://radio.foxnews.com/2026/12/04/why-raw-cookie-dough-is-unsafe/",
+    "image": "https://static-radio.foxnews.com/radio.foxnews.com/content/uploads/2026/09/FEATURED_IMAGE_FOX_ON_HEALTH.jpg",
+    "publishedAt": "2026-12-04T09:30:04Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "description": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+    "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-04T09:09:16Z",
+    "author": "Al Jazeera Staff"
+  },
+  {
+    "source": "Khabarhub.com",
+    "title": "Nepal suffers seven-wicket defeat against Italy in World Cup qualifier playoff",
+    "description": "KATHMANDU: Nepal suffered a seven-wicket defeat against Italy in its opening match of the ICC Men’s Cricket World Cup Qualifier Playoff on Friday. Italy chased down Nepal’s target of 158 runs in 34.2 overs, losing just three wickets. For Italy, Vian Madsen wa…",
+    "url": "https://english.khabarhub.com/2026/04/577980/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/ICC-Cricket-Nepal-Italy.jpg",
+    "publishedAt": "2026-12-04T08:56:49Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "IPL 2027 auction: Top 10 players to watch and expected bidding battles between teams",
+    "description": "A look at 10 players to watch at the IPL 2027 auction and the potential bidding battles between franchises.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-auction-top-10-players-watch-expected-bidding-battles/1b98311fd5a02176928fa236",
+    "image": "https://s.yimg.com/lo/mysterio/api/761fd15549a63ddcbc1b32cc735018147ac99731417c5c38fd46f3927051bbe3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbc572d695bb0ffbd50fe4aec39be8838",
+    "publishedAt": "2026-12-04T08:38:11Z",
+    "author": "Anselm Noronha"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Explained: Why Bangladesh players will not play in IPL 2027 after being excluded from final mini-auction players list",
+    "description": "No Bangladeshi cricketer has been included in the final list of players for the upcoming IPL 2027 mini-auction.",
+    "url": "https://www.cricketnews.com/en/cricket/news/explained-why-bangladesh-players-not-play-ipl-2027-mini-auction/23fbd766ad3cf48bbbac7fe0",
+    "image": "https://s.yimg.com/lo/mysterio/api/d50041d168db685c343f4e948b28a47ce930daa38a3c641dddc6a0f6025fa3dc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F591308259852426efcc2bc64e65e439c",
+    "publishedAt": "2026-12-04T08:22:34Z",
+    "author": "Ritabrata_Banerjee"
+  },
+  {
+    "source": "USA Today",
+    "title": "Former Commanders Pro Bowler signs with NFC rival",
+    "description": "Bobby Wagner is back. And he's staying in the NFC.",
+    "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/04/commanders-pro-bowler-bobby-wagner-signs-lions/93080546007/",
+    "image": "https://s.yimg.com/lo/mysterio/api/27f3d68342908b1b8440aa5e9a65236188fbac506fafa73a070053391e3b8153/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F53f809163d547246dacb0cf7153837f6.jpg",
+    "publishedAt": "2026-12-04T08:00:40Z",
+    "author": "Bryan Manning, Commanders Wire"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'New PUMA in town': Vaibhav Sooryavanshi replaces Virat Kohli as Neymar and Usain Bolt welcome India wonderkid to PUMA family",
+    "description": "Vaibhav Sooryavanshi joins PUMA, becoming the latest Indian cricket star to join a brand family that includes Neymar and Usain Bolt.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_67d86da5-10eb-4062-82b9-c424fce7b436",
+    "image": null,
+    "publishedAt": "2026-12-04T07:29:36Z",
+    "author": null
+  },
+  {
     "source": "Khabarhub.com",
     "title": "Nepal sets Italy a target of 158 runs in World Cup qualifier playoff",
     "description": "KATHMANDU: Nepal has set a target of 158 runs for Italy in its opening match of the ICC Men’s Cricket World Cup Qualifier Playoff today. After losing the toss and being asked to bat first, Nepal was bowled out for 157 runs in 46.3 overs at the Tribhuvan Unive…",
@@ -25,195 +268,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136443134/136443134.jpg",
     "publishedAt": "2026-12-04T06:30:16Z",
     "author": "TOI Lifestyle Desk"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots as captain",
-    "description": "Krishnamachari Srikkanth has pointed fingers at Gautam Gambhir, claiming his actions have played a role in Virat Kohli's premature exit from Test cricket. Srikkanth conveyed his discontent regarding the insufficient farewell for Kohli, who he believes was wro…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb3f0ca1-ee89-4537-9878-732e2e85f358",
-    "image": null,
-    "publishedAt": "2026-12-04T06:23:00Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "IPL 2027 auction: Franchises leave all Bangladesh players out of final list",
-    "description": "The 11 Bangladesh players who had put their names forward were Hasan Mahmud, Parvez Hossain Emon, Ripon Mondol, Rishad Hossain, Saif Hassan, Shak Mahedi Hasan, Shamim Hossain, Shoriful Islam, Tanzim Hasan Sakib, Towhid Hridoy and Md Rubel. None of them found …",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e93682b3-6504-4ddd-9910-411345b69a30",
-    "image": null,
-    "publishedAt": "2026-12-04T06:00:00Z",
-    "author": null
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "No Bangladesh players in final IPL auction list as India-Dhaka ties remain strained",
-    "description": "Twelve Bangladeshi players registered for the Indian Premier League auction but did not appear in the final list. Their omission reflects the ongoing tensions between Bangladesh and India since the political upheaval in 2024. Additionally, Bangladesh was excl…",
-    "url": "https://m.economictimes.com/news/sports/cricket/no-bangladesh-players-in-final-ipl-auction-list-as-india-dhaka-ties-remain-strained/articleshow/136441629.cms",
-    "image": "https://img.etimg.com/thumb/msid-136441661,resizemode-4,width-1200,height-900,imgsize-84446,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-12-04T05:25:37Z",
-    "author": "AFP"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series",
-    "description": "Ishan Kishan is reportedly set to bat at No. 4 ahead of Shreyas Iyer in India's upcoming ODI series against Sri Lanka.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ishan-kishan-shreyas-india-wicket-keeper-batter-no-4-sri-lanka-series/ed728bd8d0486f6a717d2160",
-    "image": "https://s.yimg.com/lo/mysterio/api/3a3d7a27c6b1faf039cd24cf21ae819a48cf9e99209e7e6d8a0b54e1945b8202/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8c80a3384732b9e18f2cba04666e21e5",
-    "publishedAt": "2026-12-04T04:34:07Z",
-    "author": "Anselm Noronha"
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "NZ Cricket: Legends’ concern referred to independent hearing body over NZ20 legal threat",
-    "description": "NZ Cricket has referred a complaint from former players to an independent hearing body.",
-    "url": "https://www.nzherald.co.nz/sport/cricket/nz-cricket-legends-concern-referred-to-independent-hearing-body-over-nz20-legal-threat/5MX6KSRCYBB43EAV3M6KWHFA44/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/EFZBI777FFFVBIB4HJYF5N6KN4.JPG?auth=64f7869b86808d332b3c604071be3ded31deb379960c384f720d76b796384d68",
-    "publishedAt": "2026-12-04T04:32:46Z",
-    "author": "Alex Powell"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen's shock IPL exit",
-    "description": "Ben Stokes has expressed support for players who choose to focus on their international careers. He highlighted the decisions of Marco Jansen and Harry Brook to step away from IPL commitments. Stokes stated that increasing demands on players necessitate such …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/no-issue-with-players-making-such-decisions-ben-stokes-reacts-to-marco-jansens-shock-ipl-exit/articleshow/136438917.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136438954/136438954.jpg",
-    "publishedAt": "2026-12-04T03:47:00Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "Nepal to bat first against Italy in ODI qualifier playoff opener",
-    "description": "KATHMANDU: Nepal will bat first against Italy in their opening match of the ICC Men’s Cricket World Cup Qualifier Playoffs after Italy won the toss and elected to field. Nepal will take the field without all-rounder Dipendra Singh Airee, who is not included i…",
-    "url": "https://english.khabarhub.com/2026/04/577946/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-Italy.jpg",
-    "publishedAt": "2026-12-04T03:12:58Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Do I really need to be doing this any more?': Ben Stokes on Pat Cummins captaincy dilemma",
-    "description": "Ben Stokes expressed his support for Pat Cummins as he faces renewed criticism regarding the Sandpapergate scandal. Stokes highlighted the immense pressure that comes with leading an international cricket team during difficult times. He suggested that ongoing…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/do-i-really-need-to-be-doing-this-any-more-ben-stokes-on-pat-cummins-captaincy-dilemma/articleshow/136438424.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136438438/136438438.jpg",
-    "publishedAt": "2026-12-04T03:10:09Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Pitches will always be flat': Ex-cricketer's conspiracy theory after NZ tour",
-    "description": "Aakash Chopra has expressed his unease over the pitches used in India's Test tour of New Zealand, pointing to the possibility that commercial interests swayed the preparation of very batting-friendly surfaces. The drawn matches in Wellington and Christchurch …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/pitches-will-always-be-flat-ex-cricketers-conspiracy-theory-on-indias-overseas-tests/articleshow/136437819.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136437844/136437844.jpg",
-    "publishedAt": "2026-12-04T02:37:10Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Ex-South Africa captain calls Warner 'one of the worst blokes in cricket'",
-    "description": "Four South African cricketing greats have had their say on the sandpaper saga that has again plagued Australian cricket, with former captain Graeme Smith calling David Warner \"one of the worst blokes in cricket\".",
-    "url": "https://www.abc.net.au/news/2026-12-04/south-africa-cricket-greats-critical-of-australia-sandpaper-saga/107461736",
-    "image": "https://live-production.wcms.abc-cdn.net.au/6c643ea3e852cb97ba3f9aba0b369afb?impolicy=wcms_crop_resize&cropH=2389&cropW=4247&xPos=0&yPos=221&width=862&height=485",
-    "publishedAt": "2026-12-04T02:19:09Z",
-    "author": "Michael Doyle"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "yorkerapi 0.1.7",
-    "description": "Python client for the YorkerAPI Cricket data API. No dependencies.",
-    "url": "https://pypi.org/project/yorkerapi/0.1.7/",
-    "image": null,
-    "publishedAt": "2026-12-04T01:53:03Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Packers Get Unexpected Injury News on Pro Bowler",
-    "description": "The Green Bay Packers had a mini-bye week after their Week 12 matchup against the Los Angeles Rams. However, veteran cornerback Keisean Nixon popped up on the injury report with a foot issue. He was not listed on the injury report on Wednesday, but was limite…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c31f48a2-8abc-46f6-bd01-25843923b988",
-    "image": null,
-    "publishedAt": "2026-12-04T01:01:56Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots as captain",
-    "description": "Krishnamachari Srikkanth has pointed fingers at Gautam Gambhir, claiming his actions have played a role in Virat Kohli's premature exit from Test cricket. Srikkanth conveyed his discontent regarding the insufficient farewell for Kohli, who he believes was wro…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-shubman-gill-to-keep-coach-in-check/articleshow/136437051.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136437077/136437077.jpg",
-    "publishedAt": "2026-12-04T00:56:38Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Warner snubbed from IPL auction list, Beardman fetches max base price",
-    "description": "David Warner is left off the IPL's list of 282 players ahead of the December 16 auction, putting his future in the competition in jeopardy.",
-    "url": "https://www.abc.net.au/news/2026-12-04/cricket-warner-snubbed-ipl-auction-shortlist-beardman-max-price/107461148",
-    "image": "https://live-production.wcms.abc-cdn.net.au/44e825c0c4cc480082c83cebcbca23c2?impolicy=wcms_crop_resize&cropH=1991&cropW=3539&xPos=0&yPos=137&width=862&height=485",
-    "publishedAt": "2026-12-04T00:41:55Z",
-    "author": null
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "Nepal set for World Cup Qualifier Playoff challenge",
-    "description": "KATHMANDU: The ICC Cricket World Cup Qualifier Playoff is set to begin in Nepal today (Friday), marking an important milestone for the national cricket team in its journey towards the 2027 ICC Men’s Cricket World Cup. More than just another international tour…",
-    "url": "https://english.khabarhub.com/2026/04/577915/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Qualify-Nepal-e1796312093239.jpg",
-    "publishedAt": "2026-12-04T00:15:13Z",
-    "author": null
-  },
-  {
-    "source": "Houston Chronicle",
-    "title": "Barry Warner, Houston's brash ‘Sportsmouth,' dies on 83rd birthday after 40 years on air",
-    "description": "Jim Nantz remembered Warner as ‘amazingly impactful.' Warner gave Nantz a Jiminy Cricket keepsake before his first network broadcast in 1985.",
-    "url": "https://www.houstonchronicle.com/sports/article/barry-warner-houston-sports-radio-22563435.php",
-    "image": "https://s.yimg.com/lo/mysterio/api/3960cba1070b62b82fd505d9b4671f2d02fce42a21242987dc9da1468595a870/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhouston_chronicle_hearst_715%2F46a610f23e64968bcd06e998aed3c085.jpg",
-    "publishedAt": "2026-12-04T00:03:58Z",
-    "author": "David Barron"
-  },
-  {
-    "source": "The Punch",
-    "title": "Cricket: Nigeria U-19 girls hit camp ahead of 2027 World Cup",
-    "description": "Nigeria’s Junior Female Yellow Greens begin camp in Benin with 18 players ahead of the 2027 ICC U-19 Women’s T20 World Cup in Bangladesh and Nepal.\n\nRead More: https://punchng.com/cricket-nigeria-u-19-girls-hit-camp-ahead-of-2027-world-cup/",
-    "url": "https://punchng.com/cricket-nigeria-u-19-girls-hit-camp-ahead-of-2027-world-cup/",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/03193837/Cricket_1796323117-872x630.webp",
-    "publishedAt": "2026-12-03T23:53:33Z",
-    "author": "Abiodun Adewale"
-  },
-  {
-    "source": "Rlsbb.cc",
-    "title": "The Madame Blanc Mysteries S05E06 720p WEB H264-iNSiDiOUS",
-    "description": "Season 5, Episode 06 – “Ashes to Ashes”A cricket match turns deadly when Harry dies after being struck by Jeremy’s delivery. Jean suspects foul play and questions everyone at the club, where players and spectators have alibis. Meanwhile, Lou fears Trevor’s gi…",
-    "url": "https://post.rlsbb.cc/the-madame-blanc-mysteries-s05e06-720p-web-h264-insidious/",
-    "image": null,
-    "publishedAt": "2026-12-03T20:43:23Z",
-    "author": "Robotnico"
-  },
-  {
-    "source": "The Times of India",
-    "title": "UP drub Saurashtra, top Group B standings",
-    "description": "Uttar Pradesh beat Saurashtra by 31 runs in Men’s U-23 State A Trophy Elite T20, topping Group B; Chikara 64, Yadav 79*, Veer 5/39.",
-    "url": "https://timesofindia.indiatimes.com/city/lucknow/up-drub-saurashtra-top-group-b-standings/articleshow/136433796.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-03T19:46:22Z",
-    "author": "TNN"
-  },
-  {
-    "source": "The Times of India",
-    "title": "T-20 Cricket: Diamond club to clash with Olympic today",
-    "description": "Diamond Club vs Olympic (Regd) in Kanpur final of Surendra Singh Yadav Memorial T20 for V-Guard Trophy after semi-final wins.",
-    "url": "https://timesofindia.indiatimes.com/city/kanpur/t-20-cricket-diamond-club-to-clash-with-olympic-today/articleshow/136433532.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-03T19:30:17Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Karnataka beat Chandigarh by 4 wickets in U23 T20",
-    "description": "Karnataka beat Chandigarh by 4 wickets in Men’s U23 T20 Trophy, chasing 170 with 173/6 in 19.2 overs; Harish Kumar hit 55 for Chandigarh.",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/karnataka-beat-chandigarh-by-4-wickets-in-u23-t20/articleshow/136433014.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-03T18:54:26Z",
-    "author": "TNN"
   }
 ]
 ;
