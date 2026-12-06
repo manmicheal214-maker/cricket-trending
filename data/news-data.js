@@ -1,5 +1,77 @@
 window.cricketNews = [
   {
+    "source": "Dailymail.com",
+    "title": "ST MIRREN 0 HEARTS 5: Vrancken's demolition men strike again to batter Buddies and maintain free-scoring run",
+    "description": "When Hearts really turn it on, they have demonstrated time and time again that they are an unstoppable force.",
+    "url": "https://www.dailymail.com/sport/football/article-16347879/ST-MIRREN-0-HEARTS-5-Vranckens-demolition-men-strike-batter-Buddies-maintain-free-scoring-run.html",
+    "image": "https://i.dailymail.com/1s/2026/12/05/20/112924665-0-image-a-54_1796501979322.jpg",
+    "publishedAt": "2026-12-05T20:25:00Z",
+    "author": "Kevin Mckenna"
+  },
+  {
+    "source": "Rlsbb.cc",
+    "title": "James Martins Saturday Morning S09E57 1080p WEB-DL H264-7VFr33104D",
+    "description": "Season 9, Episode 57 – The Christmas decorations are up as James cooks beef cheeks for cricket legend Lord Ian Botham. Also on the menu is salt-baked celeriac for beloved wildlife TV presenter Michaela Strachan. Christmas cake is James' masterclass, and chefs…",
+    "url": "https://post.rlsbb.cc/james-martins-saturday-morning-s09e57-1080p-web-dl-h264-7vfr33104d/",
+    "image": null,
+    "publishedAt": "2026-12-05T19:31:56Z",
+    "author": "Robotnico"
+  },
+  {
+    "source": "Rt-english.com",
+    "title": "ICC’s ‘perversion of justice’ undermines its credibility – ex-US official (VIDEO)",
+    "description": "Steve Gill says the ICC targets certain countries and individuals while major powers remain outside its jurisdiction, raising questions over selective justice",
+    "url": "https://rt-english.com/news/649724-icc-perversion-justice-steve-gill/",
+    "image": "https://mf.b37mrtl.ru/files/2026.12/article/6b14473f203027490b439de4.png",
+    "publishedAt": "2026-12-05T19:09:02Z",
+    "author": "RT"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Soulfeel Cricket Academy beat Inspire CA to win Azim Gold Cup title; Rahul Khandelwal, Jayant Tambi hit fifties in final",
+    "description": "Soulfeel Cricket Academy won the 18th Azim Gold Cup in Jaipur, beating Inspire CA by 7 wickets as Rahul Khandelwal and Jayant Tambi hit 74s.",
+    "url": "https://timesofindia.indiatimes.com/city/jaipur/soulfeel-cricket-academy-beat-inspire-ca-to-win-azim-gold-cup-title-rahul-khandelwal-jayant-tambi-hit-fifties-in-final/articleshow/136488182.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136488181/136488181.jpg",
+    "publishedAt": "2026-12-05T18:34:25Z",
+    "author": "TNN"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Inside LSG-DC's IPL 2027 trade: Kuldeep Yadav reveals Sanjiv Goenka's 4-year pursuit that led to Rishabh Pant swap deal",
+    "description": "After being traded to LSG earlier this year by the Delhi Capitals, Kuldeep Yadav has revealed how Sanjiv Goenka pursued him for 4 years to bring him to Lucknow.",
+    "url": "https://www.cricketnews.com/en/ipl/news/inside-lsg-dc-ipl-trade-kuldeep-yadav-reveals-sanjiv-goenka-rishabh-pant/e6cc4823612f4ff5c89e8fec",
+    "image": "https://s.yimg.com/lo/mysterio/api/6051ede5045038588bda36fd8a47b39b0afd42055c4748c029529a9d64771c8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Faa9a45415c589781659fd21870fcb04c",
+    "publishedAt": "2026-12-05T17:56:18Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Rinku Singh reveals he took Harshit Rana's help to impress Priya Saroj: 'I didn't know how to talk to a girl'",
+    "description": "Not every romance starts with a dramatic, movie-style confession. Sometimes, it kicks off with a tagged Instagram story, a lot of second-guessing, and a teammate quietly handling the replies. For Indian cricketer Rinku Singh and Samajwadi Party MP Priya Saroj…",
+    "url": "https://timesofindia.indiatimes.com/relationships/rinku-singh-reveals-he-took-harshit-ranas-help-to-impress-priya-saroj-i-didnt-know-how-to-talk-to-a-girl/photostory/136486509.cms",
+    "image": "https://static.toiimg.com/photo/https://static.toiimg.com/thumb/msid-136487046,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "publishedAt": "2026-12-05T17:46:12Z",
+    "author": "Save Share Aa Text Size Small Medium Large"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'I was captain once upon a time, and then I am not': Rohit Sharma's message for Harmanpreet Kaur",
+    "description": "In a video shared by the International Cricket Council (ICC) on Instagram, Rohit Sharma recalled his own experience of losing the captaincy. He said he had shifted his focus to batting and contributing to the team, keeping his goal of playing in the World Cup…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur/articleshow/136486652.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136486940/136486940.jpg",
+    "publishedAt": "2026-12-05T17:44:34Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "The Times of India",
+    "title": "MLA questions 16-day water release into Bhadra canal without ICC nod",
+    "description": "Harihar MLA BP Harish questions release of 380 cusecs of water into Bhadra Left Bank Canal without ICC approval; slams district leaders for remaining silent",
+    "url": "https://timesofindia.indiatimes.com/city/hubballi/mla-questions-16-day-water-release-into-bhadra-canal-without-icc-nod/articleshow/136486923.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-05T17:42:08Z",
+    "author": "TIMES NEWS NETWORK"
+  },
+  {
     "source": "The Times of India",
     "title": "Vrinda Dinesh, Tanisha Singh power India A to 3-0 series sweep with eight-wicket win over England A",
     "description": "In an outstanding display, India A completed a dominant clean sweep over England A, winning the women’s T20 series 3-0. The team successfully chased down a daunting target of 196 runs, finishing with eight wickets to spare. Vrinda Dinesh was a sensation, scor…",
@@ -196,78 +268,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/a1c0a277473f967f7fb24acec1815ba60bbbd3007d291830669f17d40fc69366/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fde3c2906c9d52e9670e955c57f05f35f",
     "publishedAt": "2026-12-05T08:44:27Z",
     "author": "Anselm Noronha"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'I’m done': Cricketer who made Test debut alongside Ricky Ponting says Mark Waugh's comment led to retirement, Waugh denies claim",
-    "description": "Retired Australian cricketer Mark Waugh has denied claims made by former teammate Stuart Law that a comment from the batter prompted him to retire from",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/im-done-cricketer-who-made-test-debut-alongside-ricky-ponting-says-mark-waughs-comment-led-to-retirement-waugh-denies-claim/articleshow/136474447.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136474503/136474503.jpg",
-    "publishedAt": "2026-12-05T08:25:45Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jersey suffer big UAE loss in opening qualifier",
-    "description": "Jersey have a tough start to their ICC Cricket World Cup Qualifier Play-off campaign after \"comprehensively\" losing by eight wickets to the UAE.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cm752xp9wkreo",
-    "image": "https://s.yimg.com/lo/mysterio/api/caca47218909b7d64c84dcef252f5f9086bc0e393e70c15cf95ada32acdf1bc0/lightyear_networkapi/resizefill_w1096_h616%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fe423213ac3c3874c2d7c97b14a3d6856.jpg_up.jpg",
-    "publishedAt": "2026-12-05T08:13:36Z",
-    "author": "Brent Pilnick BBC Sport"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jersey suffer big UAE loss in opening qualifier",
-    "description": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ab5f/live/3e0a8e90-f082-11f1-9b2c-21ae2dafa001.jpg",
-    "publishedAt": "2026-12-05T08:08:56Z",
-    "author": "Brent Pilnick"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "IND vs SL: Sanju Samson out from T20Is, KL Rahul rises in ODI pecking order",
-    "description": "India Leave Out T20 World Cup Hero Samson, Elevate Rahul in ODIs",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b485ce8d-7455-4779-b9f1-69d23e0312c0",
-    "image": null,
-    "publishedAt": "2026-12-05T08:06:00Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Totally a regressive step': Ex-cricketer questions India's decision to recall Ravindra Jadeja",
-    "description": "Ravindra Jadeja has made a comeback to India's ODI squad for the forthcoming series against Sri Lanka, igniting debates about Axar Patel's omission despite his commendable performances. Former cricketer Dodda Ganesh openly voiced his disagreement with the sel…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/totally-a-regressive-step-ex-cricketer-questions-indias-decision-to-recall-ravindra-jadeja/articleshow/136474608.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136474672/136474672.jpg",
-    "publishedAt": "2026-12-05T08:03:17Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Last big thing to tick off': Pat Cummins eyes historic BGT triumph in India",
-    "description": "Pat Cummins has pinpointed the Border-Gavaskar Trophy in India as a vital goal for Australia's cricket team, emphasizing the importance of this series for the squad's World Test Championship hopes and the careers of veteran players. With their last win dating…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/last-big-thing-to-tick-off-pat-cummins-eyes-historic-border-gavaskar-trophy-triumph-in-india/articleshow/136473917.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136473969/136473969.jpg",
-    "publishedAt": "2026-12-05T07:24:43Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'They needed to remove Shreyas Iyer': Dinesh Karthik reveals reason behind vice-captaincy snub",
-    "description": "The Indian ODI team has seen a leadership change, with Shreyas Iyer losing his vice-captaincy to KL Rahul. Dinesh Karthik hinted that this shift might create an opportunity for Ishan Kishan to join the batting lineup at number four, praising Iyer’s impactful …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/they-needed-to-remove-shreyas-iyer-dinesh-karthik-reveals-reason-behind-vice-captaincy-snub/articleshow/136473264.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136473292/136473292.jpg",
-    "publishedAt": "2026-12-05T06:41:34Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "ICC suspends Bangladesh spinner Aliss Al Islam with immediate effect; here's why",
-    "description": "Aliss was reported for a suspected illegal bowling action after making his ODI debut against Afghanistan in Sharjah on October 21. He subsequently underwent an assessment, which confirmed that his action did not comply with the regulations.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/icc-suspends-bangladesh-spinner-aliss-al-islam-with-immediate-effect-heres-why/articleshow/136472199.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136472284/136472284.jpg",
-    "publishedAt": "2026-12-05T05:49:56Z",
-    "author": "Shubhanshu Dwivedi"
   }
 ]
 ;
