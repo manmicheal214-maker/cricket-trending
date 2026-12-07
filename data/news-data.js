@@ -1,5 +1,149 @@
 window.cricketNews = [
   {
+    "source": "Khabarhub.com",
+    "title": "ICC World Cup Qualifier Play-off: Nepal set Uganda 210-run target",
+    "description": "KATHMANDU: Powered by an impressive 90-run knock from opener Kushal Bhurtel, Nepal have set Uganda a target of 210 runs in the ICC World Cup Qualifier Play-off. After winning the toss and opting to field at the TU International Cricket Ground in Kirtipur, Uga…",
+    "url": "https://english.khabarhub.com/2026/06/578179/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Kushal-Cricket.jpg",
+    "publishedAt": "2026-12-06T07:06:19Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "‘She will do everything right…’ Kirti Azad after Mamata’s warning of action against cross-voting",
+    "description": "<p>Former cricketer and TMC MP Kirti Azad reacts to former West Bengal Chief Minister Mamata Banerjee’s warning of action against party MLAs who cross-voted. Azad expresses confidence in Mamata’s leadership, saying she will do everything right.</p>",
+    "url": "https://economictimes.indiatimes.com/news/short-videos/she-will-do-everything-right-kirti-azad-after-mamatas-warning-of-action-against-cross-voting/videoshow/136495064.cms",
+    "image": "https://img.etimg.com/thumb/msid-136495064,width-1200,height-900,overlay-economictimes/news/short-videos/she-will-do-everything-right-kirti-azad-after-mamatas-warning-of-action-against-cross-voting.jpg",
+    "publishedAt": "2026-12-06T06:57:02Z",
+    "author": "ET Online"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Sri Lanka parliament passes law to pave way for new cricket administration after corruption allegations; what it means",
+    "description": "The bill, passed on Saturday, provides for a 14-member governing board that will include professionals from outside cricket and at least two women, according to a parliamentary statement.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sri-lanka-parliament-passes-law-to-pave-way-for-new-cricket-administration-after-corruption-allegations-what-it-means/articleshow/136494625.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136494805/136494805.jpg",
+    "publishedAt": "2026-12-06T06:44:04Z",
+    "author": "Shubhanshu Dwivedi"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Gambhir’s battles off the pitch are doing Indian cricket no favours",
+    "description": "medium nocaption Indian cricket coach Gautam Gambhir’s press conference at Christchurch was as ill-judged as getting cleaned up trying a premeditated",
+    "url": "https://timesofindia.indiatimes.com/toi-plus/sports/gambhirs-battles-off-the-pitch-are-doing-indian-cricket-no-favours/articleshow/136494187.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136494245/136494245.jpg",
+    "publishedAt": "2026-12-06T05:53:07Z",
+    "author": "Ronojoy Sen"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'A few more years': Ravindra Jadeja's big hint after India recall amid retirement questions",
+    "description": "Ravindra Jadeja has been recalled to India's ODI squad for the upcoming series against Sri Lanka. His return follows an absence from the team during the New Zealand series. While there was speculation regarding his selection over Axar Patel, Jadeja remains fo…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/a-few-more-years-ravindra-jadejas-big-hint-after-india-recall-amid-retirement-questions/articleshow/136494170.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136494220/136494220.jpg",
+    "publishedAt": "2026-12-06T05:48:19Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Gurnoor Brar - Suryansh Shedge trade: Which IPL team benefits the most? PBKS or GT",
+    "description": "PBKS gain an Indian fast bowler while GT address their need for a finisher. Which team gets the better deal?",
+    "url": "https://www.cricketnews.com/en/cricket/news/gurnoor-brar-suryansh-shedge-trade-which-ipl-team-benefits-most-pbks-or-gt/179ee1550dede6069de18e4b",
+    "image": "https://s.yimg.com/lo/mysterio/api/fe62bd3952ac94e4e119681f02675f3b25a1af3ff9c1d28cce521b7a13bf2c9a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5ca0bcf148adad3529ae072b0381ee4e",
+    "publishedAt": "2026-12-06T05:37:27Z",
+    "author": "Anselm Noronha"
+  },
+  {
+    "source": "Lifesciencesworld.com",
+    "title": "Where do squirrels go in high winds?",
+    "description": "Where Do Squirrels Go in High Winds? When fierce winds batter the landscape, squirrels seek refuge primarily in tree cavities, dense foliage, and underground burrows, all strategically chosen to minimize exposure and ensure survival. Understanding these haven…",
+    "url": "https://www.lifesciencesworld.com/where-do-squirrels-go-in-high-winds/",
+    "image": null,
+    "publishedAt": "2026-12-06T05:22:25Z",
+    "author": "Ava Reynolds"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
+    "description": "Javed Akhtar has taken a strong stance in favor of Sunil Gavaskar during the ongoing debate triggered by Gautam Gambhir's remarks about past cricketers. Akhtar praised Gavaskar's impact and leadership in cricket history. With backlash mounting against Gambhir…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/apologise-or-resign-javed-akhtars-blunt-message-to-gautam-gambhir-over-sunil-gavaskar-row/articleshow/136493364.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136493393/136493393.jpg",
+    "publishedAt": "2026-12-06T04:49:35Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Sehwag's legacy honoured: India great wins Lifetime Achievement award at TOISA 2026",
+    "description": "Virender Sehwag was celebrated at the Times of India Sports Awards 2026 with the Lifetime Achievement award, marking his groundbreaking contributions to cricket and his remarkable record of more than 17,000 international runs. The event also highlighted India…",
+    "url": "https://timesofindia.indiatimes.com/sports/toisa/virender-sehwags-fearless-legacy-honoured-india-great-wins-lifetime-achievement-award-at-toisa-2026/articleshow/136492269.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136493341/136493341.jpg",
+    "publishedAt": "2026-12-06T04:40:52Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "VVS Laxman's golden touch: Former India cricketer wins Mentor of the Year at TOISA 2026",
+    "description": "VVS Laxman has been honoured with the prestigious Mentor of the Year award at the Times of India Sports Awards 2026. Under his guidance, the Indian men's cricket team successfully retained their gold medal at the Asian Games in Aichi-Nagoya. Additionally, he …",
+    "url": "https://timesofindia.indiatimes.com/sports/toisa/vvs-laxmans-golden-touch-former-india-cricketer-wins-mentor-of-the-year-at-toisa-2026/articleshow/136492028.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136493077/136493077.jpg",
+    "publishedAt": "2026-12-06T04:25:20Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Scoring 0 and 1 like binary code': Ex-cricketer's warning to CSK over Livingstone",
+    "description": "As IPL 2027 approaches, Aakash Chopra expresses his worries about Liam Livingstone's lack of form, especially after his move to Chennai Super Kings. He highlights CSK's challenge of blending veteran players with emerging talents amidst several roster changes,…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/0-and-1-like-binary-code-ex-india-cricketers-blunt-warning-to-csk-over-liam-livingstone/articleshow/136492447.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136492462/136492462.jpg",
+    "publishedAt": "2026-12-06T03:08:47Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "NZ Cricket: Chief executive Geoff Allott rejects consortium’s ‘rebel’ Kiwi Big Bash League bid",
+    "description": "A high-profile consortium is keen for New Zealand investment in Australia's T20 league.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/nz-cricket-chief-executive-geoff-allott-rejects-consortium-behind-rebel-kiwi-big-bash-league-bid/HCHDNMPUOJBVJLGPDIBVOMLZWA/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/JBO3GOMFLNARDC7QC6H45LHWR4.jpg?auth=91392f04945825a1cd343422a94b7606b6b50d346d35e6f73cb972fbbce0de3c",
+    "publishedAt": "2026-12-06T03:01:00Z",
+    "author": "Alex Powell"
+  },
+  {
+    "source": "Gossiplankanews.com",
+    "title": "The bill to change the Sri Lanka cricket administration structure has been passed",
+    "description": "Putting an end to the traditional structure that has existed so far in Sri Lanka's cricket administration, a decisive step in reforming the sport under a new legal framework was marked yesterday (05) in Parliament. Following a three-hour second reading debate…",
+    "url": "https://english.gossiplankanews.com/2026/12/the-bill-to-change-sri-lanka-cricket.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tor8NFc2b77Eht5wzqsQBEk0bpn-N_-qw09sJfTQFhHIRerkCYZBHIQySLbeuU7UT0oqIzOCsVhr9dQYTeELkVcyNwwBe1kFNF6iu9HYp-7vpwWoFTwv3QrKPMSRBQwI0dxCtr2M2PxDkl1Y82Lhc5KRGQbFccAlMVcLxr=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-06T03:00:09Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Heinrich Klaasen powers Gulf Giants to top of table with revenge win over Knight Riders",
+    "description": "Gulf Giants triumphed with a solid six-wicket victory over Abu Dhabi Knight Riders at Zayed Cricket Stadium. Led by the impressive bowling of Alzarri Joseph and Azmatullah Omarzai, the Giants managed to limit the Knight Riders to a total of 177 runs. Heinrich…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/heinrich-klaasen-powers-gulf-giants-to-top-of-table-with-revenge-win-over-knight-riders/articleshow/136491815.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136491826/136491826.jpg",
+    "publishedAt": "2026-12-06T01:49:01Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Tough to let him go': PBKS co-owner explains Gujarat Titans trade ahead of auction",
+    "description": "Punjab Kings have made a bold decision, trading Suryansh Shedge to Gujarat Titans for fast bowler Gurnoor Singh Brar. This trade comes in response to the loss of Arshdeep Singh and Marco Jansen, aiming to enhance Punjab’s bowling strength. Gurnoor’s impressiv…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/tough-to-let-him-go-punjab-kings-co-owner-explains-gujarat-titans-trade-ahead-of-auction/articleshow/136491745.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136491757/136491757.jpg",
+    "publishedAt": "2026-12-06T01:24:09Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "Khabarhub.com",
+    "title": "Nepal facing Uganda in World Cup Qualifier Playoff clash today",
+    "description": "KATHMANDU: Nepal will take on Uganda in their second match of the ICC Men’s Cricket World Cup Qualifier Playoff One-Day Tournament on Sunday. The match is scheduled to begin at 9:15 am at the Tribhuvan University International Cricket Ground in Kirtipur. Both…",
+    "url": "https://english.khabarhub.com/2026/06/578138/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2026/11/Cricket-Nepal.jpg",
+    "publishedAt": "2026-12-06T00:59:02Z",
+    "author": null
+  },
+  {
     "source": "Dailymail.com",
     "title": "ST MIRREN 0 HEARTS 5: Vrancken's demolition men strike again to batter Buddies and maintain free-scoring run",
     "description": "When Hearts really turn it on, they have demonstrated time and time again that they are an unstoppable force.",
@@ -124,150 +268,6 @@ window.cricketNews = [
     "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bates2.jpg?ve=1&tl=1",
     "publishedAt": "2026-12-05T15:27:48Z",
     "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Gambhir’s battles off the pitch are doing Indian cricket no favours",
-    "description": "Indian cricket coach Gautam Gambhir’s press conference at Christchurch was as ill-judged as getting cleaned up trying a premeditated reverse sweep.",
-    "url": "https://timesofindia.indiatimes.com/home/sunday-times/all-that-matters/gambhirs-battles-off-the-pitch-are-doing-indian-cricket-no-favours/articleshow/136483925.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136483933/136483933.jpg",
-    "publishedAt": "2026-12-05T14:53:57Z",
-    "author": "Ronojoy Sen"
-  },
-  {
-    "source": "Sylhetmirror.com",
-    "title": "Side strain sidelines Shoriful for ODI series",
-    "description": "Bangladesh’s pace plans for the remainder of their South Africa Details \nThe post Side strain sidelines Shoriful for ODI series appeared first on SYLHETMIRROR.COM.",
-    "url": "https://sylhetmirror.com/2026/12/05/side-strain-sidelines-shoriful-for-odi-series/",
-    "image": "http://sylhetmirror.com/files/uploads/2026/12/errtg.jpg",
-    "publishedAt": "2026-12-05T14:24:19Z",
-    "author": "Enamul Haque Renu"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "‘Only Gautam Gambhir has been able to do so’: Ex-TN batter backs India head coach after Kris Srikkanth's brutal criticism",
-    "description": "Former CSK star and TN batter Subramanian Badrinath backs India head coach Gautam Gambhir as the latter comes under fire from former India captain Kris Srikanth.",
-    "url": "https://www.cricketnews.com/en/cricket/news/subramaniam-badrinath-defends-gautam-gambhir-kris-srikkanth-criticism/522899681bd23f80f6891b4e",
-    "image": "https://s.yimg.com/lo/mysterio/api/2ba2afe256470853fe62d3aad8734d1bbca729560e25071e485a766455bd99ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F58d021d32cf196873d9da7b7989045e7",
-    "publishedAt": "2026-12-05T14:11:01Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Twistedsifter.com",
-    "title": "Her Friend Saw a Cricket in Class, Panicked, and Demanded She Kill It—So When She Refused, Her Friend Got Angry and Stopped Talking to Her",
-    "description": "Her friend is being way too dramatic. \nThe post Her Friend Saw a Cricket in Class, Panicked, and Demanded She Kill It—So When She Refused, Her Friend Got Angry and Stopped Talking to Her appeared first on TwistedSifter.",
-    "url": "https://twistedsifter.com/2026/12/her-friend-saw-a-cricket-in-class-panicked-and-demanded-she-kill-it-so-when-she-refused-her-friend-got-angry-and-stopped-talking-to-her/",
-    "image": "https://twistedsifter.com/wp-content/uploads/2026/11/Cricket.jpg",
-    "publishedAt": "2026-12-05T13:15:43Z",
-    "author": "Michael Levanduski"
-  },
-  {
-    "source": "USA Today",
-    "title": "ABC's 'Good Morning America' features Kansas City Chiefs Pro Bowler",
-    "description": "ABC's 'Good Morning America' features Kansas City Chiefs Pro Bowler Trey Smith | @EdEastonJr",
-    "url": "https://chiefswire.usatoday.com/story/sports/nfl/chiefs/2026/12/05/abcs-good-morning-america-features-kansas-city-chiefs-pro-bowler-trey-smith/93054918007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/e21c7c880ee93e15179057e764cb31fa27d4f226edf1029828adb3f3ae017ee3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkansas_city_chiefs_wire_usa_today_sports_articles_178%2F7fccf30db7dacaf4696d22108cb6bb23.jpg",
-    "publishedAt": "2026-12-05T13:00:38Z",
-    "author": "Ed Jr Easton, Chiefs Wire"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Lhuan-dre Pretorius scripts history, becomes youngest cricketer to score centuries in all three formats",
-    "description": "In a remarkable achievement, Lhuan-dre Pretorius has become the youngest cricketer to score centuries in all three international formats for South Africa at just 20 years old. He made an impressive ODI debut against Bangladesh, amassing 124 runs and aiding hi…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/tristan-stubbs-breaks-david-millers-record-with-historic-136-against-bangladesh-in-2nd-odi/articleshow/136480636.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136481724/136481724.jpg",
-    "publishedAt": "2026-12-05T12:55:44Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Mohammed Azharuddeen's Syed Mushtaq Ali Trophy heroics put him in IPL auction spotlight",
-    "description": "Mohammed Azharuddeen has dazzled in the Syed Mushtaq Ali Trophy, boasting an impressive average of 64 that marks a significant turnaround from past seasons. Embracing his role as an opener, his newfound confidence has led to a series of consistent performance…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mohammed-azharuddeens-syed-mushtaq-ali-trophy-heroics-put-him-in-ipl-auction-spotlight/articleshow/136481169.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136481204/136481204.jpg",
-    "publishedAt": "2026-12-05T12:52:05Z",
-    "author": "Vishal Menon"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "T20 International Cricket Series: Nepal ‘A’ thrash Thailand by 76 runs",
-    "description": "KATHMANDU: Nepal ‘A’ registered its second consecutive victory in the ongoing Gelephu Men’s T20 International Cricket Series in Bhutan, defeating Thailand by 76 runs on Saturday. Nepal had earlier defeated hosts Bhutan by 99 runs in its opening match to maint…",
-    "url": "https://english.khabarhub.com/2026/05/578109/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/nepal-A-cricket-e1796473762791.jpg",
-    "publishedAt": "2026-12-05T12:29:29Z",
-    "author": null
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "IPL 2027: Gurnoor Brar set to join Punjab Kings, Suryansh Shedge likely to move to Gujarat Titans",
-    "description": "Gurnoor Singh Brar is moving from Gujarat Titans to Punjab Kings in a player trade. Suryansh Shedge will switch from Punjab Kings to Gujarat Titans as part of the deal. Both franchises are addressing specific gaps in their squads ahead of the next IPL season.…",
-    "url": "https://m.economictimes.com/news/sports/cricket/ipl-2027-gurnoor-brar-set-to-join-punjab-kings-suryansh-shedge-likely-to-move-to-gujarat-titans/articleshow/136479953.cms",
-    "image": "https://img.etimg.com/thumb/msid-136479998,resizemode-4,width-1200,height-900,imgsize-70838,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-12-05T12:13:49Z",
-    "author": "PTI"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc",
-    "description": "Pat Cummins has observed an impressive shift in India's Test batting order since the Cheteshwar Pujara era. This change is rooted in increased exposure to white-ball cricket and the IPL, promoting familiarity among the players. He noted the current generation…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-remark-to-mitchell-starc/articleshow/136478354.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136478505/136478505.jpg",
-    "publishedAt": "2026-12-05T11:17:34Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-    "description": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
-    "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307587512-1796462807_a9b14c-1796463694.jpg?resize=1200%2C630&quality=80",
-    "publishedAt": "2026-12-05T10:44:10Z",
-    "author": "AFP"
-  },
-  {
-    "source": "The Times of India",
-    "title": "First team ever in ODIs: Shubman Gill's India on brink of making history against Sri Lanka",
-    "description": "A win in any one of the three matches will take India to the 100-win mark against Sri Lanka. No team has achieved the feat against a single opponent in ODI cricket so far.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/first-team-ever-in-odis-shubman-gills-india-on-brink-of-making-history-against-sri-lanka/articleshow/136476753.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136476753/136476753.jpg",
-    "publishedAt": "2026-12-05T10:36:12Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Taking on the world's best': Daryl Mitchell relishes Australia challenge as New Zealand eye historic Test series win",
-    "description": "Daryl Mitchell is brimming with excitement as New Zealand gears up for a thrilling Test series against rival Australia. With an eye on climbing the ICC World Test Championship standings, this series represents a pivotal opportunity for New Zealand to secure t…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/taking-on-the-worlds-best-daryl-mitchell-relishes-australia-challenge-as-new-zealand-eye-historic-test-series-win/articleshow/136476776.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136476986/136476986.jpg",
-    "publishedAt": "2026-12-05T10:13:32Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Mohammed Siraj posts two-word message after India selection for Sri Lanka series",
-    "description": "Mohammed Siraj has returned to India's limited-overs squads after being excluded from the Test series against New Zealand. The fast bowler shared a motivational message on social media and is looking forward to the upcoming matches. Siraj enjoys a strong reco…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mohammed-siraj-posts-two-word-message-after-india-selection-for-sri-lanka-series/articleshow/136476446.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136476772/136476772.jpg",
-    "publishedAt": "2026-12-05T10:02:51Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-    "description": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
-    "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b13ccc761419-1796459719.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-05T09:27:29Z",
-    "author": "Al Jazeera Staff"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "When is the next IPL mega auction? Every Indian Premier League mega auction years listed",
-    "description": "When will the next IPL mega auction take place? A look at the previous mega auction years and when the next one is expected.",
-    "url": "https://www.cricketnews.com/en/cricket/news/when-next-ipl-mega-auction-every-auction-years-listed/42b7799dfe41f95c6a40eb62",
-    "image": "https://s.yimg.com/lo/mysterio/api/a1c0a277473f967f7fb24acec1815ba60bbbd3007d291830669f17d40fc69366/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fde3c2906c9d52e9670e955c57f05f35f",
-    "publishedAt": "2026-12-05T08:44:27Z",
-    "author": "Anselm Noronha"
   }
 ]
 ;
