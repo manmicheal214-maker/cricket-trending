@@ -1,5 +1,266 @@
 window.cricketNews = [
   {
+    "source": "ABC News (AU)",
+    "title": "Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited",
+    "description": "Australia's men's Test cricket captain Pat Cummins will be addressing the media from Perth ahead of the first Test match against New Zealand, which begins tomorrow. Follow live.",
+    "url": "https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562",
+    "image": "https://live-production.wcms.abc-cdn.net.au/231d15534a99aa91c3797caf06908134?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+    "publishedAt": "2026-12-08T05:00:25Z",
+    "author": "Michael Doyle"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Stay humble, focus on cricket, remain disciplined: Vaibhav Sooryavanshi shares Amit Shah's advice after New Delhi meeting",
+    "description": "Vaibhav Sooryavanshi met Union Home Minister Amit Shah in New Delhi. During this meeting, Shah advised him to remain humble, focused, and disciplined in his cricket career. Sooryavanshi expressed gratitude for this valuable interaction and the support his fam…",
+    "url": "https://m.economictimes.com/news/sports/cricket/stay-humble-focus-on-cricket-remain-disciplined-vaibhav-sooryavanshi-shares-amit-shahs-advice-after-new-delhi-meeting/articleshow/136548353.cms",
+    "image": "https://img.etimg.com/thumb/msid-136548352,resizemode-4,width-1200,height-900,imgsize-102890,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-12-08T04:57:50Z",
+    "author": "ANI"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Stay humble, focus on cricket': Vaibhav Sooryavanshi reveals Amit Shah's advice after family meeting",
+    "description": "Vaibhav Sooryavanshi, a promising young cricketer, recently met Union Home Minister Amit Shah with his family. During the meeting, Shah advised him to remain humble and disciplined while pursuing his cricket career. Sooryavanshi's father emphasised the import…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/stay-humble-focus-on-cricket-vaibhav-sooryavanshi-reveals-amit-shahs-advice-after-family-meeting/articleshow/136547719.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136548091/136548091.jpg",
+    "publishedAt": "2026-12-08T04:45:27Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Sports lawyers slam sandpaper forum as wait for answers drags on",
+    "description": "As the Australian Cricketers Association waits for answers on Cricket Australia's sandpaper forum almost two weeks after it was announced, leading sports lawyers believe the forum lacks rigour and legal protection for players.",
+    "url": "https://www.abc.net.au/news/2026-12-08/cricket-australia-sandpaper-forum-legal-cummins-bancroft/107473236",
+    "image": "https://live-production.wcms.abc-cdn.net.au/da289d0e9a86dce977c2e8b4f18a78e5?impolicy=wcms_crop_resize&cropH=2057&cropW=3657&xPos=0&yPos=0&width=862&height=485",
+    "publishedAt": "2026-12-08T04:38:42Z",
+    "author": "David Mark"
+  },
+  {
+    "source": "Google News",
+    "title": "S Sreesanth Namedrops MS Dhoni In Huge Advice For Sanju Samson After T20I Snub - NDTV Sports",
+    "description": "<ol><li>S Sreesanth Namedrops MS Dhoni In Huge Advice For Sanju Samson After T20I Snub  NDTV Sports\r\n</li><li>India’s squads for Muthoot FinCorp white-ball series against SL announced  BCCI\r\n</li><li>India vs Sri Lanka: Ishan, Shreyas and the No 4 quandary  T…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHItZUVvdDBxSExUaGpSSXF1Vk9HZ1FnNmhZYkpfb3p6Tl83VC04dnUwa0JvWFpVTWt5NE9jU0Q2YTh3OENrNmVpbElXNU9XQkl6dDhjYzFLNkhJZUdqbXlxRHZETzhjai05TWpxQkJrWENqS3FybUJiZWhfcXZHUjI2TnBYNlZISWhEamloVE1TcElkMjZyZXBKVnFLNkN0V0FIeDNMMVc4dWJPX3RoSVdRRTJwTnZuQk9B?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDDwkf_LJvES-xYo93WJOfeBRgh7mZ_YYE5yR2PWRVvc6zRz4hHi5ROFS8PM-g4CLCFFbBl7O6BNW-JxXOfnjsYTOtHCA7b",
+    "image": null,
+    "publishedAt": "2026-12-08T04:33:15Z",
+    "author": null
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "The nervous wait for news about young cricketer struck by lightning",
+    "description": "Zane Perrett remains in a critical condition after being struck by lightning, with his family overwhelmed by support from the Tamworth community.",
+    "url": "https://www.abc.net.au/news/2026-12-08/zane-perrett-lightning-strike-community-support/107473156",
+    "image": "https://live-production.wcms.abc-cdn.net.au/6002aba027fa72046732d5770bd934e0?impolicy=wcms_crop_resize&cropH=2304&cropW=4096&xPos=0&yPos=384&width=862&height=485",
+    "publishedAt": "2026-12-08T04:05:51Z",
+    "author": "Peter Sanders, Kristy Reading, Juno Robertson"
+  },
+  {
+    "source": "The Times of India",
+    "title": "IPL Auction: Will SMAT stars hit jackpot in Goa?",
+    "description": "The Syed Mushtaq Ali T20 Trophy has put a spotlight on several uncapped players like Satyanarayana Raju and Ashwin Hebbar, who have shone brightly during the tournament. As the IPL auction approaches on December 16, franchises are keenly watching these talent…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-will-smat-stars-hit-jackpot-in-goa/articleshow/136546656.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136546798/136546798.jpg",
+    "publishedAt": "2026-12-08T03:27:16Z",
+    "author": "Gaurav Gupta"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Chandigarh crush Meghalaya by 123 runs",
+    "description": "Chandigarh beat Meghalaya by 123 runs in Men’s U23 State A Trophy T20 in Hyderabad; Kaushik 76, Bhandari 63* power 224/3, Duggal 4/13 skittle 101.",
+    "url": "https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-crush-meghalaya-by-123-runs/articleshow/136540423.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540423/136540423.jpg",
+    "publishedAt": "2026-12-08T02:57:07Z",
+    "author": "TNN"
+  },
+  {
+    "source": "CNA",
+    "title": "Former all-rounder Oram named New Zealand women's coach",
+    "description": "Dec 8 : Former New Zealand all-rounder Jacob Oram has been appointed head coach of the women's cricket team until October 2029, New Zealand Cricket (NZC) said on Tuesday.Oram, currently the men's team bowling coach, will take up the role on January 11 followi…",
+    "url": "https://www.channelnewsasia.com/sport/former-all-rounder-oram-named-new-zealand-womens-coach-6621351",
+    "image": "https://dam.mediacorp.sg/image/upload/s--PrUkAmgm--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-08T025333Z_2_LYNXMPEMB706Y_RTROPTP_3_CRICKET-TWENTY20.JPG?itok=wjVFRcXN",
+    "publishedAt": "2026-12-08T02:53:33Z",
+    "author": null
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "The freak accident that claimed the life of an Aussie boy during cricket training - as his grieving family's wish for the game not to be changed is honoured by a coroner",
+    "description": "Nothing could have been done to prevent the death of teenage boy who was struck in the neck and killed during cricket training, a coroner has foun",
+    "url": "https://www.dailymail.com/sport/cricket/article-16352655/The-freak-accident-claimed-life-Aussie-boy-cricket-training-grieving-familys-wish-game-not-changed-honoured-coroner.html",
+    "image": "https://i.dailymail.com/1s/2026/12/08/02/112958951-0-image-m-246_1796696464552.jpg",
+    "publishedAt": "2026-12-08T02:42:26Z",
+    "author": "Tara Cosoleto"
+  },
+  {
+    "source": "Gossiplankanews.com",
+    "title": "Sangakkara reveals political interference in cricket selections",
+    "description": "Former Sri Lanka captain Kumar Sangakkara stated that there were political interferences in national cricket team selections during his playing career, while participating in a local television program which was also attended by Sports Minister Sunil Kumara G…",
+    "url": "https://english.gossiplankanews.com/2026/12/sangakkara-reveals-political.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uYTjqXjt2nOy8G6Yb7az-CAiKl3_a_ZmI-zQGV28_jeCQdS_Oba2OyKbdFVvx7rMl3AFWonojJKnpkp8BhLKMla2tPj5-96FV69VBa_wgIKa7dL8PsmE79kfiRv472NKcKtm6BriCJnmqgohvaJoZ3nm26_NlUg3eEDhE=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-08T02:35:14Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "Google News",
+    "title": "Stay humble: Home Minister Amit Shah's advice to Vaibhav Sooryavanshi - India Today",
+    "description": "<ol><li>Stay humble: Home Minister Amit Shah's advice to Vaibhav Sooryavanshi  India Today\r\n</li><li>Cricket Prodigy Vaibhav Sooryavanshi Meets Home Minister Amit Shah  Pragativadi\r\n</li><li>New Delhi: Vaibhav Sooryavanshi Meets Amit Shah In New Delhi #Galler…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivgFBVV95cUxQQk5WVTd2UUZpQkpYRDFOYUtxVWF6eXczYVkwajJ0ODNETkRZOWNhdDc4dk9vRTNCYUxiMm9LVUFQdk1RT21Fck9fR0FvcjRMRUlwci15a3o1TkN2enFUWnk4dHUzSmlBRWtkc1llYkRNbnFxS0hBZW9TcURaWXVHZXpGTFEyZ0doU2tWSjl6dWExNGdiZFV3bVQ5UXhGYVVPUGphMk1OR0lJUzdIY0djenlkZXkxYzJsYWRJUEp30gHDAUFVX3lxTE9nOFlVaTJCTGRJVXRFYVhLVjNWQThCTVM0SUlzaGVoT1BycE04QzRrTVlYa2NYbGNxdlNkYWpkQmtFdWhQS0MteDNuYzJQVHllNkVfcGRsN2ViOWlSUEgtbTRwdFpGaERpakYxcHhmaXp0UGxpWDBKYzByQVVRNUxBN1ZWcUk1aml0UjJyNVdXVklFbTRLZ21Tck5uRFp1dmtUSzA2VDNiV0x0SU1sREstYkZpQ1F0anJ2SkFvNEpZX0FURQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCPW3wH8GWOxhoFysTufkazM2DTAHrtr77gvIUAAHxx-Vup7A2_9BcuhPggmqQ5qjF4REVjyVF9NwAjp9FySWQAk79SnRJu",
+    "image": null,
+    "publishedAt": "2026-12-08T02:33:56Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Ram Charan and Vaibhav Sooryavanshi's viral interaction in Delhi; fans praise young cricketer's gesture - VIDEO",
+    "description": "On December 7 in New Delhi, Ram Charan and Vaibhav Sooryavanshi garnered accolades at an awards ceremony, their engaging exchange captivating fans from both the film and cricket spheres. Following this, Vaibhav had the privilege of meeting Union Home Minister…",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/ram-charan-and-vaibhav-sooryavanshis-viral-interaction-in-delhi-fans-praise-young-cricketers-gesture-video/articleshow/136545920.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136545931/136545931.jpg",
+    "publishedAt": "2026-12-08T02:29:08Z",
+    "author": "TOI Entertainment Desk"
+  },
+  {
+    "source": "Google News",
+    "title": "Ram Charan and Vaibhav Sooryavanshi's viral interaction in Delhi; fans praise young cricketer's gesture - - The Times of India",
+    "description": "<ol><li>Ram Charan and Vaibhav Sooryavanshi's viral interaction in Delhi; fans praise young cricketer's gesture -  The Times of India\r\n</li><li>Vaibhav Sooryavanshi shares special moment with Telugu superstar Ram Charan as both win NDTV Indian of the Year awa…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqAJBVV95cUxQYnBvX0FuSWdpLVZnamoweWZGTzBacC1PbHdEdGhaekNwRkp0Vy04a1ZCdnpBYWdRNDFrV21keTRyM0ZIdldPcXRKa0tkekZ5RjhqT3Z1OG5oMnhGeHN4ZlZEeUN6MVlCWUw2cHFHVTh2M1V5RmVFTWJ1c1NhcjM1NkItSjRlWl9tNGJ1UzJCU0oteGVyZGlLOWRsYnRMemNaUl9PXzZnRFFIYUUyMUZhdDRaTXB3ZE5FSUVQYXJsdko1ZUFFM0ljZGRINE5jQk02cmktOEZYNGJrZThHVzJ5OVNEN0JEZ0Zzb3owRW1nTFlOMHdGbmxuS0llV3hQWUxjVDVpeDEtV0NZd1hxclhDbExqZ1k1aV8tQjdRYTdQdWlScGtXUExzUg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAbPKgTJOYWZBUjKE7bVohf5TDpCP0javlU_6ONsF0BNZ1H0Y_wZYYYrmWtkm3llR4zL30kLst6e8kNXyZUak5tELxO8AjP",
+    "image": null,
+    "publishedAt": "2026-12-08T02:23:00Z",
+    "author": null
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "How to watch and follow Test cricket this summer with all the start times",
+    "description": "Here is what you need to know about the four-Test series, which begins tomorrow in Perth.",
+    "url": "https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932",
+    "image": "https://live-production.wcms.abc-cdn.net.au/519540369ce64f6fcb27a6de78068f3e?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+    "publishedAt": "2026-12-08T02:10:26Z",
+    "author": "Michael Doyle"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Baroda cricket hero once worked as plumber for ₹90 daily wage",
+    "description": "Baroda’s Safvan Patel, once a ₹90/day plumber, won Player of the Match vs Andhra in the Syed Mushtaq Ali Trophy final, inspiring a rise to stardom.",
+    "url": "https://timesofindia.indiatimes.com/city/vadodara/baroda-cricket-hero-once-worked-as-plumber-for-90-daily-wage/articleshow/136540189.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540186/136540186.jpg",
+    "publishedAt": "2026-12-08T02:02:08Z",
+    "author": "Tushar Tere"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Joe Burrow’s Sideline Outburst Caught on Camera as Bengals Lose to Browns",
+    "description": "Cincinnati Bengals quarterback Joe Burrow went viral for all the wrong reasons on Sunday. The three-time Pro Bowler could not hide his frustration as his team failed to score from the 1-yard line late in the first half. The Bengals ultimately settled for a 19…",
+    "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-sideline-outburst-caught-013437201.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7c9de01f04444b65a7b499c3bb7f95e26419e2a56a6ff6121ee02dec325a27bf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgridiron_heroics_307%2F8dbd47ade312e560f09dd323fb7318bd.jpg",
+    "publishedAt": "2026-12-08T01:34:37Z",
+    "author": "Paolo Songco"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Which team has the biggest purse in IPL 2027 mini auction?",
+    "description": "With the IPL 2027 mini-auction just one week away, here are the teams that have the biggest IPL purses ahead of 16th December.",
+    "url": "https://www.cricketnews.com/en/cricket/news/which-team-biggest-purse-ipl-2027-mini-auction/aff0a3d4e5bfdad771452891",
+    "image": "https://s.yimg.com/lo/mysterio/api/c053bd14c3763c665a1dd28f8ecfe9ab22c9e07db7d80d94b71fc2c98612cd18/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8255124f3962d89920791945e6ddd5da_up.jpg",
+    "publishedAt": "2026-12-08T01:30:01Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Vinod Kambli health update: Doctor shares major news about former India cricketer",
+    "description": "Vinod Kambli is currently participating in an intensive neuro-rehabilitation program at Jupiter Hospital in Thane. The hospital reports that he is feeling motivated and is responding well to treatment. Kambli is undergoing various rehabilitation therapies, wh…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vinod-kambli-health-update-doctor-shares-major-news-about-former-india-cricketer/articleshow/136535361.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136535509/136535509.jpg",
+    "publishedAt": "2026-12-08T01:06:08Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Google News",
+    "title": "Vinod Kambli health update: Doctor shares major news about former India cricketer - The Times of India",
+    "description": "<ol><li>Vinod Kambli health update: Doctor shares major news about former India cricketer  The Times of India\r\n</li><li>Vinod Kambli says he is \"completely first-class\" after brain clot scare: What doctors want every Indian family to know about strokes  The T…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTlNyZlRka3RLd1VZUmNfTlBNR3FHd0FTTFgyZUtMUmw1cWZfS3IzOWs0SERYYWNLc0RtSTVjWVpCZ1h5cm01OTZOMlFqNXRaMENCNnBud0Rma1RRS0FKVG8zNFgzVktoaUt1SHpheW5pYm94NWxtQTJYMFRQYWpQSkZkZlQ3b2l0cFlYWl84X2tFNnpSVVFuMlZoQ0lFOTRjWGd3YUxaY2NzMzhfZVI2cUFnNlM5VGJpMVJxR2lqaUk5R0VIel95aHlMVWZuOUtYOXotOUktOUh6OWJuaVJwb0h4ZDhUa204bUZPaEtrb1kzcDNZ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCQeLr6allE_mZYJ3An9ESZPoY7RrKfSpNjeqJCFgkwZT1jYsTUdjGAIfgxIFUw4Yaa9uysQk9q_ZCbh5ndb_xBAj27rhDX",
+    "image": null,
+    "publishedAt": "2026-12-08T01:00:00Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "7 Jharkhand cricketers to go under hammer at IPL 2027 auction",
+    "description": "Seven Jharkhand cricketers, including Robin Minz and Shikhar Mohan, enter IPL 2027 auction final list as uncapped players at Rs 30 lakh base price.",
+    "url": "https://timesofindia.indiatimes.com/city/ranchi/7-jharkhand-cricketers-to-go-under-hammer-at-ipl-2027-auction/articleshow/136539661.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136539660/136539660.jpg",
+    "publishedAt": "2026-12-07T23:50:09Z",
+    "author": "Manpreet Bhatia"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Centimetres from WBBL glory, Tahlia Wilson eyes baggy green",
+    "description": "Tahlia Wilson's WBBL season ended just shy of a remarkable rescue, but Alyssa Healy believes the wicketkeeper has what it takes for international cricket.",
+    "url": "https://www.abc.net.au/news/2026-12-08/tahlia-wilson-alyssa-healy-australian-selection-wbbl/107469844",
+    "image": "https://live-production.wcms.abc-cdn.net.au/ca9361d8425405da3f68b43090950a1e?impolicy=wcms_crop_resize&cropH=1184&cropW=2104&xPos=0&yPos=1122&width=862&height=485",
+    "publishedAt": "2026-12-07T22:46:20Z",
+    "author": "Kelly Fuller"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Student dies during cricket match; heart attack suspected",
+    "description": "22-year-old JAGSoM student Shreyansh Gupta dies after collapsing during hostel cricket match in Bengaluru; heart attack suspected; students allege negligence.",
+    "url": "https://timesofindia.indiatimes.com/city/bengaluru/student-dies-during-cricket-match-heart-attack-suspected/articleshow/136538967.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538959/136538959.jpg",
+    "publishedAt": "2026-12-07T22:39:00Z",
+    "author": "Times News Network"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "BCCI to hold IPL stakeholders' meeting in Goa on Dec 15; to felicitate Jay Shah",
+    "description": "The meeting, to discuss plans regarding the celebrations around the landmark 20th year of the IPL, was originally scheduled for Oct 15 in Mumbai, but was postponed at that time. In a letter to the state units, BCCI secretary Devajit Saikia said the meeting wo…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fc9028d9-b6bb-4c29-bfe8-196d8b344c37",
+    "image": null,
+    "publishedAt": "2026-12-07T22:23:00Z",
+    "author": null
+  },
+  {
+    "source": "BBC News",
+    "title": "Former England captain Knight retires from cricket",
+    "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
+    "url": "https://www.bbc.com/sport/cricket/articles/cqwy4w0jzvxvo",
+    "image": "https://s.yimg.com/lo/mysterio/api/ffc3c1a8da63c692772f821beed36cb6cd42a827eb0bed181d03ad4c955bc99f/lightyear_networkapi/resizefill_w805_h453%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F66cd68da9f9d9ca0acb048001a3b2dc0.jpg_up.jpg",
+    "publishedAt": "2026-12-07T21:56:47Z",
+    "author": "Elizabeth Botcherby BBC Sport journalist, Ffion"
+  },
+  {
+    "source": "BBC News",
+    "title": "Former England captain Knight retires from cricket",
+    "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/84d4/live/dbf1da90-eb1f-11f1-bf04-65a057babcf8.jpg",
+    "publishedAt": "2026-12-07T21:56:26Z",
+    "author": "Elizabeth Botcherby, Ffion Wynne"
+  },
+  {
+    "source": "Google News",
+    "title": "Naim ton, Jaker fifty drag Bangladesh to 271 - Cricinfo",
+    "description": "<ol><li>Naim ton, Jaker fifty drag Bangladesh to 271  Cricinfo\r\n</li><li>RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary  Cricbuzz\r\n</li><li>South Africa vs Bangladesh, 3rd ODI LIVE score: Ball-by-ball commentary; Real-time updates  Sp…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxNV3F4a0ZkRm1HV25PaXA0VXZVTzItc0VZczdIdmVLZ3BfZTVoNGw5ai01N3UzT2JfMnlwd3oyYzgtUkM0RTIxcEQ1b3MycG84QnJsX3ZXYk9xUXRWR28wXzMzd2I4SlktcFFxQTdNQjlxVHFIV3EtODZqU0pETWpuUmNBWDhZN0RJWm8tT0NoZ2xLSlBWSmFEOVpGWG5IMXVfT0JJcnBtTF9XODdfWHB1UllqbFhDMWdzS1B4YWpDWXJ0ZFFndFZMZjRR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAyL_JS_atBXdGPwRixt5IAKnWhhLcOQXAQCybIJ_YZrysnbS-Jfdv_Zeca1UwmqQtt-XzBaHyMKxDa2xi8hFvt-DSRbMKH",
+    "image": null,
+    "publishedAt": "2026-12-07T21:37:00Z",
+    "author": null
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "Jacob Oram appointed White Ferns head coach on two-year contract",
+    "description": "His first assignment is the inaugural ICC Women’s Champions Trophy in February.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/jacob-oram-appointed-white-ferns-head-coach-on-two-year-contract/XYDX3IOON5GVVGELCXHHPYGWTM/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/QCDTAX2OMVDNVOG5MK5H7SBYFY.jpg?auth=1f0c283c0be9b712f5c43d225608894ca3131d66453d1a2c3b059abd4372b287",
+    "publishedAt": "2026-12-07T21:30:00Z",
+    "author": null
+  },
+  {
+    "source": "Slashdot.org",
+    "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
+    "description": "ICC states adopt resolution for trying to mitigate or delay US sanctionsReuters ICC open to talks with US over Trump sanctions but vows to protect independenceThe Hill ICC is willing to talk to the US about sanctions but will not concede independenceAP News G…",
+    "url": "https://slashdot.org/firehose.pl?op=view&id=186995675",
+    "image": null,
+    "publishedAt": "2026-12-07T20:33:05Z",
+    "author": "feedfeeder"
+  },
+  {
     "source": "Google News",
     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
     "description": "<ol><li>Live Cricket Score, Schedule, Latest News, Stats & Videos  Cricbuzz\r\n</li><li>Qeshile, van Vuuren, Stubbs star as South Africa hold nerve  Cricinfo\r\n</li><li>Recent Match Report - South Africa vs Bangladesh 3rd ODI 2026 | cricinfo.com  ESPN\r\n</li><li>…",
@@ -7,204 +268,6 @@ window.cricketNews = [
     "image": null,
     "publishedAt": "2026-12-07T20:08:41Z",
     "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Goyal, Kartik power UP to thrilling win over Jharkhand",
-    "description": "UP U-23 beat Jharkhand by 3 wickets in Elite T20, chasing 229 as Bhavy Goyal hit 77 and Kartik Yadav smashed 40* off 9.",
-    "url": "https://timesofindia.indiatimes.com/city/lucknow/goyal-kartik-power-up-to-thrilling-win-over-jharkhand/articleshow/136541303.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136541302/136541302.jpg",
-    "publishedAt": "2026-12-07T20:00:08Z",
-    "author": "Fazal Khan"
-  },
-  {
-    "source": "The Times of India",
-    "title": "BCCI U-16 Vijay Merchant Trophy: Sachin Meena, Anjaneya Sharma fifties help Rajasthan amass 440 in first innings against Karnataka",
-    "description": "Rajasthan posted 440 vs Karnataka in the BCCI U-16 Vijay Merchant Trophy as Sachin Meena (87) and Anjaneya Sharma (64) hit fifties; Karnataka 197/4.",
-    "url": "https://timesofindia.indiatimes.com/city/jaipur/bcci-u-16-vijay-merchant-trophy-sachin-meena-anjaneya-sharma-fifties-help-rajasthan-amass-440-in-first-innings-against-karnataka/articleshow/136540901.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540899/136540899.jpg",
-    "publishedAt": "2026-12-07T19:17:10Z",
-    "author": "Suhas Nayse"
-  },
-  {
-    "source": "The Times of India",
-    "title": "BCCI U-23 T20 Trophy: Opener Sachin Yadav’s unbeaten century steers Rajasthan to nine-wicket win over Gujarat",
-    "description": "Sachin Yadav’s unbeaten 113 powers Rajasthan to a nine-wicket win over Gujarat in the BCCI U-23 T20 Trophy in Pune, chasing 185 with ease.",
-    "url": "https://timesofindia.indiatimes.com/city/jaipur/bcci-u-23-t20-trophy-opener-sachin-yadavs-unbeaten-century-steers-rajasthan-to-nine-wicket-win-over-gujarat/articleshow/136540794.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540793/136540793.jpg",
-    "publishedAt": "2026-12-07T19:11:30Z",
-    "author": "Suhas Nayse"
-  },
-  {
-    "source": "Military.com",
-    "title": "ICC Is Willing to Talk to the US About Sanctions but Will Not Concede Independence",
-    "description": "Trump has objected to the court’s investigations into U.S. military actions in Afghanistan and its arrest warrants issued for top Israeli officials.",
-    "url": "https://www.military.com/icc-is-willing-to-talk-to-the-us-about-sanctions-but-will-not-concede-independence",
-    "image": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026-03/ap25343276712632.jpg?w=1600&h=900&fit=crop",
-    "publishedAt": "2026-12-07T17:43:54Z",
-    "author": "MLT Staff"
-  },
-  {
-    "source": "The Times of India",
-    "title": "BCCI to hold IPL stakeholders' meeting in Goa on Dec 15; to felicitate Jay Shah",
-    "description": "The meeting, to discuss plans regarding the celebrations around the landmark 20th year of the IPL, was originally scheduled for Oct 15 in Mumbai, but was postponed at that time. In a letter to the state units, BCCI secretary Devajit Saikia said the meeting wo…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-to-hold-ipl-stakeholders-meeting-in-goa-on-dec-15-to-felicitate-jay-shah/articleshow/136536636.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136536689/136536689.jpg",
-    "publishedAt": "2026-12-07T17:07:07Z",
-    "author": "Gaurav Gupta"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "County cricket's coaching merry-go-round: Adam Hollioake agrees Surrey move, Mark Alleyne out at Gloucestershire and why it's having domino effect on Kent, Glamorgan and Hampshire",
-    "description": "Mark Alleyne has left Gloucestershire, we can reveal - a surprise exit at a time of mass change for county coaches, coinciding with Adam Hollioake's move from Kent to Surrey.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16351175/County-cricket-coaches-Hollioake-Alleyne-Surrey-Gloucestershire-Kent-Glamorgan-Hempshire.html",
-    "image": "https://i.dailymail.com/1s/2026/12/07/13/112946383-0-image-m-69_1796651090011.jpg",
-    "publishedAt": "2026-12-07T17:03:10Z",
-    "author": "Richard Gibson"
-  },
-  {
-    "source": "The Times of India",
-    "title": "India make change to ODI squad for South Africa tour as Vaishnavi Sharma ruled out",
-    "description": "India has made changes to its ODI lineup for the forthcoming South Africa tour, prompted by an injury. In a noteworthy move, wrist-spinner Prema Rawat, an ODI debutant, takes the place of Vaishnavi Sharma. The tour includes a one-off Test, three ODIs, and a T…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/india-make-change-to-odi-squad-for-south-africa-tour-as-vaishnavi-sharma-ruled-out/articleshow/136525827.cms",
-    "image": "https://s.yimg.com/lo/mysterio/api/337b9bdf983673c0837958b3773d1d6bb8524bcfb5df63affe515fc2e4585471/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwillow_sports_articles_673%2F123e134ed69fa7d8293b85d4a2152639.jpg",
-    "publishedAt": "2026-12-07T16:27:00Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Google News",
-    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
-    "description": "<ol><li>Live Cricket Score, Schedule, Latest News, Stats & Videos  Cricbuzz\r\n</li><li>RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary  Cricbuzz\r\n</li><li>Naim ton, Jaker fifty drag Bangladesh to 271  Cricinfo\r\n</li><li>South Africa vs …",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3lLSzB5ZHNJWHFvZVNNMG1jbV9VUjFGcFpTR2FpeDlIbG1ZREQ1YXkxNmxnYlhXQWdrNUxzY1pfaXh6ZXRXR3F2dmNJLTFyalVKMnMyTXp4bXJZV01qeTJJNEhuOVVETUxPSHBKVUdDbzJfTjNudDBELVU4YkU2eHYxblNYdDdB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDDF6XXxcZH1x6K-kVDcgeLtqSzHaNDqR_ejnEfPTg7XPW7uCrrI4tjU7a1f5TNzU9Wi2n7el_l89APFMjHu_M_pvi1H5IZ",
-    "image": null,
-    "publishedAt": "2026-12-07T16:11:44Z",
-    "author": null
-  },
-  {
-    "source": "New York Post",
-    "title": "Stefon Diggs doesn’t mince words after Commanders’ loss to Titans: ‘Never been on no s–t like this’",
-    "description": "The four-time Pro Bowler has never been on a team struggling to the extent the Commanders are now, and it's getting to him.",
-    "url": "https://nypost.com/2026/12/07/sports/stefon-diggs-doesnt-mince-words-after-commanders-loss-to-titans/",
-    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/stefon-diggs.jpg?quality=75&strip=all&1796638917&w=1200",
-    "publishedAt": "2026-12-07T16:02:09Z",
-    "author": "Justin Tasch"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Vinod Kambli says he is \"completely first-class\" after brain clot scare: What doctors want every Indian family to know about strokes",
-    "description": "Vinod Kambli, the former Indian cricketer, is receiving treatment for a brain blood clot. He was admitted to Jupiter Hospital in Thane after his health declined. Kambli is currently undergoing physiotherapy and is expected to remain in hospital for approximat…",
-    "url": "https://timesofindia.indiatimes.com/health/vinod-kambli-says-he-is-completely-first-class-after-brain-clot-scare-what-doctors-want-every-indian-family-to-know-about-strokes/articleshow/136535255.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136535439/136535439.jpg",
-    "publishedAt": "2026-12-07T16:00:53Z",
-    "author": "Aadya Jha"
-  },
-  {
-    "source": "Quickbiznews.com",
-    "title": "Carelon Global Solutions lifts 2nd annual MAHE Corporate ...",
-    "description": "Carelon Global Solutions lifts 2nd annual MAHE Corporate Cricket Championship",
-    "url": "https://quickbiznews.com/business/carelon-global-solutions-lifts-2nd-annual-mahe-corporate-cricket-championship",
-    "image": "https://api.newsinpics.com/uploads/article/ex0gk8e716.jpeg",
-    "publishedAt": "2026-12-07T15:53:52Z",
-    "author": "Manasi Praharaj"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Kashi braces for BJP’s project launch blitz by PM Modi ahead of 2027 polls",
-    "description": "PM Modi to launch project blitz in Varanasi: international cricket stadium, ropeway, Ganga bridge, Dalmandi widening, plus tablet and scooter distribution.",
-    "url": "https://timesofindia.indiatimes.com/city/varanasi/kashi-braces-for-bjps-project-launch-blitz-by-pm-modi-ahead-of-2027-polls/articleshow/136534298.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136534293/136534293.jpg",
-    "publishedAt": "2026-12-07T15:16:55Z",
-    "author": "Rajeev Dikshit"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Lost cricket match, attacked winning team's player with bats and stumps: Bhiwandi police book 11 after assault",
-    "description": "Celebrations in Vehale village following a cricket victory turned violent when a player was attacked. Pintya Prakash Patil was assaulted with cricket bats and stumps by members of the rival team. He suffered serious injuries to multiple parts of his body and …",
-    "url": "https://timesofindia.indiatimes.com/city/thane/lost-cricket-match-attacked-winning-teams-player-with-bats-and-stumps-bhiwandi-police-book-11-after-assault/articleshow/136533976.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136534077/136534077.jpg",
-    "publishedAt": "2026-12-07T15:09:57Z",
-    "author": "Pradeep Gupta"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Can fans attend the IPL 2027 mini-auction in Goa?",
-    "description": "With the IPL auction being less 2 weeks away, here's if fans can also attend the 2027 mini-auction in Goa.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_078baaed-2ae0-483e-b7e0-4d5dea6e497e",
-    "image": null,
-    "publishedAt": "2026-12-07T14:50:21Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL 2027 auction: List of death bowlers teams can target at the mini-auction",
-    "description": "With IPL 2027 mini-auction just two weeks away, here's a look at all the death bowlers teams might contend for this edition.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-auction-list-death-bowlers-teams-can-target-mini-auction/f08814a8b5b80e31aa18ff6c",
-    "image": "https://s.yimg.com/lo/mysterio/api/b1ce245cbcffca9795bc7e6815859cd08e169d4d958dafba13104c2c070c7eaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F3f99dc5248be8dc73face43bce057637",
-    "publishedAt": "2026-12-07T14:49:40Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Explained: Why PBKS may not get retired Marco Jansen's ₹7 crore added to their purse for IPL 2027 auction",
-    "description": "While Marco Jansen might be retired from the IPL, Punjab Kings probably won't be getting his 7 crores because of a late decision.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_91f02f83-6f83-493a-b1ed-7b4c25d69c01",
-    "image": null,
-    "publishedAt": "2026-12-07T13:31:38Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Every player dreams of playing': Shahbaz Ahmed targets 2027 ODI World Cup spot after India recall",
-    "description": "Shahbaz Ahmed's significant return to India's T20I lineup marks over three years since his last appearance. Committed to consistency in all formats, he understands the need to diversify his bowling tactics, particularly during T20 matches. With a three-match …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/every-player-dreams-of-playing-shahbaz-ahmed-targets-2027-odi-world-cup-spot-after-india-recall/articleshow/136530323.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136530546/136530546.jpg",
-    "publishedAt": "2026-12-07T13:13:09Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'There is no better feeling than representing your country. I want to play for India again': Krunal Pandya | EXCLUSIVE",
-    "description": "Baroda and Royal Challengers Bengaluru's Krunal Pandya reflects on his obsession with trophies, mentoring young talents like Rasikh Salam Dar, and the logic behind his signature left-arm spinner's bouncer. He also discusses RCB’s bid for an IPL hat-trick, his…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/there-is-no-better-feeling-than-representing-your-country-i-want-to-play-for-india-again-krunal-pandya-exclusive/articleshow/136528089.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136528851/136528851.jpg",
-    "publishedAt": "2026-12-07T12:31:01Z",
-    "author": "Pratyush Raj"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Piers Morgan reacts to Ricky Ponting's dream batter list and ignores Virat Kohli for 'cover drive', Rohit Sharma for 'pull shot'",
-    "description": "Piers Morgan has stirred some discourse after he ignored both Virat Kohli and Rohit as he gave his list for his perfect batter Aafter reacting to Ricky Ponting's list.",
-    "url": "https://www.cricketnews.com/en/cricket/news/piers-morgan-reacts-ricky-ponting-dream-batte-virat-kohli-rohit-sharma/d25df57657dd4d863a852bc2",
-    "image": "https://s.yimg.com/lo/mysterio/api/1701cbf1f010efbb364aaba0d23c04d34c3793c1b11d6efc192f402135720a2a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F32e35ce235ecdecaf84666681386b661_up.jpg",
-    "publishedAt": "2026-12-07T12:05:03Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'They're a bit more fearless': Hazlewood on India's new generation of Test cricketers",
-    "description": "According to Josh Hazlewood, the latest generation of Test cricketers in India is adopting a daring and fearless approach to the game. He admires their freedom and confidence but believes that as they advance in their careers, they'll face significant challen…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/theyre-a-bit-more-fearless-hazlewood-on-indias-new-generation-of-test-cricketers-warns-of-tougher-phases-ahead/articleshow/136526543.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136528243/136528243.jpg",
-    "publishedAt": "2026-12-07T11:56:57Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Bangladesh wins toss and opts to bat in third ODI against South Africa",
-    "description": "CAPE TOWN, South Africa (AP) — Litton Das called correctly at the coin toss as Bangladesh opted to bat in the third and final one-day cricket match against South Africa at Newlands.The Proteas have already sealed the international series after winning the fir…",
-    "url": "https://sports.yahoo.com/cricket/articles/bangladesh-wins-toss-opts-bat-115257300.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-    "publishedAt": "2026-12-07T11:52:57Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Thesportingtribune.com",
-    "title": "Cricket is coming to Pomona, and Australia's women already have their LA28 spot",
-    "description": "Cricket hasn't been a regular Olympic sight since 1900, and its way back runs through a fairground about 30 miles east of downtown Los Angeles.",
-    "url": "https://www.thesportingtribune.com/2026/12/07/cricket-is-coming-to-pomona-and-australia-women-already-have-their-la28-spot",
-    "image": "https://s.yimg.com/lo/mysterio/api/d58c912ccdce6a266341d9ec52339495e20fdaf25bafac5accea97e33196d404/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2F2bbcda23996057cbeb4585cf29589035.jpg",
-    "publishedAt": "2026-12-07T11:50:35Z",
-    "author": "The Sporting Tribune"
   }
 ]
 ;
