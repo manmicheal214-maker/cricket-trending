@@ -1,228 +1,273 @@
 window.cricketNews = [
   {
     "source": "Google News",
-    "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain - Cricinfo",
-    "description": "<ol><li>KL Rahul to replace Axar Patel as Delhi Capitals captain  Cricinfo\r\n</li><li>KL Rahul Set To Replace Axar Patel As Delhi Capitals Captain In IPL 2027  Rediff.com\r\n</li><li>KL Rahul Set To Be Named Delhi Captain As Capitals Make Leadership Change: Repo…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUQ4Rk5HVXJPaTRNX0c4THBDbGYzWWtYOEs5UExuWlppQlNCSzZCaE85MjdVRGp2eVVPbkVkUmNzM3dHUm9sV1ZLZmlZTldJWWxyUk1yWUgtanh0eG84UllsaE1GQllYRTFWWjNIREJZbVNzT3hXV3JzdUdWeUJFeEJCWTVtNUtYbFk5X3Z5RHlHanNLbWE5Qnlad19zcHYtQ042VHQ5QdIBuAFBVV95cUxPcE5QU3RjM1VKVmw1cEU1NU83VTZyYUFESWZkMDZ1MjBTbWlwNnBXZlhTdlRXLURueDA4STNhZWZVRGp5SVdSU3dvcFFrV25iWW5ZcTgzaDNLMGVfdU80RmRTU0Zra2d6RE0xZGx4WGtFQ3daTXhZZjZ2c2VqU2hWcHNFcXpKUU5PTXY2QlNmLTE5V005c0toRFBVRDE1NXNLVEJNemo4QXZlamRCcUF4cll3S1YxVGdB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBkb_58YJavh6qv6iKniJtX1ch8ZPaUxzp0qyS1z36xX43uMoltFiGr7piIV9wufE6pEV9W-MaPnx0DnhN-Anzv7NnbXSgg",
+    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+    "description": "<ol><li>Live Cricket Score, Schedule, Latest News, Stats & Videos  Cricbuzz\r\n</li><li>DCP vs GG, 25th Match, International League T20 2026 - Commentary  Cricbuzz\r\n</li><li>Karim Janat blitz secures vital win for Capitals  Cricbuzz\r\n</li><li>Match Predictions:…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlYtczNrUWVhM0MxXzZ3MUtpYlp6YkhtUTVYR0E4RVp4eU1TT01RNHdkdVAza3BHRDRKLWFSMERzWkJla05sdVQ5XzdoNWFIU09UdlNYeHQ5M0l1dlRacDc0NmlnS1hIb1ZXU1ZDeE1TNDRWc2RDd2lFRzFhSEFsZHFOREp6NTZVUGEw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAJM3ylHH6xYaH2Xuuygru3q6nsBa4gmLO3CIN6ydNLUyvj8Sqrm4LA5-GHdIj_cnpxbi1-JifoMAsN26bk-2KycQ31nA5q",
     "image": null,
-    "publishedAt": "2026-12-10T03:07:51Z",
+    "publishedAt": "2026-12-10T18:47:41Z",
     "author": null
   },
   {
-    "source": "Khabarhub.com",
-    "title": "Nepal takes on UAE in ICC World Cup Qualifier Playoff today",
-    "description": "KATHMANDU: Nepal is set to face the United Arab Emirates (UAE) in the ICC Cricket World Cup Qualifier Playoff today, with both sides aiming to secure their second victory in the tournament. The match will begin at 9 am at the Tribhuvan University (TU) Cricket…",
-    "url": "https://english.khabarhub.com/2026/10/578688/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket--e1796553085962.jpg",
-    "publishedAt": "2026-12-10T03:03:59Z",
+    "source": "Japantrends.com",
+    "title": "Batter Up! The Ultimate Pokemon x Yomiuri Giants Collaboration Cap",
+    "description": "Celebrate 30 years of Pokemon with this exclusive Yomiuri Giants x New Era collaboration cap, a must-have piece of Japanese sports and pop culture history.",
+    "url": "https://www.japantrends.com/batter-up-the-ultimate-pokemon-x-yomiuri-giants-collaboration-cap/",
+    "image": "https://www.japantrends.com/japan-trends/wp-content/uploads/2026/12/giants-pokemon-special-project-pro-collection-26-practice-visitor-tg-new-era-cap-9fifty-thumb-300x240.jpg",
+    "publishedAt": "2026-12-10T18:35:14Z",
     "author": null
   },
   {
-    "source": "The Times of India",
-    "title": "ILT20: James Vince and Brandon McMullen star as Sharjah Warriorz keep playoff hopes alive",
-    "description": "Sharjah Warriorz kept their hopes of reaching the playoffs alive with a convincing 25-run victory over Abu Dhabi Knight Riders at the Sharjah Cricket Stadium on Wednesday. Half-centuries from James Vince and Brandon McMullen powered the Warriorz to 183/5 befo…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ilt20-james-vince-and-brandon-mcmullen-star-as-sharjah-warriorz-keep-playoff-hopes-alive/articleshow/136609200.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136609238/136609238.jpg",
-    "publishedAt": "2026-12-10T02:32:45Z",
-    "author": "TOI Sports Desk"
+    "source": "Google News",
+    "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
+    "description": "<ol><li>Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions  Reuters\r\n</li><li>Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize.  The Washington Post\r\n</li><li>Nobel Peace Prize winner N…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDQEgGa3hHsbBi-APJp-okGSO-5j0ZL4P8AT3eIyCOSeE18wqnKpPHV9uUfz02UG09Bvc6PGWdL__TDHwlnrTlZXiKhhIx4",
+    "image": null,
+    "publishedAt": "2026-12-10T18:32:02Z",
+    "author": null
   },
   {
-    "source": "The Times of India",
-    "title": "Sumit Ghadigaonkar to lead Assam in Vijay Hazare Trophy",
-    "description": "Wicketkeeper-batter Sumit Ghadigaonkar will lead Assam in the Vijay Hazare Trophy 2026-27 while Ranji Trophy captain Denish Das will be his deputy, Assam",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sumit-ghadigaonkar-to-lead-assam-in-vijay-hazare-trophy/articleshow/136608858.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136608903/136608903.jpg",
-    "publishedAt": "2026-12-10T02:05:29Z",
-    "author": "Sourav Modak"
+    "source": "Github.com",
+    "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+    "description": "Contribute to jeffshrager/ExecutableArchaeology development by creating an account on GitHub.",
+    "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+    "image": "https://opengraph.githubassets.com/bd6bbf8b9b09ded581452fab4e0be3d0d477536edd76d86a40a1ccc70d92ae35/jeffshrager/ExecutableArchaeology",
+    "publishedAt": "2026-12-10T18:15:05Z",
+    "author": null
   },
   {
     "source": "ClutchPoints",
-    "title": "Commanders’ Laremy Tunsil injury timeline gets more clarity from Dan Quinn",
-    "description": "Washington Commanders head coach Dan Quinn addressed left tackle Laremy Tunsil’s recovery Wednesday, four months after he tore his left triceps in training camp. The five-time Pro Bowler underwent surgery in August and has yet to play this season. In his prev…",
-    "url": "https://clutchpoints.com/nfl/washington-commanders/commanders-news-laremy-tunsil-injury-timeline-clarity-dan-quinn",
-    "image": "https://s.yimg.com/lo/mysterio/api/4b132a82aa93fee6077615a816dd1b65da23699be61de20f53babe29286398b8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F5c186ca2e5a7d4e9f4de240a1aaae56a.jpg",
-    "publishedAt": "2026-12-10T02:02:36Z",
-    "author": "ClutchPoints Josh Davis"
+    "title": "WWE’s Rhea Ripley answers that burning GTA 6 question",
+    "description": "Within the first couple of weeks of playing Grand Theft Auto VI (GTA 6) , fans thought they saw WWE Superstar Rhea Ripley as an NPC. She was asked if she was the NPC by Triple M Cricket. “Mami” laughed upon being asked about it, but it doesn’t appear to be he…",
+    "url": "https://clutchpoints.com/wwe/wwe-news-rhea-ripley-answers-burning-question-gta-6",
+    "image": "https://s.yimg.com/lo/mysterio/api/0c5e79e08cff89a0d5b209b34ca0d71f54960fccb780d82c4f1ef68926a3ae88/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F3f424add8348d9f05013412f0569325e.jpg_up.jpg",
+    "publishedAt": "2026-12-10T18:12:39Z",
+    "author": "ClutchPoints Andrew Korpan"
   },
   {
     "source": "The Times of India",
-    "title": "Vaibhav Sooryavanshi named Bihar captain in Vijay Hazare Trophy",
-    "description": "Known for his explosive batting at the top of the order in T20 cricket, teenage sensation Vaibhav Sooryavanshi will now shoulder the responsibility of",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshi-named-bihar-captain-in-vijay-hazare-trophy/articleshow/136608635.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136608648/136608648.jpg",
-    "publishedAt": "2026-12-10T01:48:26Z",
-    "author": "Sourav Modak"
+    "title": "Rovers Club clinch semi-final spot in T20 tournament",
+    "description": "Rovers Club beat Graduate Club by 5 wickets to reach Dinesh Mishra Memorial T20 semis; BL Jasrai XI also advanced with a 14-run win.",
+    "url": "https://timesofindia.indiatimes.com/city/kanpur/rovers-club-clinch-semi-final-spot-in-t20-tournament/articleshow/136633954.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-10T17:59:25Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
   },
   {
     "source": "The Times of India",
-    "title": "Jake Fraser-McGurk eyes another ‘blast’ ahead of IPL auctions",
-    "description": "Chennai: Before the Vaibhav Sooryavanshi phenomenon, Jake Fraser-McGurk was one of the rare batters who hit Jasprit Bumrah for a six off the first ball",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/jake-fraser-mcgurk-eyes-another-blast-ahead-of-ipl-auctions/articleshow/136608085.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136608095/136608095.jpg",
-    "publishedAt": "2026-12-10T01:00:57Z",
-    "author": "Diptayan Hazra"
+    "title": "BCCI team to inspect Kashi stadium ahead of inauguration by PM Modi",
+    "description": "BCCI team to inspect Varanasi’s Kashi international cricket stadium on Dec 13 ahead of likely PM Modi inauguration; work to finish by Dec 20.",
+    "url": "https://timesofindia.indiatimes.com/city/varanasi/bcci-team-to-inspect-kashi-stadium-ahead-of-inauguration-by-pm-modi/articleshow/136632999.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136632996/136632996.jpg",
+    "publishedAt": "2026-12-10T17:29:48Z",
+    "author": "Rajeev Dikshit"
+  },
+  {
+    "source": "Nation.africa",
+    "title": "Kenya spent Sh155.5m lobbying for Njoki Ndung’u ICC judgeship",
+    "description": "<p>Justice Ndung'u was a judge of the Supreme Court of Kenya until her election to the ICC.</p>",
+    "url": "https://nation.africa/kenya/news/kenya-spent-sh155-5m-lobbying-for-njoki-ndung-u-icc-judgeship-11246084",
+    "image": "https://nation.africa/resource/image/11240560/landscape_ratio16x9/1600/900/9803822dc50c13c9ec05196209e9a9ce/DA964E1285D4F6975680E056B81F2375/njoki-ndungu-n-ruto.jpg",
+    "publishedAt": "2026-12-10T17:15:34Z",
+    "author": "Edwin Mutai"
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Watch: Europe Must Shield The ICC From U.S. Sanctions, Nobel Laureate Says",
+    "description": "Nobel Peace Prize laureate Navi Pillay has called on countries backing the International Criminal Court in The Hague to provide concrete, practical support as the tribunal confronts sweeping U.S. sanctions. \nSpeaking in defense of international justice, the f…",
+    "url": "https://biztoc.com/x/4943cde132034d83",
+    "image": "https://cdn.biztoc.com/4943cde132034d83_s.webp",
+    "publishedAt": "2026-12-10T16:38:48Z",
+    "author": null
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "India-Zimbabwe ODI: Eden Gardens tickets priced at Rs 500 to 1,500",
+    "description": "Tickets for India's January 3, 2027, ODI against Zimbabwe at Kolkata's Eden Gardens will be priced between Rs 500 and Rs 1,500, the Cricket Association of Bengal (CAB) has announced. The match could offer fans an opportunity to watch Rohit Sharma and Virat Ko…",
+    "url": "https://m.economictimes.com/news/sports/cricket/india-zimbabwe-odi-eden-gardens-tickets-priced-at-rs-500-to-1500/articleshow/136630966.cms",
+    "image": "https://img.etimg.com/thumb/msid-136631215,resizemode-4,width-1200,height-900,imgsize-101148,overlay-economictimes/articleshow.jpg",
+    "publishedAt": "2026-12-10T16:31:37Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Google News",
+    "title": "Harmanpreet hundred carries India into the lead - Cricinfo",
+    "description": "<ol><li>Harmanpreet hundred carries India into the lead  Cricinfo\r\n</li><li>Harmanpreet's historic hundred puts India in command in Gqeberha  Cricbuzz\r\n</li><li>India significantly ahead after batting brilliance in Gqeberha  ICC\r\n</li><li>India Women in South…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEt3MU9ZdVJtdTltTmpraDhjQXo2NVZveGQtSUFLRXBYMVVkRUJmeFFzdFJlSVltbTJJU2NCN2F0Mmh5bHhBT29vRzBlR2kzNElyZ2JrYTk1dm1iUGJSYkpsTGhGMmRzSG42TUNXT3pPNEt6TWVBOUw1M3ctSEdKZ0RVcWxENmhPX1NEam0wMlN5STVITmV0NUNhRzFGTHIyWjZJZXU3Wm1INTRPRUlEQmNLbHVMdUk1LS1kaF9QNHRXWm5ZbzNhTjI1TUhIazFiNTZLaHMzNA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBVV5iaW_7KjW6Pbh4S9xmX5ZpQtZbcVUw8Zt_Vkps2ZX1_-xCBvoo0E4TTrUAAV_V_UDubjoOi_vLWrfcTuRevCuu7g9fu",
+    "image": null,
+    "publishedAt": "2026-12-10T16:24:35Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Sarfaraz Khan to lead Mumbai in first three matches of Vijay Hazare Trophy",
+    "description": "With Suryakumar Yadav sidelined due to injury, Sarfaraz Khan steps up to lead Mumbai in the Vijar Hazare Trophy. Rohit Sharma's commitment to the ODI series against Sri Lanka leaves a gap, while Yashasvi Jaiswal is set to be a consistent presence throughout t…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a3ded02e-63de-418f-98ea-5c6f05e1fda5",
+    "image": null,
+    "publishedAt": "2026-12-10T16:24:00Z",
+    "author": null
   },
   {
     "source": "The Times of India",
-    "title": "Last-minute call! Ben Stokes reveals why he decided to enter IPL 2027 auction",
-    "description": "Ben Stokes is among the biggest names in the 282-player shortlist for next Wednesday's auction in Goa. He has registered at a base price of INR 2 crore. Stokes admitted that entering the auction meant spending more than two months away from home. This was a m…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/last-minute-call-ben-stokes-reveals-why-he-decided-to-enter-ipl-2027-auction/articleshow/136597986.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136599255/136599255.jpg",
-    "publishedAt": "2026-12-10T00:44:07Z",
-    "author": "Amit Kumar"
+    "title": "Former ICC judge Navi Pillay receives 2026 Nobel Peace Prize",
+    "description": "<p>2026 Nobel Peace Prize laureate Navanethem “Navi” Pillay reflects on her 30-year career as a lawyer in apartheid-era South Africa, defending political prisoners, activists and victims of torture. Recalling the courage it took to fight an unjust legal syste…",
+    "url": "https://economictimes.indiatimes.com/news/short-videos/former-icc-judge-navi-pillay-receives-2026-nobel-peace-prize/videoshow/136630377.cms",
+    "image": "https://img.etimg.com/thumb/msid-136630377,width-1200,height-900,overlay-economictimes/news/short-videos/former-icc-judge-navi-pillay-receives-2026-nobel-peace-prize.jpg",
+    "publishedAt": "2026-12-10T16:04:01Z",
+    "author": "ET Online"
   },
   {
-    "source": "Dailymail.com",
-    "title": "Cricket star Alyssa Healy tears into fans over 'un-Australian' booing of Pat Cummins as Sandpapergate tensions flare in Perth",
-    "description": "Cummins had acknowledged in his pre-game press conference that he might receive hostility from the Perth crowd.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16358333/alyssa-healy-fans-booing-pat-cummins-perth-sandpapergate.html",
-    "image": "https://i.dailymail.com/1s/2026/12/10/00/113001025-0-image-m-22_1796863213959.jpg",
-    "publishedAt": "2026-12-10T00:41:22Z",
-    "author": "Josh Alston"
+    "source": "The Times of India",
+    "title": "'How can you allow?' Shahid Afridi questions PCB over Babar Azam's ILT20 stint",
+    "description": "Shahid Afridi has expressed concerns over the PCB allowing Babar Azam to play in the ILT20. He believes domestic cricket should take precedence, especially while local matches are ongoing. Afridi emphasized the importance of domestic performances for player s…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/how-can-you-allow-shahid-afridi-questions-pcb-over-babar-azams-ilt20-stint/articleshow/136629258.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136629524/136629524.jpg",
+    "publishedAt": "2026-12-10T15:41:22Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "Free Malaysia Today",
+    "title": "Nobel laureate Pillay slams ‘disgraceful’ US, Russian attacks on ICC",
+    "description": "Navi Pillay said US sanctions were ‘explicitly intended to crush’ the International Criminal Court and described Russia's arrest warrants for court officials as ‘disgraceful’.",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/nobel-laureate-pillay-slams-disgraceful-us-russian-attacks-on-icc",
+    "image": null,
+    "publishedAt": "2026-12-10T15:13:00Z",
+    "author": "AFP"
+  },
+  {
+    "source": "Google News",
+    "title": "Latest cricket news, live scores and video - Cricket World",
+    "description": "<ol><li>Latest cricket news, live scores and video  Cricket World\r\n</li><li>DCP vs GG, 25th Match, International League T20 2026 - Commentary  Cricbuzz\r\n</li><li>Karim Janat blitz secures vital win for Capitals  Cricbuzz\r\n</li><li>Match Predictions: Internati…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzFBYU1kNXBaYmRwLUxZQ1U3b0EwR1lVRk9jdDdLakRSbVdFZ1ZGT1lpRFVqMlRld19ocVI3NXhaV2MxM25mSUxoZGE3VFU0M1d5cHBFcVpsRTVONDRuQ0RVZUpFX2Z0a3phN0E4RWloQmdGSkJXWEhyNlU4VGViRldTSVNZaVN3MVF1TXg0dDdDems?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBGB4pvGurOyPWFEuXalRB9JUobjWA04wTJF_dzwkctGCxqhqGTw_91PcJAxcbUODbAXYdX4tPb8oOWIsR80TPzU9uhFArd",
+    "image": null,
+    "publishedAt": "2026-12-10T15:07:41Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Rs 47.45 cr and biggest purse! What LSG needs to rebuild their squad",
+    "description": "As the IPL 2027 auction approaches, the Lucknow Super Giants are set to strategize with a budget of Rs 47.45 crore. Retaining 18 players, they face the need to fill seven positions within their squad. Last season's challenges involved inconsistent middle-orde…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-rs-47-45-crore-and-the-biggest-purse-what-lsg-must-do-to-rebuild-their-squad/articleshow/136627144.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136644804/136644804.jpg",
+    "publishedAt": "2026-12-10T15:04:00Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Punch",
+    "title": "Nobel laureate condemns US, Russia over attacks on ICC",
+    "description": "Nobel Peace laureate Navi Pillay condemns US sanctions and Russia’s prosecution of ICC officials, saying there can be no sustainable peace without justice.\n\nRead More: https://punchng.com/nobel-laureate-condemns-us-russia-over-attacks-on-icc/",
+    "url": "https://punchng.com/nobel-laureate-condemns-us-russia-over-attacks-on-icc/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/10/12193734/IMG-20261012-WA0037_1791830254.webp",
+    "publishedAt": "2026-12-10T14:51:46Z",
+    "author": "Fawzi Kehinde"
   },
   {
     "source": "Cricketnews.com",
-    "title": "Who places bids for SRH at the IPL auction? Meet Sunrisers Hyderabad's auction team and think tank",
-    "description": "Check out the analysts and officials from Sunrisers Hyderabad who will be at the bidding table during IPL auction.",
-    "url": "https://www.cricketnews.com/en/cricket/news/who-places-bids-srh-ipl-auction-sunrisers-hyderabad-think-tank/3ae08ce938634bde4f7bd36e",
-    "image": "https://s.yimg.com/lo/mysterio/api/7e6df85e59ac544572fadb9370f7684d34ed96e7a6527bfc9c88ae401737fb01/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F5c5c37f5c76e46f747c90f77faa03b8e_up.jpg",
-    "publishedAt": "2026-12-10T00:10:00Z",
+    "title": "IPL 2027 auction glossary: Base price, accelerated round, capped, uncapped and more",
+    "description": "With the IPL 2027 mini-auction being just one week away, here's everything you will need to know about the terminology surrounding the event.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-auction-glossary-base-price-accelerated-round-capped-uncapped/35f8d357224abaf1a9ec4694",
+    "image": "https://s.yimg.com/lo/mysterio/api/b1ce245cbcffca9795bc7e6815859cd08e169d4d958dafba13104c2c070c7eaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F3f99dc5248be8dc73face43bce057637",
+    "publishedAt": "2026-12-10T14:48:21Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Google News",
+    "title": "Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint - Cricinfo",
+    "description": "<ol><li>Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint  Cricinfo\r\n</li><li>The BBL comes to Chennai, where Australian cricket has found itself before  Cricbuzz\r\n</li><li>BBL FAQs: the move to Chennai, availability of Australia stars, and mo…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxPTmxlS3d6Mm44d1NyUmViLXdRSEU3REFBTkYxdjgwbDJsU0xGb1VCdjAxSjhUQWNvMkZuNjNsSDMzalJ5RTNscUhWazhjZE5MdEJMX0hMZ3JndGFzUVE4dGVPNzNsNlZ4XzBSTzBiNkVkMjNQMGtVempqOEllQXg1bGZBVnpwMGZOZEQ4NlhkaUlPVzNKV3UtTDZJTEdXNElWR3U2OVNZaWZza0dHVDczRmVEdElqRC1pTDNSWk43U2U4ZThY0gHWAUFVX3lxTE9oX0phYU1lNFBpTEt4QVdqZ3VWTDZRV05YdlFubnB1WUVDYi1RbVljaWZGeng5bmg0dTRFRmNRRkhwR0ZvdzFzbXRvQnZWQVNqdVViQTJ2OXFINVF4ZkJIaHJSZkI1UW9WRlRBVmw1TU9MaXlBcHV4aU9KemctbHh4cnhDY28tV3FsV19UNGNOMU1iaXR3WDc4UmhwWFFhVExpaWdwa3NaRlFjWFMxX052T3ZWSEZXejJTZlAtVjdKSlhNdHBGWVVibnU3Rk5xbXRNT1NwMFE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDsY3x6UE5rQcksBUJYB0uPng-e3ombDZfEErNKg0MHztm32wQ3vRrT-F1WMQFaNdxpaG6JJYKw6BfvQmyuNLKnu7MoQe-a",
+    "image": null,
+    "publishedAt": "2026-12-10T14:01:33Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Who places bids for LSG at the IPL auction? Meet Lucknow Super Giants' auction team and think tank",
+    "description": "Check out the analysts and officials from Lucknow Super Giants who will be at the bidding table during IPL auction.",
+    "url": "https://www.cricketnews.com/en/cricket/news/who-places-bids-lsg-ipl-auction-lucknow-super-giants-think-tank/fa8c5d04ef1a09c3062447ab",
+    "image": "https://s.yimg.com/lo/mysterio/api/a930eef54c79a1eece17379f4b2c921a1dc86395500ba2d26d76cdc751cd65f8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8c03bff1fb69b9ad6e7d3097857d6357_up.jpg",
+    "publishedAt": "2026-12-10T14:00:01Z",
     "author": "Saino Zachariah"
   },
   {
     "source": "The Times of India",
-    "title": "Supreme Court seeks update on AAP’s petition to disqualify 7 RS MPs",
-    "description": "Supreme Court Wednesday inquired about the status of proceedings before Rajya Sabha chairman on Aam Aadmi Party’s seven-month-old petition seeking disqualification of seven MPs, including Raghav Chadha and former cricketer Harbhajan Singh, under the anti-defe…",
-    "url": "https://timesofindia.indiatimes.com/india/supreme-court-seeks-update-on-aaps-petition-to-disqualify-7-rs-mps/articleshow/136606828.cms",
-    "image": "https://static.toiimg.com/thumb/msid-136607385,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-    "publishedAt": "2026-12-09T22:54:39Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+    "title": "Hardik boost, Jansen blow: What Punjab Kings need to fix and who they could target at IPL 2027 auction",
+    "description": "Punjab Kings will enter the IPL 2027 auction with six slots to fill and a budget of Rs 18.60 crore. They need to address gaps in their bowling lineup following Marco Jansen's retirement and the trade of Arshdeep Singh. The team has retained 19 players and com…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/hardik-boost-jansen-blow-what-punjab-kings-need-to-fix-and-who-they-could-target-at-ipl-2027-auction/articleshow/136624697.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136624881/136624881.jpg",
+    "publishedAt": "2026-12-10T13:53:18Z",
+    "author": "Shubhanshu Dwivedi"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Who places bids for PBKS at the IPL auction? Meet Punjab Kings' auction team and think tank",
+    "description": "Check out the analysts and officials from Punjab Kings who will be at the bidding table during IPL auction.",
+    "url": "https://www.cricketnews.com/en/cricket/news/who-places-bids-pbks-ipl-auction-punjab-kings-think-tank/8807c63acd2e036fee49dbf9",
+    "image": "https://s.yimg.com/lo/mysterio/api/16001daf525ee4334cabdb5edb1450cad31f6361a4482155c3598909a78099d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F19ddc787e2b3f09c400fd78684f3a0cb_up.jpg",
+    "publishedAt": "2026-12-10T13:50:01Z",
+    "author": "Saino Zachariah"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Might makes right, sanctions disgraceful': Nobel laureate accuses US, Russia & China of trying to crush ICC",
+    "description": "Navi Pillay condemned the actions of the United States, Russia, and China against the International Criminal Court. She highlighted US sanctions that threaten the court’s operations and aim to intimidate its officials. Pillay noted Russia's attempts to convic…",
+    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/might-makes-right-sanctions-disgraceful-nobel-laureate-accuses-us-russia-china-of-trying-to-crush-icc/articleshow/136625932.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136626105/136626105.jpg",
+    "publishedAt": "2026-12-10T13:44:01Z",
+    "author": "Trisha Mahajan"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "India‘s ChatGPT usage nearly doubles in 2026; cricket and Mahjong among popular mentions",
+    "description": "According to OpenAI’s ‘2026 in ChatGPT’ report, Indians spent nearly seven times as much time on ChatGPT Voice year-on-year, indicating growing engagement with voice-based AI interactions",
+    "url": "https://www.thehindubusinessline.com/info-tech/indias-chatgpt-usage-nearly-doubles-in-2026-cricket-and-mahjong-among-popular-mentions/article71799920.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/y15fth/article71800129.ece/alternates/LANDSCAPE_1200/2026-10-19T114837Z_801299272_RC2B6OATH0RC_RTRMADP_3_TECH-AI.JPG",
+    "publishedAt": "2026-12-10T13:41:27Z",
+    "author": "BL Bengaluru Bureau"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "KL Rahul joins Rahul Sawhney's Trailmark Sport in major off-field career move ahead of 2027 World Cup",
+    "description": "KL Rahul has teamed up with Trailmark Sport, a fresh athlete management agency founded by Rahul Sawhney. This strategic partnership aims to bolster Rahul's brand presence and digital ventures ahead of the 2027 Cricket World Cup. The collaboration will also pr…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b39bc7bd-70a9-4011-9a75-3cd42ba689d8",
+    "image": null,
+    "publishedAt": "2026-12-10T13:37:00Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Virat Kohli, Rohit Sharma set for likely Chinnaswamy farewell as KSCA rolls out new flood lights, digital facilities",
+    "description": "Virat Kohli and Rohit Sharma could be making their final international appearance at the M. Chinnaswamy Stadium when India take on Sri Lanka in the second ODI on December 15. KSCA secretary Santosh Menon speaks to TimesofIndia.com about preparations, new floo…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/virat-kohli-rohit-sharma-set-for-likely-chinnaswamy-farewell-as-ksca-rolls-out-new-flood-lights-digital-facilities/articleshow/136625276.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136625374/136625374.jpg",
+    "publishedAt": "2026-12-10T13:21:01Z",
+    "author": "Pratyush Raj"
   },
   {
     "source": "Google News",
     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
     "description": "<ol><li>Live Cricket Score, Schedule, Latest News, Stats & Videos  Cricbuzz\r\n</li><li>Harmanpreet's historic hundred puts India in command in Gqeberha  Cricbuzz\r\n</li><li>India march ahead with batting brilliance in Gqeberha  ICC\r\n</li><li>India Women in Sout…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWQwTTJXajc2X19NRFdmbVE3WEdqTkQ2RUotVUVUT0U5TGJWc1oxTzNtX2tJTnFkdTFoaVZZbl9XcVQwNXlKU1psaXBabkwxT3JxUXhNb2NvMkJtVmpGVU9QdHJrREktTjZPQVFpQm1UVG85dG1KLVRGVzZyRHIzaW9waExfLUlwOUhZ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC8RrxMpu7TwII98MVhbpMqPj82ggbHCQZ2F4LOnGhtmJc4a1ukK5oCg2HzF1wgrhMYUkdwpvK4tjgLmZ-ZEYr45YR8NDRZ",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmpJTVBJcDZGUGFEZVdDQjJjXzkxQk1XcVRRd2xqQWdGa3otZXQ4ZktCMVd6TWxxTWlpa0lBVGtFUTNaY2dVdjlnVDFFTmlfaGs1SDllYTRWZnp2Y3ZwaU5GeU5qZzZLZjZabHlxemtORVdtQmR3WURFVFJEZENuLUVZUXEyS2xwQUtnRWItTjBmVVBxTDdJcA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAvfpNN0y3zd6Y9KS6cqzz9Ei31mAiIHg86MDCpTmwZHK18cztKoN2B3E52o0_1UZ1tgLFoDUfc2dX_eC6bX-p9GwH2Nbsn",
     "image": null,
-    "publishedAt": "2026-12-09T21:03:36Z",
+    "publishedAt": "2026-12-10T13:18:28Z",
     "author": null
   },
   {
-    "source": "Slickdeals.net",
-    "title": "10% Off Cricket Wireless Cards, GiftCards.com $180 (5 replies)",
-    "description": "GitCards.com offers 10% off Cricket Wireless gift cards with code NGW10AFF Amounts from $25-$200; with $200 for $180 after promo.\n\nhttps://www.giftcards.com/us/en/c...-gift-card\n\nLooks like the limit",
-    "url": "https://slickdeals.net/f/20506380-10-off-cricket-wireless-cards-giftcards-com-180",
-    "image": "https://slickdeals.net/attachment/1/5/5/8/2/5/8/450x450/22864773.thumb",
-    "publishedAt": "2026-12-09T20:37:12Z",
-    "author": "BillingsSDer"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Exclusive | Yashasvi Jaiswal IPL trade: Delhi Capitals, Rajasthan Royals in a huddle over multi-player deal",
-    "description": "Delhi Capitals have entered the race for Yashasvi Jaiswal, with Rajasthan Royals pushing for a multi-player deal involving David Miller, Ashutosh Sharma, Tristan Stubbs and Sameer Rizvi.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c42bb247-554b-4fe7-9282-2c74d1f4dfa8",
-    "image": null,
-    "publishedAt": "2026-12-09T19:40:00Z",
+    "source": "Democracy Now!",
+    "title": "Justice Is Integral to Peace: In Nobel Lecture, Navi Pillay Defends Int'l Law, Blasts Attacks on ICC",
+    "description": "South African human rights lawyer and international jurist Navi Pillay accepted the 2026 Nobel Peace Prize for her lifelong defense of international law on Thursday. Pillay has served as the United Nations high commissioner for human rights and as a judge at …",
+    "url": "https://www.democracynow.org/2026/12/10/nobel_peace_prize_navi_pillay",
+    "image": "https://www.democracynow.org/images/story/08/84608/splash/SEG1-Navi-V2.jpg",
+    "publishedAt": "2026-12-10T13:16:01Z",
     "author": null
   },
   {
-    "source": "The Times of India",
-    "title": "Fraser-McGurk eyes another ‘blast’ ahead of IPL auctions",
-    "description": "CHENNAI: Before the Vaibhav Sooryavanshi phenomenon, Jake Fraser-McGurk was one of the rare batters who hit Jasprit Bumrah for a six off the first ball",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/fraser-mcgurk-eyes-another-blast-ahead-of-ipl-auctions/articleshow/136603673.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136603852/136603852.jpg",
-    "publishedAt": "2026-12-09T19:02:31Z",
-    "author": "Diptayan Hazra"
-  },
-  {
-    "source": "Google News",
-    "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza - Al Jazeera",
-    "description": "<ol><li>Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza  Al Jazeera\r\n</li><li>Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize.  The Washington Post\r\n</li><li>Former ICC judge Pillay to collect Nobel Peace Pr…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzk4TFV5aTM1S0J6cEFKMlJoeHd5SXN0d0U2NlFrd1MtaDdOLUFoUUkwMjVLdWk0NWhQc0k3Ym1ZSEZ6UExqOGp1dFJCdlJra0xyY1dvZG0zakRsQWtGU1E3YklTaUYwdVoyM2lWVUVKRm02c1lVdU1qNm0tWm1wUzFZdG1HbzVyWHJpODZaeWxkNVozQ2stYThmR2tORFVBcDhQQTlzOFBlT3pnY1o2eGNn0gG3AUFVX3lxTE9VV1V1ZjhIRllnRXdkaEdvVjU3TEh6a2szdmRmMlQxZ0hJak5ETFNtMkZBTHhOUXpoQ1RJSEVpeW0tRlFkc01tTFVsR2RPMjhRVjNKTDkxOXk4QV9QZ0diQzVsUnQxbnhSWVFlaDVJMUZQSHV1STYyVkpFN3FCWkdubnRlN2oxcFNndEZUVk1KMXNLcWR1bU11TEJWM0NmT0dQZG5kcEdkR1F6MHB0S0dKdTFLR3FkRQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDhxNA9A4HhQQov0765D9--WmJXJdFuWOj9oKkzsjVsMVmb7UYy9xh8L8KaGBOFFQ4j0wsqYxQuSH_qM4OeVtPJvl0DZo_G",
-    "image": null,
-    "publishedAt": "2026-12-09T18:58:34Z",
-    "author": null
-  },
-  {
-    "source": "DW (English)",
-    "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
-    "description": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.",
-    "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204",
-    "image": "https://static.dw.com/image/80183605_804.jpg",
-    "publishedAt": "2026-12-09T18:50:00Z",
-    "author": "Jon Shelton"
-  },
-  {
-    "source": "The Times of India",
-    "title": "School launches cricket academy to nurture young talents",
-    "description": "Asian International School launches Asian Sports Academy 2.0 cricket programme in Kolkata, offering structured coaching, fitness and skills training for students.",
-    "url": "https://timesofindia.indiatimes.com/city/kolkata/school-launches-cricket-academy-to-nurture-young-talents/articleshow/136603263.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603262/136603262.jpg",
-    "publishedAt": "2026-12-09T18:33:01Z",
-    "author": "Times News Network"
-  },
-  {
-    "source": "Livemint",
-    "title": "Sachin Tendulkar to increase investment in JetSynthesys to $5 million, takes on corporate brand ambassador role",
-    "description": "The cricket legend is expected to invest an additional $2-3 million in the digital entertainment and technology company, taking his total investment to around $5 million",
-    "url": "https://www.livemint.com/companies/news/sachin-tendulkar-to-increase-investment-in-jetsynthesys-to-5-million-takes-on-corporate-brand-ambassador-role-11796839635328.html",
-    "image": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/BRITAIN-ROYALS-WILLIAM-KATE-234_1796839761248_DIVv_1796839799821_k7SV_4865762c-e6da-4917-8a56-1dd1de738a63_mLOi.JPG",
-    "publishedAt": "2026-12-09T18:22:08Z",
-    "author": "Livemint"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "Length isn’t the problem: Rashid, highest wicket-taker in T20s, says longer leagues like the IPL offer more recovery time",
-    "description": "Rashid Khan has achieved considerable success in T20 cricket but has limited opportunities in Test matches. He emphasizes the importance of managing workload to prevent injuries while playing in different competitions. Although he enjoys playing Test cricket,…",
-    "url": "https://m.economictimes.com/news/sports/cricket/length-isnt-the-problem-rashid-highest-wicket-taker-in-t20s-says-longer-leagues-like-the-ipl-offer-more-recovery-time/articleshow/136602462.cms",
-    "image": "https://img.etimg.com/thumb/msid-136602486,resizemode-4,width-1200,height-900,imgsize-81482,overlay-economictimes/articleshow.jpg",
-    "publishedAt": "2026-12-09T18:10:02Z",
-    "author": "Anand Vasu"
-  },
-  {
-    "source": "Google News",
-    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
-    "description": "<ol><li>Live Cricket Score, Schedule, Latest News, Stats & Videos  Cricbuzz\r\n</li><li>South Africa field six debutants, ask India to bowl in Gqeberha  Cricinfo\r\n</li><li>South Africa Women vs India Women at Gqeberha, Only Test, 9-12 Dec 2026  BCCI\r\n</li><li>H…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnZ4SGYwMjl1OVJWZ1RpWUJpNEFRU2RWTkQyNTNUQTZmYlFyclZ5Yzc4T3ZSRUdSbVFHbTBUR1hFcFhOQjBYaXJVMTAtSXlHX2Nkc09HLUFla3FpTmZUZjVEMlRIQkZXNmdMUVZnZ2tUb1NRM095M0xvRzhKM1hCaVZ2cGdWa0Ey?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDXaNUEuCP86sqpPheZSkGRAPUBR5aMSDOIA_a6637YoPBCiqczxlZ2HIoItGAtIGW-LuyGYNicJD6jV_RQc1iNTHxpaHYy",
-    "image": null,
-    "publishedAt": "2026-12-09T17:58:21Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Kanpur clubs advance in T20 cricket tournament",
-    "description": "Kanpur T20: Graduate Club, Rider, South Gymkhana, BL Jasrai XI and Kanpur Cricketers win to reach next round; key MOMs include Ayush Pandey.",
-    "url": "https://timesofindia.indiatimes.com/city/kanpur/kanpur-clubs-advance-in-t20-cricket-tournament/articleshow/136602033.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-09T17:54:48Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Extremely difficult to play for India': Kapil Dev explains why making the national team is so tough",
-    "description": "The 1983 World Cup-winning captain also said newer formats such as T10 and 100-ball cricket can also find their place in the game, as different players and fans enjoy different styles of cricket.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/extremely-difficult-to-play-for-india-kapil-dev-explains-why-making-the-national-team-is-so-tough/articleshow/136600909.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136601024/136601024.jpg",
-    "publishedAt": "2026-12-09T17:28:29Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Sarfaraz Khan to captain Mumbai in first three Vijay Hazare Trophy matches",
-    "description": "In the 2025-26 edition of the Syed Mushtaq Ali Trophy, Sarfaraz Khan slammed 329 runs in seven matches at an average of 65.80 and a strike rate of 203.08, including his maiden T20 hundred (100 not out).",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sarfaraz-khan-to-captain-mumbai-in-first-three-vijay-hazare-trophy-matches/articleshow/136599444.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136599538/136599538.jpg",
-    "publishedAt": "2026-12-09T16:27:35Z",
-    "author": "Gaurav Gupta"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "New DC captain: KL Rahul set to be appointed as Delhi Capitals skipper replacing Axar Patel ahead of IPL 2027",
-    "description": "KL Rahul is all set to replace Axar Patel as the new Delhi Capitals captain ahead of the IPL 2027 campaign.",
-    "url": "https://www.cricketnews.com/en/cricket/news/new-dc-captain-kl-rahul-appointed-replacing-axar-patel-ipl-2027/3c589cfbb7a7535ea967af03",
-    "image": "https://s.yimg.com/lo/mysterio/api/3fec2ea3342e36ceb332bdda1b0dfd1b10254a831118058a751539a010e43655/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F728086c55a1f839a8585eb4d4bb2db2f",
-    "publishedAt": "2026-12-09T16:19:39Z",
-    "author": "Ritabrata_Banerjee"
+    "source": "BBC News",
+    "title": "Jersey can still succeed in Nepal -skipper Perchard",
+    "description": "Jersey captain Charles Perchard says the island side is still capable of progressing from the ICC Cricket World Cup Qualifier Play-off.",
+    "url": "https://www.bbc.com/sport/cricket/articles/c6grek55rk00o",
+    "image": "https://s.yimg.com/lo/mysterio/api/3f612416231d0163da641e3f5fd08e2f5b6be366774e6fc663e606d2993688d4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F8ad34757f9cf4a7e18ea94462c4cec40.jpg",
+    "publishedAt": "2026-12-10T13:14:49Z",
+    "author": "Brent Pilnick BBC Sport, Danny Parkinson BBC Jersey"
   }
 ]
 ;
