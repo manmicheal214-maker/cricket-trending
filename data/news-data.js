@@ -1,272 +1,146 @@
 window.cricketNews = [
   {
-    "source": "The Times of India",
-    "title": "Phone seized for 4 months, no charges, no ICC probe: The curious case of former Pakistan captain Mohammad Rizwan",
-    "description": "Former Pakistan captain Mohammad Rizwan remains in limbo as the NCCIA continues to hold his phone more than four months after its seizure, without informing him of any formal charges. His lawyer says they are awaiting answers, while the PCB has cleared him fo…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/phone-seized-for-4-months-no-charges-no-icc-probe-the-curious-case-of-former-pakistan-captain-mohammad-rizwan/articleshow/136651703.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136651961/136651961.jpg",
-    "publishedAt": "2026-12-11T10:41:47Z",
-    "author": "Hijam Raju Singh"
-  },
-  {
-    "source": "Slashdot.org",
-    "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC - PBS",
-    "description": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICCPBS Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctionsReuters Opinion | She spread antisemitic myths. Now she’s receiving a Nobel…",
-    "url": "https://slashdot.org/firehose.pl?op=view&id=187036684",
-    "image": null,
-    "publishedAt": "2026-12-11T10:33:16Z",
-    "author": "feedfeeder"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'I've learned the most from him': Nathan Lyon opens up on Ashwin's absence ahead of Border-Gavaskar Trophy",
-    "description": "Nathan Lyon has set his sights on ending Australia's long wait for a Test series victory in India, calling it one of cricket's biggest challenges. The veteran off-spinner also revealed how much he admired Ravichandran Ashwin, while making a bold declaration a…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ive-learned-the-most-from-him-nathan-lyon-opens-up-on-ashwins-absence-ahead-of-border-gavaskar-trophy/articleshow/136649577.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136649689/136649689.jpg",
-    "publishedAt": "2026-12-11T09:30:33Z",
-    "author": "Pranav Shukla"
-  },
-  {
     "source": "Google News",
-    "title": "'I've learned the most from him': Nathan Lyon opens up on Ashwin's absence ahead of Border-Gavaskar Troph - The Times of India",
-    "description": "<ol><li>'I've learned the most from him': Nathan Lyon opens up on Ashwin's absence ahead of Border-Gavaskar Troph  The Times of India\r\n</li><li>Australia look towards Adelaide without Nathan Lyon as Rocchiccioli takes the spinner's role  Cricket World\r\n</li><…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikAJBVV95cUxPV2FpMm9JNUh3U2dOQTdMRVRGXzNPYW5pSHlPTmJvUmdRTDNwNldOOThTc08tV0czWU5YU0pqbGJ2cDB2ZXhNQVN0STE1bGlKMnZEbUl5MG9Dc015bU50TGk1LWI2SEZHVVVRWV83U1JRTGV0dEd2bU05aTlSNnk5LWE2cFdtUHE3Znp6R3pMMlh6SEpZS1hHVm82ZkNTdTZ6WUN1WFdETUM4UG1VelRlQ3NuM0hBZmlFZHhPNmlRQWV5anhsZU9LeUJyNmQ1ZGhYdTJaNE9JbVJXQ2VHQXFSM3BCVTlORG1Sa1JNUkt0ZGtwSHdwR2txTEIxNGhEQXlyb2dfN1lqaVJNanRxQWVoOQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCivWV9YJzJFRQ3tYi0y8WPWIzBZPyvL3OKdS9p8gMCcpdw9bSh-1IICUgg24SKhj8FWUePahZLgZ6iyAM80XzGh6hvgYuI",
+    "title": "A wait for Shreyas Iyer, a marathon for Jadeja: Selection signals from Vizag - India Today",
+    "description": "<ol><li>A wait for Shreyas Iyer, a marathon for Jadeja: Selection signals from Vizag  India Today\r\n</li><li>Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka  Rediff.com\r\n</li><li>IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot …",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTB2QkZyZjltZ1VmeVlKN2NETGV6eE1Mb0ttSjJHNVhMdUtSMDE2Wjl0ZWVUSDZ3ejEtWVhWQ1lCN1RpUk52NXk4T0ljdDY0eDdKcDJwYkpabENySkllZzRXMFBOWW5ZYUdKa2U4MVEyc2FrTGVSall2dWNDMEl5cXFtWnpLMGR3Q3FzUHhoYnNJQ2dNdTZDbXBJOW44c3JyMEpjOU1FcXdPcG9RR2swVFV2VlNWN01xMjJvWGVKd3gtaEx5MGR3VjJZbVFwTVJJQTFxbDJ4bkhkUG8tSVBR0gHkAUFVX3lxTE1yWlI3TXNEaThqRWxMcGhodzJSdVhmbDhUaTllLTFodjRXUjVNQ3c3X1poM3Q3ZVlfUDByeHRQRVJSNmM4V2E5X25xV1AzTWM3ZWFhNHF3WTNJdDZpOFMyQ2tNS3J4elFyTHBXNUlMR3BjazAyV0k1VnV3UUxjYm5iRml4ZWhyWERzS0p3YmUzVVQwTUdPUXk4bTlfTFRDWnoxV0QyT2ZyWHlTdWRzRncxMXZKNlZvNFlPWkJqaWgyYnIzeVlDRVctVE9OYy11Nkd1Vkt3VFRWTmh4RG5QTFlGbUIySw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDnCKHaF3VGzra9YMg2yNGMjr5g73k7S1ds6yEvS3KRbkaM5Loom9KDxbsAxD",
     "image": null,
-    "publishedAt": "2026-12-11T09:30:00Z",
+    "publishedAt": "2026-12-12T02:15:57Z",
     "author": null
   },
   {
-    "source": "Business Standard",
-    "title": "Cricketer Yashasvi Jaiswal buys commerical unit in Khar West for Rs 23 cr",
-    "description": "The commercial unit is located in Amelia, Khar West. The purchased unit has a total RERA carpet area of 2,911 sq. ft. (270 sq. m.), spread across the ground and first floors.",
-    "url": "https://www.business-standard.com/finance/personal-finance/cricketer-yashasvi-jaiswal-buys-commerical-unit-in-khar-west-for-rs-23-cr-126121100564_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/full/1796978400-152.png",
-    "publishedAt": "2026-12-11T08:40:12Z",
-    "author": "Sunainaa Chadha"
+    "source": "Dailymail.com",
+    "title": "Behind the scenes at Saracens: An Owen Farrell coaching clinic, 'Wolfpack' mentality, Joe Shaw's pep talk for La Rochelle clash, cricket practice - and Brendan Venter's missing Christmas jumper",
+    "description": "Joe Shaw, the Saracens coach, is all smiles as he welcomes me into his team's inner sanctum. 'Everyone takes the p*** out of the journalist who follows Ted Lasso for the day,' Shaw quips.",
+    "url": "https://www.dailymail.com/sport/rugbyunion/article-16362927/Saracens-Owen-Farrell-Brendan-Venter.html",
+    "image": "https://i.dailymail.com/1s/2026/12/11/16/113037497-0-image-m-16_1797007656661.jpg",
+    "publishedAt": "2026-12-12T02:00:53Z",
+    "author": "Alex Bywater"
   },
   {
-    "source": "The Times of India",
-    "title": "The champions' shopping list: What RCB need at IPL 2027 auction",
-    "description": "Royal Challengers Bengaluru will enter the IPL 2027 auction in Goa with strategic goals in mind. Having retained 20 players from their championship-winning squad, the team aims to fill specific gaps. They have released six players, including notable names lik…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/the-champions-shopping-list-what-rcb-need-at-ipl-2027-auction/articleshow/136645990.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136648473/136648473.jpg",
-    "publishedAt": "2026-12-11T08:32:38Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Oldest ever! Harmanpreet Kaur achieves historic milestone with maiden Test ton",
-    "description": "Harmanpreet Kaur accomplished her maiden Test century at 37 years and 277 days against South Africa. She set the record for the oldest Indian woman to score an international century in cricket. Additionally, she became only the second Indian woman to score ce…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/oldest-ever-harmanpreet-kaur-achieves-historic-milestone-with-maiden-test-century/articleshow/136647886.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136647947/136647947.jpg",
-    "publishedAt": "2026-12-11T08:21:25Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "Google News",
-    "title": "Oldest ever! Harmanpreet Kaur achieves historic milestone with maiden Test century - The Times of India",
-    "description": "<ol><li>Oldest ever! Harmanpreet Kaur achieves historic milestone with maiden Test century  The Times of India\r\n</li><li>Balance, nuance, mystery and a lot to play for  Cricbuzz\r\n</li><li>South Africa fight after India take massive lead  ICC\r\n</li><li>Wolvaar…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc3Y5WmFqRWIyeUcwQ2haYUEycWJjbEdmN3RZb1Qwc2NVYm5aTG9QUWVlZm03V3hQOTJJTU9WVzNWTE9acVV5dW1UanI0b3lqcjFTWlpTNEtuaGExd2FXR3IzVU5wbnBzTjlFdkREX2hzNzdnQUxoUjUzWm5pYkdzMG1PX1FzTE8xd1hQTzZPYWd2TGlJNDlweXRqZWEycWNuUGFMR0JpOVNnQ2EyNkk1bkplTTRpZVBrMzV6NTdERUZBSUozZHlja29NUEFfZ1Y5eE43ekxoNTFNVVN3cWRvYWI5RGhBNEl0Q2dBLWlzWVFpUGFrQkHSAfsBQVVfeXFMT2hMdUpBTTVibWcyUG11bFBuaExLLWZBcVVGNlVvZndWVV84Yy1DS29sUXI1TWNfNzROZ0ZSTndnZDN6WlBfMmhGWjFOdGJPWWQ3Z2JrQko0TFJBSnRDQXpUZTgwT1d0a1puSUkteTEzNXNfZVJBZFdHXzVQTHdRSFAwajRKWWxiQ19oUlpFMFE2X2lOVkNaaURwNDAyNUFEVVhNaEk1OE5jbExKYUJpNHR4VTJQQlZCUmVfYjhqMHFhTWNGQVk2N3RrOENBb2JPSTYyaTFOdS1xWjZlMWZFTDdJY1JFS3VnUERGNHdLNlZFdnRQMHZQUnpJbEk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5",
-    "image": null,
-    "publishedAt": "2026-12-11T08:21:00Z",
-    "author": null
-  },
-  {
-    "source": "College Football News",
-    "title": "South Carolina State vs Prairie View A&M Prediction: Celebration Bowl",
-    "description": "Prairie View A&M and South Carolina State played a fantastic Cricket Celebration Bowl last year. Can this be as good? Here's the CFN preview and prediction.",
-    "url": "https://collegefootballnews.com/college-football/south-carolina-state-vs-prairie-view-am-prediction-celebration-bowl-2026",
-    "image": "https://s.yimg.com/lo/mysterio/api/90403b3afbe81569f60ad073a614fe4c5a03b52fc6c66937d6d74969f185f230/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_news_725%2F8a93aca04e8cf5f9094fd5f3241baafe.jpg",
-    "publishedAt": "2026-12-11T07:48:05Z",
-    "author": "Pete Fiutak"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "How to watch IND vs SL ODI 2026 live: Start time, TV channels and streaming details for Sri Lanka tour of India",
-    "description": "India host Sri Lanka in a three-match ODI series. Find out the match schedule, start times, TV channels and live-streaming details for the series across India and other regions.",
-    "url": "https://www.cricketnews.com/en/cricket/news/watch-ind-vs-sl-odi-2026-start-time-tv-channels-streaming-details/5e934f3079d4e83873d6b483",
-    "image": "https://s.yimg.com/lo/mysterio/api/22c0754b40cb6439fc7e4fc8bf9376ceca4fde8d83e5cd016cc5ed1c87510aee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fb4f81b91a4bb21f46fcb09cde5cf84b4",
-    "publishedAt": "2026-12-11T07:31:21Z",
-    "author": "Anselm Noronha"
+    "source": "Livemint",
+    "title": "Mark Mascarenhas: the man who turned Indian cricket into big business",
+    "description": "Long before the IPL became a $20.6 billion property, Mascarenhas spotted the commercial potential of Indian cricket, transforming television rights and player endorsements into a lucrative business.",
+    "url": "https://www.livemint.com/opinion/mark-mascarenhas-the-man-who-turned-indian-cricket-into-big-business-11796891644451.html",
+    "image": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Mark_Mascarenhas_1796993885605_Y2op_1796993894229_COPE_90c029df-2823-43e3-a638-407a3c4e829b_MDXH.jpg",
+    "publishedAt": "2026-12-12T01:31:00Z",
+    "author": "Sundeep Khanna"
   },
   {
     "source": "Khabarhub.com",
-    "title": "Nepal ‘A’ advances to first qualifier after defeating Maldives",
-    "description": "KATHMANDU: Nepal ‘A’ has advanced to the first qualifier of the ongoing Gelephu Men’s T20 International Series in Bhutan after defeating the Maldives by 103 runs in the first eliminator on Friday. Nepal will face the winner of the second eliminator between Bh…",
-    "url": "https://english.khabarhub.com/2026/11/578864/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Nepal-Maldives.jpg",
-    "publishedAt": "2026-12-11T07:20:03Z",
+    "title": "Nepal take on Jersey today; batting performance remains key challenge",
+    "description": "KATHMANDU: Nepal take on Jersey in their fourth match of the ICC Men’s Cricket World Cup Qualifier Play-off at the Tribhuvan University International Cricket Ground in Kirtipur today. The match is scheduled to begin at 9:00 am. Nepal and Jersey are meeting fo…",
+    "url": "https://english.khabarhub.com/2026/12/578973/",
+    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket--e1796553085962.jpg",
+    "publishedAt": "2026-12-12T01:17:32Z",
     "author": null
   },
   {
-    "source": "Cricketnews.com",
-    "title": "BCCI intervenes in Gautam Gambhir controversy: Indian board reprimand India coach, apologises to ex-Cricketers",
-    "description": "BCCI have reportedly scolded Gautam Gambhir for his comments on ex-India cricketers and apologised to aggrieved parties.",
-    "url": "https://www.cricketnews.com/en/cricket/news/bcci-gambhir-reprimand-india-coach-apologises-ex-cricketers/9f41c58c87b9a3de0d9c0880",
-    "image": "https://s.yimg.com/lo/mysterio/api/873ca2f35ee09b7fe7ce3df4fb5e3d6a1eb9a73eeb9f1984596cded43c00b7a0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fee101a30107cf68b6f26fdc01f51296f",
-    "publishedAt": "2026-12-11T06:49:34Z",
-    "author": "Ritabrata_Banerjee"
-  },
-  {
     "source": "The Times of India",
-    "title": "IPL mini-auction: RCB among five IPL teams show interest in Andhra leg-spinner B Yeshwanth",
-    "description": "A failed fast-bowling trial, a switch to leg-spin and a father's unwavering support shaped Bailapudi Yeshwanth's journey from a small town in Andhra Pradesh to the IPL trial circuit. After claiming 12 wickets in the Syed Mushtaq Ali Trophy, the 21-year-old ha…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-mini-auction-rcb-among-five-ipl-teams-show-interest-in-andhra-leg-spinner-b-yeshwanth/articleshow/136643827.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136643904/136643904.jpg",
-    "publishedAt": "2026-12-11T05:32:21Z",
-    "author": "Pratyush Raj"
+    "title": "Commuter attacked with cricket bat as seat dispute turns violent on Mumbai local train",
+    "description": "Seat dispute on Mumbai Titwala fast local turns violent at Thane as commuter allegedly attacks passenger with cricket bat; case filed, safety concerns rise.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/commuter-attacked-with-cricket-bat-as-seat-dispute-turns-violent-on-mumbai-local-train/articleshow/136670020.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136670018/136670018.jpg",
+    "publishedAt": "2026-12-12T00:42:22Z",
+    "author": "Manoj Badgeri"
   },
   {
-    "source": "The Times of India",
-    "title": "'He was among the first cricketers to make fielding celebrated art': Anupam Kher meets Jonty Rhodes; shares note",
-    "description": "Anupam Kher met Jonty Rhodes during the Invest Telangana Global Summit 2026 in Hyderabad. He shared his admiration for Rhodes's exceptional fielding abilities that transformed cricket. Kher recalled the joy of watching Rhodes play and highlighted his athletic…",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/he-was-among-the-first-cricketers-to-make-fielding-celebrated-art-anupam-kher-meets-jonty-rhodes-shares-note/articleshow/136643526.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136643526/136643526.jpg",
-    "publishedAt": "2026-12-11T05:20:28Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Navi Pillay condemns US, Russia sanctions targeting International Criminal Court officials",
-    "description": "<p>At the 2026 Nobel Peace Prize ceremony, Indian-origin South African jurist Navi Pillay criticises the US and Russia over actions targeting the International Criminal Court (ICC) and its officials. Pillay says US sanctions threaten the court's access to ess…",
-    "url": "https://economictimes.indiatimes.com/news/short-videos/navi-pillay-condemns-us-russia-sanctions-targeting-international-criminal-court-officials/videoshow/136643771.cms",
-    "image": "https://img.etimg.com/thumb/msid-136643771,width-1200,height-900,overlay-economictimes/news/short-videos/navi-pillay-condemns-us-russia-sanctions-targeting-international-criminal-court-officials.jpg",
-    "publishedAt": "2026-12-11T05:20:01Z",
-    "author": "ET Online"
-  },
-  {
-    "source": "The Times of India",
-    "title": "ISPL Season 4: Anurag Sarshar, Basharat Hussain Wani shine as Falcon Risers, Delhi Superheroes win",
-    "description": "Falcon Risers Hyderabad and Delhi Superheroes registered close victories in the Indian Street Premier League (ISPL) Season 4 on Thursday at the 1919 Sportz Cricket Stadium in Verna, Goa. Falcon Risers defeated Srinagar Ke Veer by three wickets, thanks to Anur…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ispl-season-4-anurag-sarshar-basharat-hussain-wani-shine-as-falcon-risers-delhi-superheroes-win/articleshow/136642696.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136643603/136643603.jpg",
-    "publishedAt": "2026-12-11T05:15:39Z",
-    "author": "TOI Sports Desk"
-  },
-  {
-    "source": "Google News",
-    "title": "BCCI reads the riot act to Gambhir over public jibes, moves to placate ex-cricketers - India Today",
-    "description": "<ol><li>BCCI reads the riot act to Gambhir over public jibes, moves to placate ex-cricketers  India Today\r\n</li><li>Virat Kohli Advised By BCCI Not To React To Gautam Gambhir's 'So-Called Great Captain' Comment  News18\r\n</li><li>Harsha Bhogle Takes Wry Jabs a…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRVpEX1pEczNDSDJRWGFxMVgzVHp3S0Q2M25obmExamQ5V2hsRnc2NG1Xb2lPTUlFZkNoRDRORWJSTmZjckplWklleFZ1bmF1S3V0MWczd18tb0V1RTF2c3QweE9tUkwyVHpxMVNucXlOcWMtclZ5V1dpS1JUVUxjbXM4aW1idkpCT3UyMndIbUkwM19QYmN1VmFqQzNycUREcUNsZ00wNWZzdzR6RUFNdEd0dVhzS1FGZ0hUR1dUMFR6REsyU1lnZkFWT2JwRUNfX1VCcmQwQXlPNG9qSHIwWnNFTE9tTzBjM0trMWdxUzVxUThoRWdwWW54Q1o0UQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jClQqgVrS8xjtaBtyIGmLWKZp0bd-GK9yeaHEoNELMWXAYNo0oh3vWBQ7ckDk4uSDPbInxnkR4klnoU1_gn6bdJ7B8EQTOa",
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.7.1",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.7.1/",
     "image": null,
-    "publishedAt": "2026-12-11T05:09:12Z",
+    "publishedAt": "2026-12-11T23:46:23Z",
     "author": null
   },
   {
+    "source": "CBS Sports",
+    "title": "Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs",
+    "description": "LaPorta gets paid in the final year of his contract after voicing his displeasure about his lack of financial security in October",
+    "url": "https://www.cbssports.com/nfl/news/lions-extend-tight-end-sam-laporta-on-a-massive-contract/",
+    "image": "https://sportshub.cbsistatic.com/i/2026/12/11/bd2bd62d-f3b1-4f8b-9e47-bd9fe7dc7010/gettyimages-2308041605.jpg",
+    "publishedAt": "2026-12-11T21:17:19Z",
+    "author": "Garrett Podell"
+  },
+  {
+    "source": "Detroit Free Press",
+    "title": "Bobby Wagner set to make Detroit Lions debut, Devin White still wearing green dot",
+    "description": "Bobby Wagner, a 10-time Pro Bowler, will join a LB rotation that includes Derrick Barnes, Trevor Nowaske and Devin White",
+    "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/11/linebacker-bobby-wagner-detroit-lions-devin-white/93193074007/",
+    "image": "https://s.yimg.com/lo/mysterio/api/5ac3214f9e197cfbe7e974423939c57184fbce47ea564286c4260fbd3683e0c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit-free-press%2Fe2d581be12eb4639fde2f443f170e22f.jpg",
+    "publishedAt": "2026-12-11T18:19:47Z",
+    "author": "Dave Birkett"
+  },
+  {
+    "source": "The Times of India",
+    "title": "RCB consolidate No. 2 spot among IPL's strongest brands; MI retain top spot",
+    "description": "Royal Challengers Bengaluru (RCB) have retained their position as the IPL's second strongest brand with an AAA+ rating, according to Brand Finance's 2026 report. Back-to-back titles have strengthened the franchise's brand appeal, backed by its passionate fanb…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/rcb-consolidate-no-2-spot-among-ipls-strongest-brands-mi-retain-top-spot/articleshow/136654527.cms",
+    "image": "https://s.yimg.com/lo/mysterio/api/d325a0bfd8d47f94ea82b19828b7a17e0cdf1c3ba844d4939d9a836068e8a1a5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwillow_sports_articles_673%2F96cdf2408a6ae2a286d9378a002be2ef.jpg",
+    "publishedAt": "2026-12-11T17:35:00Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
     "source": "Google News",
-    "title": "Stay calm, don't react to Gautam Gambhir's press conference, BCCI tells Virat Kohli - India Today",
-    "description": "<ol><li>Stay calm, don't react to Gautam Gambhir's press conference, BCCI tells Virat Kohli  India Today\r\n</li><li>BCCI reads the riot act to Gambhir over public jibes, moves to placate ex-cricketers  India Today\r\n</li><li>Virat Kohli Advised By BCCI Not To R…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizwFBVV95cUxOZEdmdkN2b3JqOHBPREQxTnhHejUyV0VqREdMZjFNWmZ1WjJMeXpNUjZ2OVh3b0dVaVRzUUUydVpQcmN6elQ4VFBiNGRjWWFVZXpMdXNLZ2ZacVdrZHZoMEM0dHI0VXlQdlVyNVRDNi1pOVdBVnpsRkU2UXFUb2RXMk16bzM3b3U1VXVkel9pZUxkN0NUZ0xRSVZ2TUFCTWRLOXR5Nk4tdjJwd1NBNmVNZm5vMTJWV3U1RU5wUTRmUVBGWlF2bUh3dG0wRFlnakHSAdQBQVVfeXFMTnhNd2VGM0gzLW5yWHdvVUxhYUo3dEhGaUlBakthSXBIV2VwWTN4R3FqaHppOTh5bE5kbmJTUzJ3cF8tVnFxZG9rWlE5TFFNU2FWVWdBS25meWNmRHZoYjFkQ3BvMm9BNHJpdmh2UkRreXFrZkhfMmc4WmNYcWl6dzE3WkNJUHd2R1ZseERibFdyQ2tGekYyZHpIM3pQNjB0UWhYdWloU2EybEJDZE1VZDZJcHdYZkJTUDRPYW1vNi0tNDVNckhneWE0UXJRWDBzSUotMEU?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jDMBsxhGVN-CnPTna1iEwfnxRz2qDFFBrWh4X6hq-7LxwsLME0t80BH_d3XjLmP5B_",
+    "title": "Harmanpreet and a Test century that was worth the wait - Cricinfo",
+    "description": "<ol><li>Harmanpreet and a Test century that was worth the wait  Cricinfo\r\n</li><li>Balance, nuance, mystery and a lot to play for  Cricbuzz\r\n</li><li>South Africa fight after India take massive lead  ICC\r\n</li><li>India Women vs South Africa Women at Chennai,…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkgyaWpOMUR2VmgxcnJfSjJKX1hqTzlPYzd4UW1yQ0ZJT1QwQWZvT09ZaWg0SUFQWVFBcWxac1hGWVg3REJCX19QQS1DLU5GUUFuT25OM2w5SWlKcjRpaFgyLWh4SlJ1cG54dVN5TGZVSzVWdldCUFJ0bVNqMGJ6bnZJb2ZPeUpEeXBnZVdWRVBINUk1RXMxVVd5aVpSWFVGZ3d2UXVFb1MtWGN60gG-AUFVX3lxTE9sVTRyVUgtQXc4SU11NjhVeWdQbnZmZ0NRRmgyamg3MmJYMExPV2lpeTVzYlRKcWdNTFNtS2Yxd0lTQTBiZlktOU9ZWTVFYmlhSTNqYUNycWtNNm9WbVZMVi1FZWRtalJDUlZSVm8xRHR4bktNc3hiVkVwOTlUU2tUZHoxdWRpajZ2U282NzRSUEFhWVdWamN6Slc5NmczNEdUTkxHYkljT1lBM2NWdWp6MWFGanRjUHZHWWtMclE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBUDpPwCU82TSS_M8O1fiaVb9OdnVkpBtJE9H586zCU8nfYr58ub2oP50l-Rio4zBsfFSy8JhJnuIApKz4EARq56z1DKq0_",
     "image": null,
-    "publishedAt": "2026-12-11T05:00:47Z",
+    "publishedAt": "2026-12-11T17:22:41Z",
     "author": null
   },
   {
     "source": "Yahoo Entertainment",
-    "title": "Nicholls hits a test century against Australia and New Zealand reaches 207-4 at lunch on Day 3",
-    "description": "PERTH, Australia (AP) — Henry Nicholls continued his rich vein of form with his first test century against Australia on Friday, remaining unbeaten on 115 and lifting New Zealand to 207-4 at lunch on Day 3 of the series-opening cricket match.It was a fourth ce…",
-    "url": "https://sports.yahoo.com/cricket/articles/nicholls-hits-test-century-against-045305118.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/1f82dbfb8fddffca12f95b257deee7a9c2b511f2f5a29089977973b427680df9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Ff4f2d1077dead96f71ceb6cdc3ab0426.jpg",
-    "publishedAt": "2026-12-11T04:53:05Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Gukesh Reveals How Virat Kohli Helped Him Bounce Back",
-    "description": "Former World Champion D Gukesh shared that a conversation with Indian cricket star Virat Kohli provided him with valuable perspective and confidence during a challenging period leading up to the 2026 World Chess Championship. Despite this encouragement, Gukes…",
-    "url": "https://www.rediff.com/sports/report/gukesh-reveals-how-virat-kohli-helped-him-bounce-back/20261211.htm",
-    "image": "https://im.rediff.com/1600-900/sports/2026/dec/11gukesh1.jpg",
-    "publishedAt": "2026-12-11T04:34:43Z",
-    "author": "Laxmi Negi"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Paine keen for sandpaper forum after public slings get no closer to truth",
-    "description": "Former Test captain Tim Paine says he plans to speak to Cricket Australia's forum on ball tampering after a series of public claims by past and present players.",
-    "url": "https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148",
-    "image": "https://live-production.wcms.abc-cdn.net.au/5432cd07cbfbf9202d59bc02d203fc78?impolicy=wcms_crop_resize&cropH=2768&cropW=4920&xPos=0&yPos=106&width=862&height=485",
-    "publishedAt": "2026-12-11T04:30:28Z",
-    "author": null
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Gukesh On Kohli's 'Eye-Opening' Call Before World Championship",
-    "description": "Indian Grandmaster D Gukesh revealed that a phone conversation with cricket star Virat Kohli helped him navigate a difficult phase before his world championship defence, where he ultimately lost the crown to Uzbekistan's Javokhir Sindarov. Gukesh, who admired…",
-    "url": "https://www.rediff.com/sports/report/gukesh-reveals-how-conversation-with-virat-kohli-helped-him/20261211.htm",
-    "image": "https://im.rediff.com/1600-900/sports/2026/dec/09gukesh1.jpg",
-    "publishedAt": "2026-12-11T04:11:08Z",
-    "author": "Rediff Sports Desk"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "A frosty handshake between Virat Kohli and Gautam Gambhir: Fans speculate after video emerges ahead of India vs Sri Lanka ODI series",
-    "description": "Virat Kohli and Gautam Gambhir shared a frosty handshake during a training session in Visakhapatnam on Thursday.",
-    "url": "https://www.cricketnews.com/en/cricket/news/handshake-kohli-gambhir-fans-speculate-india-vs-sri-lanka-odi-series/4b3846691f60cb38bb2b7704",
-    "image": "https://s.yimg.com/lo/mysterio/api/1cd4c7d12c3b93705c4aeb2ce22ccaa6cc6bcf852a5ba63116092e830d5c886c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F9c7e35c146e61152c0641f2786e366b5",
-    "publishedAt": "2026-12-11T04:05:03Z",
-    "author": "Ritabrata_Banerjee"
-  },
-  {
-    "source": "Google News",
-    "title": "After Gautam Gambhir's Explosive Press Conference Remarks, BCCI Issues Message To Virat Kohli: Sources - NDTV Sports",
-    "description": "<ol><li>After Gautam Gambhir's Explosive Press Conference Remarks, BCCI Issues Message To Virat Kohli: Sources  NDTV Sports\r\n</li><li>BCCI reads the riot act to Gambhir over public jibes, moves to placate ex-cricketers  India Today\r\n</li><li>BCCI Appologises …",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTJlUUZZUElCdkhMS3daWjJOUW5MRkRfMnBXYWpNWWZPSnVJNHp0cXR3UUJtVThCQmY3cFJwQUhDLWZSVGgxRmlfakZRbXVLUkhQaE5PQWlUZWJQLXFYTnNhS3RuS3BNSTVfREtCNWkybkw3TlhHdks5YzUtbzlDb0FqdjBrSGZ5TjJwbEUtSlpfQ0I4UXFfX2JlMzhENlBKNnVQbEpjQ3pfSU5aMWtIV2hrNmRST2VHdkx5THREWnRtOGhpTWc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBzrbSbWF13nCydYaUQfuENcPnIINE6T5BC7TkKyMxJN23_fKxCqLs-fgJuA2lkmNzuwTAZjiovLB-D68mnG3UsaaBIExT-",
+    "title": "Five players who delivered strong value for money in IPL 2026",
+    "description": "With the 2027 IPL upon us, here's the top five performers from last who delivered for their money in IPL 2026.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_cf93e156-bb9d-4b3b-a824-55855a23fcc6",
     "image": null,
-    "publishedAt": "2026-12-11T03:36:00Z",
+    "publishedAt": "2026-12-11T17:21:13Z",
     "author": null
   },
   {
     "source": "The Times of India",
-    "title": "PCB introduces trading window for new Pakistan Super League season",
-    "description": "The Pakistan Cricket Board has introduced a mid-season trading window for the 12th PSL, allowing all eight franchises to exchange or sign players during the tournament. The move aims to improve team combinations and increase competition. Wasim Akram expects i…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/players-can-now-switch-sides-mid-season-after-pcb-introduces-trading-window-for-new-psl-season/articleshow/136641537.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136641745/136641745.jpg",
-    "publishedAt": "2026-12-11T03:34:24Z",
-    "author": "Jyotirmoy Halder"
-  },
-  {
-    "source": "Google News",
-    "title": "Virat Kohli's Brief Meeting With Gautam Gambhir After Explosive Remarks Raises Eyebrows | Watch - News18",
-    "description": "<ol><li>Virat Kohli's Brief Meeting With Gautam Gambhir After Explosive Remarks Raises Eyebrows | Watch  News18\r\n</li><li>A frosty handshake between Virat Kohli and Gautam Gambhir: Fans speculate after video emerges ahead of India vs Sri Lanka ODI series  Yah…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3d6UXZzNXNKZVlFaWNUNkxrSmNxWnpnVkQ4a2RtUVFzOS1RNkViMjdGV1Zob1ZSRzRxbGYtX2tFeGtfUzhwRHlEaVdTb2dkVnZ0UlhScV80TlZwXzFfR3ZjNThSQ3ZlR05yZ2tzMEliWnd0c3FNQTlINkxMTkVjNWxvVkVObzI3SkU3UWJPODk5TUJCdTFKcW1Kc3haMF9yWmdKcXlDc0ZYdExid2pLVnNhX3FOSzhPLUhYWHFUVzNybUhzdld4M3pIemtKcXl0QWVCRkRYNWFwVTF6ckHSAeMBQVVfeXFMTjJFMVJwMjlqZjh3eXFXRk1xR3BKaEI2ampDRE9CeFByNklEaEc4T295TWpxbVgyd2paSkFXb3lETkEtQzkzdGtjdi1NUE1QcFlfSTYyVy1rcWs0ekZfMnpFOTQxZ0JKOXRoNEgyYmZ2djViOWZWSGZoeXVPRHlpZUhxQnNqdURpSWdDMjBOOGo2RVE5eUFPNTZubkRpTHF4T1NsdUx6TjM2amlrdlBBdFNWaHdXQ2dtTEs1OWlkbGdVVmYtWEhULVlHcC1SYS1uLXBpTEtmSDh5QVR4dzM3dnNMcW8?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCb8lugjno9qRc5HHZKgSxkxwkBhdJahPCOL7XekxRue8XvksPQYBGKt56lEXC_9",
-    "image": null,
-    "publishedAt": "2026-12-11T03:05:27Z",
-    "author": null
-  },
-  {
-    "source": "Slashdot.org",
-    "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
-    "description": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctionsReuters Opinion | She spread antisemitic myths. Now she’s receiving a Nobel Prize.The Washington Post Nobel Peace Prize winner Navi Pillay condemns U.S. and Rus…",
-    "url": "https://slashdot.org/firehose.pl?op=view&id=187032630",
-    "image": null,
-    "publishedAt": "2026-12-11T01:12:51Z",
-    "author": "feedfeeder"
+    "title": "CSJMU, UPCA ink 10-year pact to develop cricket stadium, sports hostel",
+    "description": "CSJMU and UPCA sign 10-year pact (Dec 2026–Nov 2036) to develop and run a cricket stadium and 100-bed sports hostel, adding pitches, coaching and facilities.",
+    "url": "https://timesofindia.indiatimes.com/city/kanpur/csjmu-upca-ink-10-year-pact-to-develop-cricket-stadium-sports-hostel/articleshow/136663547.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-11T17:20:10Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
   },
   {
     "source": "The Times of India",
-    "title": "'Virat Kohli was very kind to agree to talk to me': D Gukesh reaveals how the India cricketer helped him",
-    "description": "Dommaraju Gukesh revealed that a conversation with Virat Kohli helped him overcome a career slump and regain confidence ahead of his title defence. Despite losing the World Championship to Javokhir Sindarov 7.5-5.5, Gukesh expressed pride in his fighting spir…",
-    "url": "https://timesofindia.indiatimes.com/sports/chess/virat-kohli-was-very-kind-to-agree-to-talk-to-me-d-gukesh-reaveals-how-the-india-cricketer-helped-him/articleshow/136639587.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136639811/136639811.jpg",
-    "publishedAt": "2026-12-11T01:10:18Z",
-    "author": "Jyotirmoy Halder"
+    "title": "Rovers Club to face Riders Club in T20 cricket final",
+    "description": "Rovers Club vs Riders Club: Pt Dinesh Mishra Memorial T20 final in Kanpur on Dec 12 after semi-final wins led by Rohit Yadav and Ayush Pandey.",
+    "url": "https://timesofindia.indiatimes.com/city/kanpur/rovers-club-to-face-riders-club-in-t20-cricket-final/articleshow/136663370.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-11T17:16:34Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
   },
   {
     "source": "Google News",
-    "title": "'Virat Kohli was very kind to agree to talk to me': D Gukesh reaveals how the India cricketer helped him - The Times of India",
-    "description": "<ol><li>'Virat Kohli was very kind to agree to talk to me': D Gukesh reaveals how the India cricketer helped him  The Times of India\r\n</li><li>Gukesh praises Virat Kohli for support during World Championship prep — It was an eye-opening experience for me  Spo…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihwJBVV95cUxQN3dCcjF1TURaX2YzSVFIUTNyN2c4NDYzeUpzUVBaVzdTOWZNWl9fcXNCN3B2NFZ2M1dYMXdXTUFlYUpPLWNyV3lSZWZRX3hONmk1QVdTQnRrMmxFSTRvdEZ3ZHozeVF1UVJUSEg0bFVDWlN1cEUtcUZ4VHZjMzJ0SG43enhaeDRBNmtVeGdBN0EyUG1fSU1oTzBVWUI2a3RwblN4cHRSM3V6R2R6dDRaV3hPRk1vTlhBcGZVZHdWOHdHdnlVVzJiTHM0Z1J1cDdGVWMyOWNUTnMtNnVkb0RhU1JWSHVLYi1FblBjT0doSEF2VTZCZzFNRVlMWUo1QmRNMWNRbHUtRQ?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jBWD6EBgGOIGZt5z9DA-yfOFPvPy8YlFCpN7PWPDh6ckxVlcmHpqwvBDpx7Oa426LS-kAR6RtOOnMqGSS-2boNNl4CdomKH",
+    "title": "Wolvaardt, Candler cut South Africa's deficit - Cricbuzz",
+    "description": "<ol><li>Wolvaardt, Candler cut South Africa's deficit  Cricbuzz\r\n</li><li>Harmanpreet's historic hundred puts India in command in Gqeberha  Cricbuzz\r\n</li><li>South Africa fight after India take massive lead  ICC\r\n</li><li>Sneh Rana on Harmanpreet Kaur: “She …",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWZkQkg1bC05bTk4bVN4N1ZmcndVZE9ldTRadnZDWFd0QUdBZ2NJT2NFVkdVQ3VTUndxZHB2UlpBZHJGQUZJWGpESzVFLUdGUjlhTGpYd1NHQXZLcUtVdWY2eGZiblVYa2pIdUlGVm5MWW1kUl9pS1dnM3NrX1lpV2NfTWFOUVhjMVd1MFdhUnJHbDlRRDhRVm16U2U2RGZZREE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC-8UOhPGrdf7QIcd-tdQ6f9UCRfenphhKn-SYw8If7Y32PAkq22ODalEst43IBu5ZIf3NtY8CqO8AXB0-mbqUW-7oWXhtx",
     "image": null,
-    "publishedAt": "2026-12-11T01:09:00Z",
+    "publishedAt": "2026-12-11T16:03:39Z",
     "author": null
   },
   {
-    "source": "Biztoc.com",
-    "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
-    "description": "Nobel Peace Prize winner Navi Pillay used her acceptance speech on Thursday to condemn attacks on the International Criminal Court from the world's biggest powers and ask global citizens to rally in defense of justice and human rights.",
-    "url": "https://biztoc.com/x/f2d2307be1c343a5",
-    "image": "https://cdn.biztoc.com/f2d2307be1c343a5_s.webp",
-    "publishedAt": "2026-12-11T00:18:37Z",
+    "source": "Google News",
+    "title": "Wolvaardt, Candler cut South Africa's deficit - Cricbuzz",
+    "description": "<ol><li>Wolvaardt, Candler cut South Africa's deficit  Cricbuzz\r\n</li><li>South Africa fight after India take massive lead  ICC\r\n</li><li>Balance, nuance, mystery and a lot to play for  Cricbuzz\r\n</li><li>Sneh Rana on Harmanpreet Kaur: “She is an exceptional …",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFFdUF0Q0k5WHRLaDB1RzVFWWxKZTF6eHE5TDg2VVlPSXMzWXQyeE9GMUFtckpUWFBIYTllUWlqaHN6eEsyYXFFUHhuTkJtV3ZJOGZSckFuU0lGNERCdFNHazdKUFp2OEZ5V2hrNThxVF9RemNVMUcyRzY1bTV3WVVOeVdtMkMweHZEcTlZa2F3Zw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA4k5yUy01mYPGX__KmWAg07ED0vvkH6JPu-9boao2weQcMuFMqTx499HDRwWJVcPSh2zQOaKSFwqvR6H1NAQPCqrF2TzNr",
+    "image": null,
+    "publishedAt": "2026-12-11T16:03:39Z",
+    "author": null
+  },
+  {
+    "source": "Google News",
+    "title": "Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka - Rediff.com",
+    "description": "<ol><li>Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka  Rediff.com\r\n</li><li>IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified?  The Hindu\r\n</li><li>India Nets Session Hints At Huge Playing XI Shake Up, Question Marks…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjhIREpmdlIyOEpmSFVuUDZCTUJsMDVoWUFNMW5QbWZDanJ0MkwyZ1JoeVI4S2tRdVpZdkVVUHBhSktfN3VYUTh6ZVJtYlM3MWdBY1BROTJ4Vk8yemFMamswRlUwcG8zcVVMdG9hZzBVNGk4TWRjaDBUOWx6OTgzTHFwRUcwclJhand0OU91REgtRURzNGZRQ0VaNmxNWk9MMzBSc3NoS1hxQXVPZEwtUWNuN09GUk9OSzg0SFVVZ1JFQdIBxwFBVV95cUxONnF2OG9lSHp0LXY4Q3lxb2tGV3piMEVHSTQxdkdIa3A0QTQyUG9TSzhJSmJJRC1RSHgydWxvMkVqcmppSnVZQW9PYkk5T3ZDc1NSYkZoaWxpM3hrOWY0NEQ4Y3dYcUpGTkRzWlFJUDNYdjJKcnNiZlVEWHpWcjBqVklVQmducmlBQjVRUVQwc3RGTURlbUNuWm40VFBFWkREemxmWFpvZ3B6RXNTcVNsOHZOM2Y5am1VWWZmaEdxOW10RmVHTk5r?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCDtE9HDMOil2-PTM9nthYDO7GZYjk3RKUaj0tHPPUHBqQzPojIiE3KBN_uwjvRpHdGeqz9iNY9OdpcGVDU8Vq3hTh2EFA9",
+    "image": null,
+    "publishedAt": "2026-12-11T15:55:25Z",
     "author": null
   }
 ]
