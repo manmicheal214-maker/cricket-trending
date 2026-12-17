@@ -1,6 +1,105 @@
 window.cricketNews = [
   {
     "source": "The Times of India",
+    "title": "Twenty two teams to compete in Fortis Premier League cricket tournament in Jaipur from Dec 17 to 19",
+    "description": "Fortis Premier League 2026: 22 corporate teams (20 men, 2 women) play a 10-over cricket tournament in Jaipur, Dec 17–19 at C3 Cricket Ground.",
+    "url": "https://timesofindia.indiatimes.com/city/jaipur/twenty-two-teams-to-compete-in-fortis-premier-league-cricket-tournament-in-jaipur-from-dec-17-to-19/articleshow/136801921.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136801918/136801918.jpg",
+    "publishedAt": "2026-12-16T20:53:05Z",
+    "author": "TNN"
+  },
+  {
+    "source": "Fox News",
+    "title": "Cam Newton continues to shade Brock Purdy, says Shedeur Sanders has more upside than the Pro Bowler",
+    "description": "Cam Newton claimed the San Francisco 49ers would still be 12-1 with Mac Jones or Shedeur Sanders, disputing Brock Purdy's MVP front-runner status.",
+    "url": "https://www.foxnews.com/outkick-sports/cam-newton-continues-shade-brock-purdy-says-shedeur-sanders-more-upside-pro-bowler",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/brock-purdy-touchdown-arlington-fox-news_.jpg",
+    "publishedAt": "2026-12-16T20:43:00Z",
+    "author": "Ryan Canfield"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Young Aussie quick lands lucrative IPL deal",
+    "description": "Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.",
+    "url": "https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750",
+    "image": "https://live-production.wcms.abc-cdn.net.au/c105afef0279535d390456f1d2533c0e?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=26&width=862&height=485",
+    "publishedAt": "2026-12-16T19:42:48Z",
+    "author": null
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "IPL bans: BCCI says Marsh, Jansen and Livingstone barred from future seasons",
+    "description": "Franchises can pursue legal action over players' contract breaches.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/ipl-bans-bcci-says-marsh-jansen-and-livingstone-barred-from-future-seasons/I6PMYR4DQ5ABDOBO6UEUDA7ZBA/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/V5653COLEVE7XNELQ5OVMFOV54.jpg?auth=0610e3ca04eecd887e00a1a812f294575bb5f15e81b6e8caf60d02bd0a8a9ef7",
+    "publishedAt": "2026-12-16T18:50:34Z",
+    "author": "AFP"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "PBKS IPL Squad 2027: Punjab Kings full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "PBKS IPL Squad 2027: Check the Punjab Kings (PBKS) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The franchise will look to strengthen its squad in pursuit o…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1f8a0859-5423-4cb6-ab34-ac663c23caee",
+    "image": null,
+    "publishedAt": "2026-12-16T18:48:00Z",
+    "author": null
+  },
+  {
+    "source": "Business Standard",
+    "title": "Pathirana sets IPL record at ₹28 cr, Joon leads uncapped buys at ₹19.75 cr",
+    "description": "The 10 franchises spent ₹223.2 crore on 68 players, including 43 uncapped cricketers",
+    "url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/16/full/1797408043-0474.jpg",
+    "publishedAt": "2026-12-16T18:40:28Z",
+    "author": "Aathira Varier Kairavi Lukka"
+  },
+  {
+    "source": "BBC News",
+    "title": "India to tour Ireland for first time in 21 years",
+    "description": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c485/live/485581a0-f971-11f1-bfa6-13e94cc62d08.jpg",
+    "publishedAt": "2026-12-16T18:12:38Z",
+    "author": "Jonathan Bradley"
+  },
+  {
+    "source": "The Times of India",
+    "title": "IPL 2027: Full squads of all 10 teams after mini-auction, check retained players, auction buys and trade deals",
+    "description": "The IPL 2027 mini-auction is over, with all ten franchises completing their squads for the upcoming season. Teams combined retained players, auction-day signings and pre-auction trades to shape their line-ups. Matheesha Pathirana and Cameron Green were among …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-2027-full-squads-of-all-10-teams-after-mini-auction-check-retained-players-auction-buys-and-trade-deals/articleshow/136797148.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136798969/136798969.jpg",
+    "publishedAt": "2026-12-16T17:22:25Z",
+    "author": "Nitesh Dubey"
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "Matheesha Pathirana is IPL’s most expensive player after $5.7m Mumbai deal",
+    "description": "Pathirana trumped Indian wicketkeeper Rishabh Pant’s record at auction in 2024.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/matheesha-pathirana-is-ipls-most-expensive-player-after-57m-mumbai-deal/33NGJOQSWRGKJGVK2HGTZ76SYA/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/RQTJPJKZ7VDA3DKZN4EF33GJJY.jpg?auth=b5e8c9a046a504398ad6f45cb0992948ca25aeb4119be4c667d0acbf0d89bfff",
+    "publishedAt": "2026-12-16T17:20:53Z",
+    "author": "AFP"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Harmanpreet Kaur's 110 a lesson for youngsters, says Smriti Mandhana after India's win",
+    "description": "India captain Smriti Mandhana praised Harmanpreet Kaur's 110-run knock in the first ODI against South Africa, saying it was an innings that young",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-110-a-lesson-for-youngsters-says-smriti-mandhana-after-indias-win/articleshow/136798301.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136798437/136798437.jpg",
+    "publishedAt": "2026-12-16T17:10:05Z",
+    "author": "Shubhanshu Dwivedi"
+  },
+  {
+    "source": "Sky Sports",
+    "title": "South Africa vs England: Nasser analyses key battles ahead of first Test",
+    "description": "England and South Africa get underway in their three-Test series on Thursday and Nasser Hussain has analysed where the match could be won and lost; <strong>watch South Africa vs England live on <em>Sky Sports Cricket</em> and <em>Sky Sports Main Event</em> fr…",
+    "url": "https://www.skysports.com/cricket/news/13624529/south-africa-vs-england-nasser-hussain-hopes-joe-root-can-overcome-lbw-issues-and-identifies-hosts-weakness",
+    "image": "https://e0.365dm.com/26/12/2048x1152/skysports-harry-brook-joe-root_7434831.jpg?20261216181400",
+    "publishedAt": "2026-12-16T16:36:00Z",
+    "author": "Nasser Hussain"
+  },
+  {
+    "source": "The Times of India",
     "title": "Harmanpreet Kaur's century, bowlers' dominance power India to 80-run win over South Africa in 1st ODI",
     "description": "India opened its ODI series against South Africa with an 80-run win at Boland Park, posting 286 after Harmanpreet Kaur’s commanding 110. Jemimah Rodrigues contributed 48 and Deepti Sharma made 32 amid late wickets. South Africa managed 206, led by Sune Luus’s…",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-century-bowlers-dominance-power-india-to-80-run-win-over-south-africa-in-1st-odi/articleshow/136796580.cms",
@@ -115,123 +214,6 @@ window.cricketNews = [
     "image": null,
     "publishedAt": "2026-12-16T14:46:00Z",
     "author": null
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Why IPL megadeals for FOUR England stars spells danger for next summer's Ashes preparations - as Sonny Baker becomes the most expensive Englishman EVER",
-    "description": "Hampshire fast bowler Baker, 23, was bought by Delhi Capitals at auction for an English record £2.03million - but he must forego £500,000 due to the IPL's cap on foreigner's salaries.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16374121/England-Ashes-preparations-hit-four-stars-megadeals-IPL-Sonny-Baker.html",
-    "image": "https://i.dailymail.com/1s/2026/12/16/13/113124073-0-image-m-13_1797428683382.jpg",
-    "publishedAt": "2026-12-16T14:04:08Z",
-    "author": "Richard Gibson"
-  },
-  {
-    "source": "DW (English)",
-    "title": "Cricket: Why IPL players are being poached by Pakistan",
-    "description": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
-    "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545",
-    "image": "https://static.dw.com/image/80240071_804.jpg",
-    "publishedAt": "2026-12-16T14:03:00Z",
-    "author": "Matt Pearson"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Mohammed Siraj returns as India make two changes for must-win 2nd ODI against Sri Lanka",
-    "description": "India made two changes for the second ODI against Sri Lanka, bringing in Mohammed Siraj for Arshdeep Singh and Washington Sundar for Kuldeep Yadav after losing the opener. Captain Shubman Gill said India had wasted a strong batting platform and needed improve…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e730b038-097d-4d6a-a734-9a5e07a49db3",
-    "image": null,
-    "publishedAt": "2026-12-16T14:01:00Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Derbyshire sign all-rounder Potgieter for T20 Blast",
-    "description": "Derbyshire sign all-rounder Delano Potgieter for next season's T20 Blast campaign.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cm4gn1veedeyo",
-    "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
-    "publishedAt": "2026-12-16T14:00:32Z",
-    "author": "BBC"
-  },
-  {
-    "source": "BBC News",
-    "title": "Derbyshire sign all-rounder Potgieter for T20 Blast",
-    "description": "Derbyshire sign all-rounder Delano Potgieter for next season's T20 Blast campaign.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4gn1veedeyo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebc3/live/31520ac0-f956-11f1-b36e-f5b06db2f034.jpg",
-    "publishedAt": "2026-12-16T14:00:27Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "IPL Auction 2027: Full list of most expensive player for all 10 teams",
-    "description": "Siddharth Joon had not played a single senior-level match, even in domestic cricket, but the uncapped player became the most expensive Indian buy at the",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-from-matheesha-pathirana-to-siddharth-joon-full-list-of-most-expensive-player-for-all-10-ipl-teams/articleshow/136792801.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136793170/136793170.jpg",
-    "publishedAt": "2026-12-16T13:46:06Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "IPL Auction 2027 Highlights: Siddharth Joon becomes priciest uncapped player at ₹19.75 cr, goes to LSG; SRH bags Bailapudi Yeshwanth for ₹15.25 cr; MI buys Pathirana for record ₹28 cr, DC buys Sonny Baker for ₹24 cr",
-    "description": "IPL 2027 Auction updates: Find here all the updates of the IPL 2027 mini-auction taking place in Goa ahead of the 2027 edition of IPL slated to start from late March",
-    "url": "https://www.thehindubusinessline.com/news/sports/ipl-auction-2027-highlights-dec-16/article71820839.ece",
-    "image": "https://bl-i.thgim.com/public/incoming/8dc1qo/article71821572.ece/alternates/LANDSCAPE_1200/PTI04_25_2026_000466B.jpg",
-    "publishedAt": "2026-12-16T13:45:47Z",
-    "author": "Team BL"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "PBKS predicted playing XI, IPL 2027: How Punjab Kings could line up for the IPL 2027 season",
-    "description": "Check Punjab Kings' predicted playing XI - full squad details for the IPL 2027 season.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-predicted-playing-xi-pbks-lineup/938c147f69e4756a179a9a3e",
-    "image": "https://s.yimg.com/lo/mysterio/api/01de2c1d68dfe0ea6f150d001a491d12752ba9096e4c2f264358a757a87ca556/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffd4704bf83384d21691033e445f22cbb",
-    "publishedAt": "2026-12-16T13:45:17Z",
-    "author": "Saino Zachariah"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "GT predicted playing XI, IPL 2027: How Gujarat Titans could line up for the IPL 2027 season",
-    "description": "Check Gujarat Titans' predicted playing XI - full squad details for the IPL 2027 season.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-predicted-playing-xi-gujarat-titans-lineup/ae19c20225950ae7771d7c43",
-    "image": "https://s.yimg.com/lo/mysterio/api/ba81833e2d20d061cd65ed6d494a2deb58ba42dcefafe278163ed388391ab4e0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fa255b70cd36f47cedd5c900417f73db8",
-    "publishedAt": "2026-12-16T13:37:02Z",
-    "author": "Saino Zachariah"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Rs 28 cr record, Rs 19.75 cr uncapped jackpot! Why IPL 2027 mini-auction turned mega in Goa",
-    "description": "Matheesha Pathirana set an IPL auction record, joining Mumbai Indians for Rs 28 crore. Sonny Baker signed with Delhi Capitals for Rs 24 crore, the highest bid for an English player ever. Lucknow Super Giants paid Rs 19.75 crore for uncapped wicketkeeper-batte…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/rs-28-crore-record-rs-19-75-crore-uncapped-jackpot-why-ipl-2027-mini-auction-turned-mega-in-goa/articleshow/136792359.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136792813/136792813.jpg",
-    "publishedAt": "2026-12-16T13:36:15Z",
-    "author": "Hijam Raju Singh"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "SRH predicted playing XI, IPL 2027: How Sunrisers Hyderabad could line up for the IPL 2027 season",
-    "description": "With the 2027 IPL mini-auction conclud, here's how the Sunrisers Hyderabad's new lineup may look in the upcoming season.",
-    "url": "https://www.cricketnews.com/en/cricket/news/srh-predicted-playing-xi-ipl-2027-line-ipl-2027-season/0abcb67610bd3a1946cf28a5",
-    "image": "https://s.yimg.com/lo/mysterio/api/9be7ed70bda857da7852e27caf1f736a42348e5521b4945ef67e240d8ac7e1a3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F01fbac8c462313170681de2fc422200c",
-    "publishedAt": "2026-12-16T13:36:11Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IPL Auction 2027: Matheesha Pathirana to Cameron Green - Top 5 most expensive overseas buys in history",
-    "description": "At the IPL 2027 mini-auction, Mumbai Indians are set to sign Matheesha Pathirana for Rs 28 crore, surpassing Cameron Green’s Rs 25.20 crore record and making him the tournament’s costliest overseas player. The salary cap limits his pay to Rs 18 crore, with th…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-matheesha-pathirana-to-cameron-green-top-5-most-expensive-overseas-buys-in-history/articleshow/136791646.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136792506/136792506.jpg",
-    "publishedAt": "2026-12-16T13:32:02Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
-    "description": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-    "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/liam-livingstone-1797421208.jpg?resize=1920%2C1333",
-    "publishedAt": "2026-12-16T12:40:50Z",
-    "author": "Anushe Engineer"
   }
 ]
 ;
