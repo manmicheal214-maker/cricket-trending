@@ -1,147 +1,273 @@
 window.cricketNews = [
   {
-    "source": "Dailymail.com",
-    "title": "'Cricket has never been a democracy': The unshakable tactics of the man who made South Africa the best team in the world - from a 'chip and a chair' to denying his players world records",
-    "description": "LAWRENCE BOOTH: Occasionally disregarded because they are not one of Test cricket's economically powerful Big Three, South Africa have set about proving their talent on the field instead.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16370809/South-Africa-world-No1-Shukri-Conrad.html",
-    "image": "https://i.dailymail.com/1s/2026/12/15/15/113100457-0-image-a-4_1797349951303.jpg",
-    "publishedAt": "2026-12-16T02:00:53Z",
-    "author": "Lawrence Booth"
-  },
-  {
     "source": "The Times of India",
-    "title": "Bangladesh twist in IPL 2027 auction: Nahid Rana, Taskin Ahmed among four late entries",
-    "description": "Four Bangladesh cricketers have been added to the IPL 2027 auction shortlist at the last minute. Fast bowlers Nahid Rana, Hasan Mahmud and Taskin Ahmed, along with batter Shamim Hossain, will take part in the accelerated round of the auction on Wednesday.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bangladesh-twist-in-ipl-2027-auction-nahid-rana-taskin-ahmed-among-four-late-entries/articleshow/136775142.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136775216/136775216.jpg",
-    "publishedAt": "2026-12-16T01:50:52Z",
-    "author": "Amit Kumar"
+    "title": "250 international matches! KL Rahul joins Virat Kohli, Rohit Sharma in elite list of Indian greats",
+    "description": "KL Rahul marked his 250th international appearance for India in Wednesday’s second ODI against Sri Lanka in Bengaluru, becoming the 19th Indian to reach the milestone. His record before the match stood at 72 Tests, 105 ODIs and 72 T20Is. After scoring 14 in I…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/250-international-matches-kl-rahul-joins-virat-kohli-rohit-sharma-in-elite-list-of-indian-greats/articleshow/136784020.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136784462/136784462.jpg",
+    "publishedAt": "2026-12-16T09:28:00Z",
+    "author": "Nitesh Dubey"
   },
   {
-    "source": "Google News",
-    "title": "Massive injury blow for Australia for second New Zealand Test - ICC",
-    "description": "<ol><li>Massive injury blow for Australia for second New Zealand Test  ICC\r\n</li><li>Injured Pat Cummins to miss Adelaide Test; Steven Smith to lead  Cricbuzz\r\n</li><li>Smith to skipper, Cummins out of second Test with injury  cricket.com.au\r\n</li><li>Cummins…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjlEaEdDd1hhWno2cFh3SjROa3Q5ZG54czMxaEhQX1BRX1FxNERfT0NMZTFDekYzQ2g2X0lnVDh4QUdMaWVtYWVybHVTOTBUcDFLcU11enNuOHdkTEotdF9MOVMzb1hVUU5kWE5NOEZMXzZUVU5Dbmt3dTI3SE1PZ3ZDUVpYMVhRcE42NTFtR01xMWxCNkE4UUxHOWNMX2VQamVHaDZxNkhYY1lSZnktQzJxak40YUx4Y0VjU3BnSGp1V3RrMTFIaDlB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9ztTyLU_BLI7-c1mBNHACcc4G8mhXpMIjQMTAmnZha0W-wOmUGFYUnkJXIpZnohMZ7liov7y_AugCyHnrYbisWZv7d0rkvl",
-    "image": null,
-    "publishedAt": "2026-12-16T01:48:57Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL auction live: Players sold, bids and detailed updates from IPL 2027 mini auction",
-    "description": "Follow The Cricket News' live blog for the full list of sold and unsold players from each set including highlights of the major bids at the IPL 2027 mini-auction.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-live-players-sold-bids-updates-ipl/78abfd66afc913cc77d2d32c",
-    "image": "https://s.yimg.com/lo/mysterio/api/c053bd14c3763c665a1dd28f8ecfe9ab22c9e07db7d80d94b71fc2c98612cd18/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8255124f3962d89920791945e6ddd5da_up.jpg",
-    "publishedAt": "2026-12-16T01:30:01Z",
-    "author": "Ritabrata_Banerjee and Saino Zachariah"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Varanasi to host two LSG home matches in IPL 2027",
-    "description": "Varanasi is set to enter the IPL map, with its newly constructed international cricket stadium in Ganjari scheduled to host two Lucknow Super Giants home matches during the 2027 season. The 35,000-capacity venue will bring IPL action to eastern Uttar Pradesh …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136774875/136774875.jpg",
-    "publishedAt": "2026-12-16T01:23:37Z",
-    "author": "Pratyush Raj"
-  },
-  {
-    "source": "Google News",
-    "title": "Varanasi to host two LSG home matches in IPL 2027 - The Times of India",
-    "description": "Varanasi to host two LSG home matches in IPL 2027  The Times of India",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjdWeFlNRFdwR08zYjF1THJURWlhWlVJeGRSbTIyT1NSMS1XU3Bac0l4MFZ2YzV6bXEtM3AwdFNyT1BqNE94Mi11QUNnandhdXhpLXRYYUVTS18yUVBRX214T3lFaFAyYUZpSU9fZUtqVUpmQjhOb2w5QnVoMFR4aDEycklRTm5VdXFxcm16c0RBU1E0N0VUYWhXN3FQX3B3ZzhWUmkzUFljX3BGT2x6Q2tMMlFINVRMREJqRC03WkZMSU5BZUFHYXFUdDdMbWxMcDZmUWNn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xd-o827GZiTU0LljJU2WxcgbFPquEF7avwTP5Y-ridunkrk2X8DJskGgm0SI7if_RWLXAqNLPZ0krNPKBJBTMv6mz7DZZS",
-    "image": null,
-    "publishedAt": "2026-12-16T01:23:00Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Lifetime ban, no commentary or coaching roles: BCCI likely to act tough on last-minute IPL pullouts",
-    "description": "The BCCI is considering stringent action against overseas players who withdraw from the IPL at the last minute, with a lifetime ban and exclusion from future commentary and coaching roles among the proposed measures. The decisions come in the wake of Marco Ja…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_390dadce-fed5-4d0d-a608-647b44c760ff",
-    "image": null,
-    "publishedAt": "2026-12-16T00:30:00Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "IPL Auction 2027 Live: Stokes, Chahar among players in focus as teams gear up for bidding war",
-    "description": "IPL Auction 2027 Live Updates: Former England captain Ben Stokes is expected to be one of the biggest attractions at the IPL mini-auction on Wednesda",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl-auction-2027-live-updates-indian-premier-league-player-auction-sold-unsold-all-teams-players-list-mi-csk-rcb-kkr-dc-pbks-rr-gt-srh-lsg/liveblog/136766244.cms",
-    "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
-    "publishedAt": "2026-12-16T00:25:24Z",
-    "author": null
-  },
-  {
-    "source": "Google News",
-    "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer - Cricinfo",
-    "description": "<ol><li>Liam Livingstone set to give up IPL contract for lucrative PSL offer  Cricinfo\r\n</li><li>Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction  Cricbuzz\r\n</li><li>Liam Livingstone may become latest to snub IPL i…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xVciRP8Vg_Wd0a4sTdomNRA9AQMk9UCxp85-mk70sTAHPPc1UZuklTbfYQRymXiqKfPxN1wnNmlXMGVn6sa",
-    "image": null,
-    "publishedAt": "2026-12-15T21:00:12Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "IND vs SL, 2nd ODI: Will Mohammed Siraj get a go at familiar Chinnaswamy?",
-    "description": "Bowling Coach Morkel Suggests Door Is Open For Pacer, But Stops Short Of Confirming If He’ll Play...",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a56c94c5-50bb-467b-94a4-9d65df5bc830",
-    "image": null,
-    "publishedAt": "2026-12-15T19:46:00Z",
-    "author": null
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "McGrath stars in Aussie ODI win over Sri Lanka",
-    "description": "Tahlia McGrath claims her first international five-wicket haul, spearheading Australia's dominant ODI win over Sri Lanka.",
-    "url": "https://www.abc.net.au/news/2026-12-16/cricket-australia-defeats-sri-lanka-odi-tahlia-mcgrath/107504634",
-    "image": "https://live-production.wcms.abc-cdn.net.au/0e1a9b71b4f69beabe634a50a3b50730?impolicy=wcms_crop_resize&cropH=1020&cropW=1813&xPos=0&yPos=296&width=862&height=485",
-    "publishedAt": "2026-12-15T19:33:58Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Lifetime ban, no commentary or coaching roles: BCCI likely to act tough on last-minute IPL pullouts",
-    "description": "The BCCI is considering stringent action against overseas players who withdraw from the IPL at the last minute, with a lifetime ban and exclusion from future commentary and coaching roles among the proposed measures. The decisions come in the wake of Marco Ja…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/lifetime-ban-no-commentary-or-coaching-roles-bcci-likely-to-act-tough-on-last-minute-ipl-pullouts/articleshow/136769927.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136769960/136769960.jpg",
-    "publishedAt": "2026-12-15T19:00:02Z",
-    "author": "Pratyush Raj"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Harry Brook offered incredible £12.45m deal in cricket's new cash war: Pakistan look to rival India's supremacy as England coach Stephen Fleming warns 'the foundations have been rocked'",
-    "description": "RICHARD GIBSON IN JOHANNESBURG: England coach Stephen Fleming hopes the prestige of playing Test cricket will continue to deter top stars walking away.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16371971/Harry-Brook-IPL-England.html",
-    "image": "https://i.dailymail.com/1s/2026/12/15/18/113106491-0-image-m-15_1797360511979.jpg",
-    "publishedAt": "2026-12-15T18:52:25Z",
-    "author": "Richard Gibson"
-  },
-  {
-    "source": "Google News",
-    "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer - ESPN India",
-    "description": "<ol><li>Liam Livingstone set to give up IPL contract for lucrative PSL offer  ESPN India\r\n</li><li>Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction  Cricbuzz\r\n</li><li>IPL 2027 Auction Live Updates, Sold And Unsold…",
-    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixwFBVV95cUxNakVhNGZsMlhYTFd1RklBdjI0WjdIUXc4QmVpcGZBMWV0WHdpM3Fsc3E5X1UtRFRBZXV0cVhPU0FGYUt1alhfbnJuZ2VOU1o4c0U3LUt6UVRLVjBld19FOXIzTXhRQS1BUWd3c1VuZDFHM0dSUDBqYlBVd1ZWX1BoNmNpX0dwVjQ3ejNwY2JFektYQ3RQRzI2RFBhT3BBeVU1S3BGbEQtelB3QUpGbmtkZU92UzA4VHZXUTB6VUtuYlNCTG9DRzNv?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9w6C31d6i3ufVFIxVI1wQ2z-dtbFk-iQMtSunh-l3ZJWGBbib5qo2rIPVsrXseCEczKnKHhsWavpJjrsTv1jmkB2sQc6Ex4",
-    "image": null,
-    "publishedAt": "2026-12-15T18:40:09Z",
-    "author": null
+    "source": "BBC News",
+    "title": "Stokes signed & Pathirana breaks IPL auction record",
+    "description": "Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d5ac/live/b651a530-f92b-11f1-93c6-db28be1b7370.jpg",
+    "publishedAt": "2026-12-16T09:14:47Z",
+    "author": "Matthew Henry"
   },
   {
     "source": "Economictimes.com",
-    "title": "Morne Morkel urges India bowlers to be creative, brave in tough conditions",
-    "description": "Morne Morkel urged Indian bowlers to show creativity and courage while defending totals under lights. India’s bowlers, except Bumrah and Jadeja, allowed Sri Lanka to chase 341 in the opening ODI. Morkel said execution faltered in the second innings, as the ba…",
-    "url": "https://m.economictimes.com/news/sports/cricket/morne-morkel-urges-india-bowlers-to-be-creative-brave-in-tough-conditions/articleshow/136769073.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-290318,resizemode-75,msid-136769073/news/sports/cricket/morne-morkel-urges-india-bowlers-to-be-creative-brave-in-tough-conditions.jpg",
-    "publishedAt": "2026-12-15T18:19:07Z",
+    "title": "Are deals offered by Pakistan to Mitchell Marsh and Liam Livingstone sustainable? PSL numbers don't add up",
+    "description": "PCB appears willing to fund overseas cricket stars, while questions remain about transparency and accountability. Reported deals include Liam Livingstone's Karachi contract and Mitchell Marsh's Hyderabad agreement, worth millions over three seasons. Public fi…",
+    "url": "https://m.economictimes.com/news/sports/cricket/are-deals-offered-by-pakistan-to-mitchell-marsh-and-liam-livingstone-sustainable-psl-numbers-dont-add-up/articleshow/136784210.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-224804,resizemode-75,msid-136784210/news/sports/cricket/are-deals-offered-by-pakistan-to-mitchell-marsh-and-liam-livingstone-sustainable-psl-numbers-dont-add-up.jpg",
+    "publishedAt": "2026-12-16T09:10:56Z",
     "author": "PTI"
   },
   {
-    "source": "Yahoo Entertainment",
-    "title": "Cricket could feature at 2032 Olympics in Brisbane but host of popular sports in danger of missing out",
-    "description": "The IOC will make the final decision at its session in April",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3c7b8847-22e2-430f-835a-93e42c61b249",
+    "source": "Google News",
+    "title": "Who are Uday Saharan and Vikalp Tiwari? - Cricbuzz",
+    "description": "<ol><li>Who are Uday Saharan and Vikalp Tiwari?  Cricbuzz\r\n</li><li>Uday Saharan, former India U-19 captain, sold to Lucknow Super Giants for Rs. 6.40 crore in IPL 2027 auction  Sportstar\r\n</li><li>IPL 2027 auction: Uday Saharan lands Rs 6.4 Crore LSG deal af…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjA4UlNRN1NiTHFER3BfVFZGc252SFZfQVRkY2Jybm9ienlEZF9MZVZ2RUdGTlctdDlfdmt1SXM4QlVieTZ4YmhKb0VOUzg2U1BVcHV2T0FvR0R1UHVUSEJzbTM0cHJWWW9tbV9wai1rQ25oTThYQV9Bdk9OTnVmQV9laXVmSEhGZ1Fr?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9yhalaWWXtFbNnnpSe3EdHIOlAO99t1rSQXVFSUfaZCbdCWFDLl7n6Inh07LhWMG1m4P-rc246IeNkppAUcn4FvxHPnMcVg",
     "image": null,
-    "publishedAt": "2026-12-15T18:12:47Z",
+    "publishedAt": "2026-12-16T08:40:54Z",
     "author": null
+  },
+  {
+    "source": "CNA",
+    "title": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata snare Stokes",
+    "description": "NEW DELHI, Dec 16 : Sri Lanka fast bowler Matheesha Pathirana became the most expensive player in Indian Premier League (IPL) auction history on Wednesday, after Mumbai Indians splashed out a staggering 280 million rupees ($3.04 million) to secure his service…",
+    "url": "https://www.channelnewsasia.com/sport/sri-lankas-pathirana-breaks-ipl-auction-record-kolkata-snare-stokes-6720031",
+    "image": "https://dam.mediacorp.sg/image/upload/s--JqnKLNW9--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-16T085434Z_1_LYNXNPEMBF0S9_RTROPTP_3_CRICKET-IPL-AUCTION.JPG?itok=spMsalwE",
+    "publishedAt": "2026-12-16T08:39:14Z",
+    "author": null
+  },
+  {
+    "source": "Japantrends.com",
+    "title": "Salon-Grade Smoothness at Home: Meet the Kinujo Ice Crystal IPL Hair Remover",
+    "description": "Experience professional-level IPL hair removal with the ultra-compact, sapphire-cooled Kinujo Ice Crystal, designed for precision and comfort.",
+    "url": "https://www.japantrends.com/salon-grade-smoothness-at-home-meet-the-kinujo-ice-crystal-ipl-hair-remover/",
+    "image": "https://www.japantrends.com/japan-trends/wp-content/uploads/2026/12/kinujo-ice-crystal-thumb-300x240.jpg",
+    "publishedAt": "2026-12-16T08:37:23Z",
+    "author": null
+  },
+  {
+    "source": "Google News",
+    "title": "Hazlewood pulls up sore, ruled out of Adelaide Test - Cricinfo",
+    "description": "<ol><li>Hazlewood pulls up sore, ruled out of Adelaide Test  Cricinfo\r\n</li><li>Aussies dealt big Hazlewood injury blow  cricket.com.au\r\n</li><li>Pat Cummins: Australia captain to miss second Test against New Zealand through injury  BBC\r\n</li><li>Massive inju…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEtxSDhpLUVST2ZtNlJNXzRYYzJlamx6Y2tXelJlN3kwOTRVQndiMjVJcHBGc1ZfUUxkSHZoVWpnLVZfVkRlNFNnZHRUdVVsNmo5Um1ya2JTWFAtSFdha1IyTmpKNmFBNTNTNXVtVmdSTlF6Z1R4V1hoMzZBUDJLRFlITktmdnJyY1puTDlnZzZTOGdYNVNkRnJnRjAzSzQzX2FBMGVCR2E1WTRqcXV3azJIVzNJekJxUkRyU24xOWdKaHVEZDZRUTYxYktYMzDSAeABQVVfeXFMTWJaRnFVTUwwejFGWXZTX1p0cE9UeWdzbEhLMnZHQWdBYU9ObmlZbHlrdmsyeF9icFFqOHo1M25wcXFvSlN0cHlaRm9UZ0c1TGtuRDdlVHVNRlZNOXNCZlJoRXlmeU81Z1dGaEsyR0EtakV4M1g0QnVVbFpxY0psYWRkWE1oaDZYYkQycWQ3cWJLRy1TRm1zVGRRRFRjM21PUDJRQXczRGREUWRYbnJGbkFBYWNULUhSVVdCYzhWc1dVUjhkbVhrQUlWQ0RuanZ6YXNKUEFVcXdVZGRLbnFfcW0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xZsUBUpwyFht_3ty8VKuYRb2p_Wah5ZUwV6pc_QT_rKIa8tKqWZy1pj4rywhhhqxdIs_Z6OvhdZ8u-wr5aK9EhL",
+    "image": null,
+    "publishedAt": "2026-12-16T08:36:43Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+    "description": "BENGALURU, India (AP) — Captain Kusal Mendis won the toss and Sri Lanka opted to bowl against India in the second one-day cricket international on Wednesday.Sri Lanka leads the three-match series 1-0 after it won the first match in Visakhapatnam by six wicket…",
+    "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/f3166b1055e4d45308f148b6f08ec1481a1c00cdb45086ca2ee7134b7273af4f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F9ead8461141144002bfe7a79f3524253.jpg",
+    "publishedAt": "2026-12-16T08:30:22Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Rohit Sharma is the only one granted tinted-window permission in Maharashtra, even Sajid Khan and Varun Dhawan were refused; state govt now considers revoking VIP exemptions",
+    "description": "Maharashtra is considering withdrawing exemptions for tinted car windows and plans a month-long crackdown targeting VIPs and ordinary motorists. Sarnaik said exceptional permissions followed procedure, while Rohit Sharma received approval after India’s T20 Wo…",
+    "url": "https://timesofindia.indiatimes.com/city/nagpur/rohit-sharma-was-the-only-one-granted-tinted-window-permission-in-maharashtra-even-sajid-khan-and-varun-dhawan-were-refused-state-govt-now-considers-revoking-vip-exemptions/articleshow/136782343.cms",
+    "image": "https://static.toiimg.com/thumb/msid-136782521,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "publishedAt": "2026-12-16T08:12:05Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "MI's Matheesha Pathirana won't receive full ₹28 crore auction amount: Who gets the remaining ₹10 crore?",
+    "description": "Sri Lankan pacer Matheesha Pathirana was just sold for 28 crores, breaking the IPL auction record, but he will be getting just 18 crores from his record contract.",
+    "url": "https://www.cricketnews.com/en/cricket/news/mi-matheesha-pathirana-wont-receive-full-auction-amount-who-gets-remaining/26b8fa2dc555cbaf8b42d62c",
+    "image": "https://s.yimg.com/lo/mysterio/api/09d8fc2b8e2620cf6e29808f4e700a1c641493d5eee8e238191bf9b36cf5d3ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F6c04aa5a256dfc869816f84098f9a97a",
+    "publishedAt": "2026-12-16T08:04:17Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "England faces stern challenge in South Africa under new coach Fleming in 3-test cricket series",
+    "description": "England starts a new era under coach Stephen Fleming and captain Joe Root in South Africa, where it hasn’t lost a test cricket series since 1999-2000.The three-test series begins in Johannesburg on Thursday with reigning world champions South Africa sitting o…",
+    "url": "https://sports.yahoo.com/cricket/articles/england-faces-stern-challenge-south-075815343.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/b3ba48060c8de7289cc7ceb534e1ee16c06cd3a96c82a1d016693862275e150f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F8bfe10fcaa5d765e4855edf7b0899b5b.jpg",
+    "publishedAt": "2026-12-16T07:58:15Z",
+    "author": "RIZWAN ALI"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "Pathirana goes to MI for record ₹28 crore, becomes most expensive player in history of IPL",
+    "description": "Pathirana's ₹28 crore deal with MI is one crore more than what Lucknow Super Giants spent to get Pant's services a couple of years ago",
+    "url": "https://www.thehindubusinessline.com/news/sports/pathirana-goes-to-mi-for-record-28-crore-becomes-most-expensive-player-in-history-of-ipl/article71821523.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/d4xdha/article71821592.ece/alternates/LANDSCAPE_1200/IMG_IPL_2_1_BMCORFGG.jpg",
+    "publishedAt": "2026-12-16T07:47:56Z",
+    "author": "PTI"
+  },
+  {
+    "source": "The Times of India",
+    "title": "IPL Auction 2027: Full list of sold and unsold players for all teams",
+    "description": "Kolkata Knight Riders (KKR) made one of the biggest moves of the auction by signing former England Test captain Ben Stokes for Rs 14 crore. Sunrisers Hyderabad and Chennai Super Kings also strengthened their squads by picking Shimron Hetmyer and Nathan Smith …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-full-list-of-sold-and-unsold-players-for-all-teams/articleshow/136781606.cms",
+    "image": "https://static.toiimg.com/thumb/msid-136781886,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "publishedAt": "2026-12-16T07:40:52Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Pakistan's T20 league challenges IPL supremacy with big-money signings",
+    "description": "Pakistan is taking its bitter rivalry with India into the lucrative world of T20 cricket, luring stars such as Australia's Mitchell Marsh, but the spending spree is raising questions over financial sustainability.- Spending spree -\nDoubts are already being ex…",
+    "url": "https://sports.yahoo.com/cricket/articles/pakistans-t20-league-challenges-ipl-072153779.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/c92485749322afe06cdc5c48414fa06da5a72962238858d95bda5b2971cf723c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F0153292809a38163cee6a74e1b80da20.jpg_up.jpg",
+    "publishedAt": "2026-12-16T07:21:53Z",
+    "author": "Shahid HASHMI"
+  },
+  {
+    "source": "Google News",
+    "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore - Cricbuzz",
+    "description": "<ol><li>MI make Pathirana most expensive IPL buy at INR 28 Crore  Cricbuzz\r\n</li><li>IPL mini-auction 2027 | Matheesha Pathirana becomes most expensive buy, Stokes bought by KKR for 14 cr  Deccan Herald\r\n</li><li>Why will Matheesha Pathirana get only Rs 18 cr…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AXlot9xdL49hPCZ-9fuMPFf-iJHawwLHX8kVbrECy6zuUWK-yQIJULWKMem4ZVyuvGGVJ-EfYab-60MtD92swd7WJicyEBvUAiU5",
+    "image": null,
+    "publishedAt": "2026-12-16T07:19:08Z",
+    "author": null
+  },
+  {
+    "source": "Google News",
+    "title": "MI make Pathirana most expensive IPL buy at INR 28 Cr - Cricbuzz",
+    "description": "<ol><li>MI make Pathirana most expensive IPL buy at INR 28 Cr  Cricbuzz\r\n</li><li>MI make Pathirana most expensive IPL buy at INR 28 Crore  Cricbuzz\r\n</li><li>IPL mini-auction 2027 | Matheesha Pathirana becomes most expensive buy, Stokes bought by KKR for 14 …",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2tXcTlremd0VWFXZmFKS2xOcWdPenVqY19tUkxkWEVheUpXdWJIbHBFbmRaUE9oZElQZDhoRlJ3UnRqdVp2bF84c0ZMLW9sNWl2eUFVTUJkNFluS2lBVTlVQWxBNmgtQTJmRHpNN3FsODJCZ2ZqRzNmN3hvaW1ORGtPZUhUdnNOVG1TblF2ZFF4QW5JX25UNkhYV3h5ZE0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9x5B0hPT0tNSYUpwTxyepOLw6ZxyFzT6PrmS6ZygdwTLju7AHhgpYqnj7q0AgEPtEK3iFHFGenZnZ_y-H8-JZUiG7sUBDgJ",
+    "image": null,
+    "publishedAt": "2026-12-16T07:19:08Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "PBKS IPL Squad 2027: Punjab Kings full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "PBKS IPL Squad 2027: Check the Punjab Kings (PBKS) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The franchise will look to strengthen its squad in pursuit o…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/pbks-ipl-squad-2027-punjab-kings-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136768199.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136768199/136768199.jpg",
+    "publishedAt": "2026-12-16T07:12:52Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "Business Standard",
+    "title": "IPL 2027 auction: Pathirana becomes most expensive player at Rs 28 crore",
+    "description": "Mumbai Indians bought Matheesha Pathirana for a record Rs 28 crore at the IPL 2027 auction, surpassing Rishabh Pant. KKR signed Ben Stokes for Rs 14 crore.",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-12/16/full/1765883853-1627.jpg",
+    "publishedAt": "2026-12-16T07:12:12Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "IPL mini-auction 2027: Top 10 most expensive players listed",
+    "description": "Check the full list of most expensive players sold at the IPL 2027 auction.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-mini-auction-2027-most-expensive-players/79dd90a6a994d5edb2bce88a",
+    "image": "https://s.yimg.com/lo/mysterio/api/ec1605d2d8665916205ff775aa499a092f941e68f7319ab7123e0d98ca67f1fc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F98e74ced3524acad9635460307e300d4_up.jpg",
+    "publishedAt": "2026-12-16T07:10:44Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Most expensive IPL players ever: Full year-by-year list as Matheesha Pathirana leads with ₹28 crore record",
+    "description": "Matheesha Pathirana's ₹28 crore signing with MI in the 2027 mini-auction has now become the highest in IPL history. Here’s the full year-wise list of each season’s most expensive player.",
+    "url": "https://www.cricketnews.com/en/cricket/news/most-expensive-ipl-players-full-list-rishabh-pant-tops/180f7da74e6f6814ceffe9bd",
+    "image": "https://s.yimg.com/lo/mysterio/api/57ba163876d1458267da07e51118162c1ceae69e82338202530d277bb9e51607/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fb34df1261f5e678eeae7ca1414741697",
+    "publishedAt": "2026-12-16T07:08:00Z",
+    "author": "Vishal Bhawani"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Rs 28 crore! Matheesha Pathirana breaks Rishabh Pant's IPL auction record after stunning bidding war",
+    "description": "Pathirana set a record with a Rs 28 crore bid at the 2027 mini-auction, as Chennai, Punjab, Mumbai and Delhi competed for him. Chennai withdrew as the price rose. He joined Chennai in 2022, took 19 wickets in its 2023 title-winning season, then claimed 13 in …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/matheesha-pathirana-breaks-rishabh-pants-ipl-auction-record-after-stunning-bidding-war/articleshow/136780948.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136781010/136781010.jpg",
+    "publishedAt": "2026-12-16T07:06:31Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "The Times of India",
+    "title": "DC IPL Squad 2027: Delhi Capitals full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "DC IPL Squad 2027: Check the Delhi Capitals (DC) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The franchise will look to strengthen its squad in pursuit of …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/dc-ipl-squad-2027-delhi-capitals-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136768050.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136768150/136768150.jpg",
+    "publishedAt": "2026-12-16T07:04:57Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "MI IPL Squad 2027: Mumbai Indians full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "MI IPL Squad 2027: Check the Mumbai Indians (MI) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The five-time IPL champions will look to strengthen their squa…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/mi-ipl-squad-2027-mumbai-indians-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136767344.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136767835/136767835.jpg",
+    "publishedAt": "2026-12-16T07:04:17Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "IPL auction: KKR beat RCB to buy Ben Stokes for ₹14 crore",
+    "description": "KKR signed Ben Stokes for Rs 14 crore after beating RCB in a bidding war. SRH bought Hetmyer and Hope, while Mayank Agarwal went unsold.",
+    "url": "https://www.thehindubusinessline.com/news/sports/ipl-auction-kkr-beat-rcb-to-buy-ben-stokes-for-14-crore/article71821357.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/2c6kjy/article71821423.ece/alternates/LANDSCAPE_1200/TH29-EPAPER-KAUGU2FC7358.4.jpg.jpg",
+    "publishedAt": "2026-12-16T06:59:34Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Google News",
+    "title": "IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK - The Hindu",
+    "description": "<ol><li>IPL 2027 mini-auction: Ben Stokes, Shai Hope go to KKR; Nathan Smith to CSK  The Hindu\r\n</li><li>IPL mini-auction 2027 | Ben Stokes rakes in the moolah as Kolkata Knight Riders buy him for Rs 14 cr  Deccan Herald\r\n</li><li>Been in talks with Stokes, h…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmNIakY4aXVYT3l6UGg5UXAxTUZ3Y1l6Z0c5ckp0TVJyX1BqQzctM3AzMHV3WEpGdVpDUjB1WHdHa29DNGUwQU5CNnB6TzVIUVdJa3FkN05oVkkzaTFRTDdJWXJnNHhCZC1QbVI0RzZENEZUN2V4eVBwdlFJR3lOOXVHb05uT2lBd0NLREdLd180N2s1Wm55SVFSMVlwUHVucEJ1c0FSS0huM3VHNm95M0tQeWhSZ9IBvAFBVV95cUxPemRFUWF2em9sT1VwYXVLTHFtbDJ1Sm1BQmRrRlRGSkFRVGFsWW5MbURaNUwtVzJ2TVdrMm5EUmIteTZWRDZfZ3FMc2xrZTBsdXBId2RvV3RJcTV4bHQzMXVvZkUteG8wbGRRTXNsSUVXWFpxWFJPUHhteTdjYlVOWlBNVFR0cWtiSVNYR1R1ME9WcUU4ckJjWE15c1ZTSklHQ3lyNjViTC14LWlVNXRLWkY0VEcyMTJvc1ZJbw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xFd7_D-u820L4mEDhgJSeKWKEdI68OP6K-NRsAM_zwtcrM6087a5YLvUAiBo8i4amu-jgIDMoC3GT3QxB7gs0VeILE6mgq",
+    "image": null,
+    "publishedAt": "2026-12-16T06:58:21Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "BCCI felicitates Jay Shah after reappointment as ICC Chairman for second term",
+    "description": "NEW DELHI: The BCCI honoured Jay Shah after he was reappointed as the International Cricket Council (ICC) Chairman for a second straight term.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-felicitates-jay-shah-after-reappointment-as-icc-chairman-for-second-term/articleshow/136780070.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136780470/136780470.jpg",
+    "publishedAt": "2026-12-16T06:47:27Z",
+    "author": "Jyotirmoy Halder"
+  },
+  {
+    "source": "The Times of India",
+    "title": "KKR IPL Squad 2027: Kolkata Knight Riders full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "KKR IPL Squad 2027: Check the Kolkata Knight Riders (KKR) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The three-time IPL champions will look to strengthen …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/kkr-ipl-squad-2027-kolkata-knight-riders-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136767885.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136780130/136780130.jpg",
+    "publishedAt": "2026-12-16T06:32:16Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Ben Stokes sparks bidding war as KKR beat RCB to sign England star for Rs 14 crore",
+    "description": "Ben Stokes joined Kolkata Knight Riders for Rs 14 crore at the IPL 2027 auction in Goa. Royal Challengers Bengaluru exited once bidding hit Rs 14 crore, as they have only Rs 14.15 crore in their purse. The bidding began at Rs 2 crore. Across 45 IPL appearance…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ben-stokes-sparks-bidding-war-as-kkr-beat-rcb-to-sign-england-star-for-rs-14-crore/articleshow/136779926.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136780095/136780095.jpg",
+    "publishedAt": "2026-12-16T06:32:05Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "IPL to begin on March 27, Varanasi set for hosting debut",
+    "description": "Varanasi’s new stadium to host select Lucknow games as IPL expands footprint and celebratory jerseys, documentaries in the pipeline for 20th anniversary",
+    "url": "https://www.thehindubusinessline.com/news/sports/ipl-to-begin-on-march-27-varanasi-set-for-hosting-debut/article71821180.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/dd6h3p/article71821282.ece/alternates/LANDSCAPE_1200/330cbce5-4aa6-4e3d-a95f-5947730aa06c.png",
+    "publishedAt": "2026-12-16T06:31:44Z",
+    "author": "PTI"
+  },
+  {
+    "source": "The Times of India",
+    "title": "SRH IPL Squad 2027: Sunrisers Hyderabad full players list with prices, complete list of players bought at IPL auction, retained and released players",
+    "description": "SRH IPL Squad 2027: Check the Sunrisers Hyderabad (SRH) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The former IPL champions will look to strengthen their …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/srh-ipl-squad-2027-sunrisers-hyderabad-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136765725.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136765847/136765847.jpg",
+    "publishedAt": "2026-12-16T06:28:49Z",
+    "author": "TOI Sports Desk"
   }
 ]
 ;
