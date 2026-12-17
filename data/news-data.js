@@ -1,5 +1,77 @@
 window.cricketNews = [
   {
+    "source": "Dailymail.com",
+    "title": "'Cricket has never been a democracy': The unshakable tactics of the man who made South Africa the best team in the world - from a 'chip and a chair' to denying his players world records",
+    "description": "LAWRENCE BOOTH: Occasionally disregarded because they are not one of Test cricket's economically powerful Big Three, South Africa have set about proving their talent on the field instead.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16370809/South-Africa-world-No1-Shukri-Conrad.html",
+    "image": "https://i.dailymail.com/1s/2026/12/15/15/113100457-0-image-a-4_1797349951303.jpg",
+    "publishedAt": "2026-12-16T02:00:53Z",
+    "author": "Lawrence Booth"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Bangladesh twist in IPL 2027 auction: Nahid Rana, Taskin Ahmed among four late entries",
+    "description": "Four Bangladesh cricketers have been added to the IPL 2027 auction shortlist at the last minute. Fast bowlers Nahid Rana, Hasan Mahmud and Taskin Ahmed, along with batter Shamim Hossain, will take part in the accelerated round of the auction on Wednesday.",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bangladesh-twist-in-ipl-2027-auction-nahid-rana-taskin-ahmed-among-four-late-entries/articleshow/136775142.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136775216/136775216.jpg",
+    "publishedAt": "2026-12-16T01:50:52Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Google News",
+    "title": "Massive injury blow for Australia for second New Zealand Test - ICC",
+    "description": "<ol><li>Massive injury blow for Australia for second New Zealand Test  ICC\r\n</li><li>Injured Pat Cummins to miss Adelaide Test; Steven Smith to lead  Cricbuzz\r\n</li><li>Smith to skipper, Cummins out of second Test with injury  cricket.com.au\r\n</li><li>Cummins…",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjlEaEdDd1hhWno2cFh3SjROa3Q5ZG54czMxaEhQX1BRX1FxNERfT0NMZTFDekYzQ2g2X0lnVDh4QUdMaWVtYWVybHVTOTBUcDFLcU11enNuOHdkTEotdF9MOVMzb1hVUU5kWE5NOEZMXzZUVU5Dbmt3dTI3SE1PZ3ZDUVpYMVhRcE42NTFtR01xMWxCNkE4UUxHOWNMX2VQamVHaDZxNkhYY1lSZnktQzJxak40YUx4Y0VjU3BnSGp1V3RrMTFIaDlB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9ztTyLU_BLI7-c1mBNHACcc4G8mhXpMIjQMTAmnZha0W-wOmUGFYUnkJXIpZnohMZ7liov7y_AugCyHnrYbisWZv7d0rkvl",
+    "image": null,
+    "publishedAt": "2026-12-16T01:48:57Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "IPL auction live: Players sold, bids and detailed updates from IPL 2027 mini auction",
+    "description": "Follow The Cricket News' live blog for the full list of sold and unsold players from each set including highlights of the major bids at the IPL 2027 mini-auction.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-live-players-sold-bids-updates-ipl/78abfd66afc913cc77d2d32c",
+    "image": "https://s.yimg.com/lo/mysterio/api/c053bd14c3763c665a1dd28f8ecfe9ab22c9e07db7d80d94b71fc2c98612cd18/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8255124f3962d89920791945e6ddd5da_up.jpg",
+    "publishedAt": "2026-12-16T01:30:01Z",
+    "author": "Ritabrata_Banerjee and Saino Zachariah"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Varanasi to host two LSG home matches in IPL 2027",
+    "description": "Varanasi is set to enter the IPL map, with its newly constructed international cricket stadium in Ganjari scheduled to host two Lucknow Super Giants home matches during the 2027 season. The 35,000-capacity venue will bring IPL action to eastern Uttar Pradesh …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136774875/136774875.jpg",
+    "publishedAt": "2026-12-16T01:23:37Z",
+    "author": "Pratyush Raj"
+  },
+  {
+    "source": "Google News",
+    "title": "Varanasi to host two LSG home matches in IPL 2027 - The Times of India",
+    "description": "Varanasi to host two LSG home matches in IPL 2027  The Times of India",
+    "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjdWeFlNRFdwR08zYjF1THJURWlhWlVJeGRSbTIyT1NSMS1XU3Bac0l4MFZ2YzV6bXEtM3AwdFNyT1BqNE94Mi11QUNnandhdXhpLXRYYUVTS18yUVBRX214T3lFaFAyYUZpSU9fZUtqVUpmQjhOb2w5QnVoMFR4aDEycklRTm5VdXFxcm16c0RBU1E0N0VUYWhXN3FQX3B3ZzhWUmkzUFljX3BGT2x6Q2tMMlFINVRMREJqRC03WkZMSU5BZUFHYXFUdDdMbWxMcDZmUWNn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xd-o827GZiTU0LljJU2WxcgbFPquEF7avwTP5Y-ridunkrk2X8DJskGgm0SI7if_RWLXAqNLPZ0krNPKBJBTMv6mz7DZZS",
+    "image": null,
+    "publishedAt": "2026-12-16T01:23:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Lifetime ban, no commentary or coaching roles: BCCI likely to act tough on last-minute IPL pullouts",
+    "description": "The BCCI is considering stringent action against overseas players who withdraw from the IPL at the last minute, with a lifetime ban and exclusion from future commentary and coaching roles among the proposed measures. The decisions come in the wake of Marco Ja…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_390dadce-fed5-4d0d-a608-647b44c760ff",
+    "image": null,
+    "publishedAt": "2026-12-16T00:30:00Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "IPL Auction 2027 Live: Stokes, Chahar among players in focus as teams gear up for bidding war",
+    "description": "IPL Auction 2027 Live Updates: Former England captain Ben Stokes is expected to be one of the biggest attractions at the IPL mini-auction on Wednesda",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl-auction-2027-live-updates-indian-premier-league-player-auction-sold-unsold-all-teams-players-list-mi-csk-rcb-kkr-dc-pbks-rr-gt-srh-lsg/liveblog/136766244.cms",
+    "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
+    "publishedAt": "2026-12-16T00:25:24Z",
+    "author": null
+  },
+  {
     "source": "Google News",
     "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer - Cricinfo",
     "description": "<ol><li>Liam Livingstone set to give up IPL contract for lucrative PSL offer  Cricinfo\r\n</li><li>Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction  Cricbuzz\r\n</li><li>Liam Livingstone may become latest to snub IPL i…",
@@ -70,78 +142,6 @@ window.cricketNews = [
     "image": null,
     "publishedAt": "2026-12-15T18:12:47Z",
     "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL 2027: Gen Z connection to home and away kits - Franchises to celebrate 20 years of Indian Premier League",
-    "description": "With IPL all set to celebrate its 20th anniversary with the 2027 season, it's expected that they will use their original 2008 jerseys as away kits to connect with Gen Z.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-franchises-celebrate-20-years-indian-premier-league/757cda5c6631aebed318729c",
-    "image": "https://s.yimg.com/lo/mysterio/api/c45d3447336ad99e5e05bba037559f3817bc87a23cdd927ea52ed43805da874b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F62b16754979f4392846a4d28f1f59438",
-    "publishedAt": "2026-12-15T17:49:29Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IND vs SL ODI series 2026: Records and milestones Rohit Sharma can achieve in home series",
-    "description": "With the upcoming home series against Sri Lanka giving Rohit Sharma the more ODI matches, here are the records and milestones he can break at home.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-sl-odi-series-2026-records-milestones-rohit-sharma/57afaebcbe5f35804d55e3f7",
-    "image": "https://s.yimg.com/lo/mysterio/api/fddf43c33f60c428e5dc06dbc2e984d3bff2b9e2af27032aa74f365490b2ca00/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fcda4e7be012adff7d026bde72057cdc8_up.jpg",
-    "publishedAt": "2026-12-15T17:39:12Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Has Sri Lanka ever won a ODI series in India? IND vs SL full head-to-head record and series results listed",
-    "description": "With the 1st ODI in Vizag won, here's a look at Sri Lanka's numbers in India and if they've ever won a series there.",
-    "url": "https://www.cricketnews.com/en/cricket/news/has-sri-lanka-ever-won-odi-series-india-h2h-record-series-results/13db8020911fd7a511edd26b",
-    "image": "https://s.yimg.com/lo/mysterio/api/91682a5bbebdff4fbee458fda7062d70ce44b8455ba52b35487be00383ea0a93/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F3479ac3c899b700cf005931e2ad15ea8_up.jpg",
-    "publishedAt": "2026-12-15T17:37:07Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Highest successful run chases in ODI cricket at M Chinnaswamy Stadium, Bengaluru: Full list of records",
-    "description": "With India and Sri Lanka heading to M. Chinnaswamy stadium, here's a look at the highest run charges at the stadium famous for India's highest totals.",
-    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-odi-m-chinnaswamy-stadium-bengaluru/62973b274eb3c45cc21168e6",
-    "image": "https://s.yimg.com/lo/mysterio/api/31e5589d65451745254693c0912604f00dc94c99d1a12584761d4bc14ff6fb8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F3257a1cfa6904c459e8bb10c611dee77",
-    "publishedAt": "2026-12-15T17:35:45Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Cricketer held for Rs 36 lakh fraud",
-    "description": "Kolkata police arrested cricketer Mohammad Irfan for allegedly cheating a Bihar player of Rs 36 lakh with fake IPL/Ranji promises using AI voices and forged letters.",
-    "url": "https://timesofindia.indiatimes.com/city/kolkata/cricketer-held-for-rs-36-lakh-fraud/articleshow/136767612.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-15T17:34:07Z",
-    "author": "Dwaipayan Ghosh"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'There's enough time for big pay cheques': Shukri Conrad backs Marco Jansen's decision to prioritise South Africa over IPL",
-    "description": "South Africa coach Conrad praised Jansen’s decision to leave the IPL, describing it as a commitment to his country. Jansen cited workload management and personal well-being, choosing to focus on the national team. Conrad said they had not discussed the decisi…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/theres-enough-time-for-big-pay-cheques-shukri-conrad-backs-jansens-decision-to-prioritise-south-africa/articleshow/136766236.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136766467/136766467.jpg",
-    "publishedAt": "2026-12-15T17:06:16Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "POLITICO.eu",
-    "title": "Trump-sanctioned ICC pleads for banking lifeline",
-    "description": "Time is running out for the International Criminal Court to find a safe haven from U.S. sanctions.",
-    "url": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/",
-    "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=675,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/15/GettyImages-2309380706-scaled.jpg",
-    "publishedAt": "2026-12-15T16:12:03Z",
-    "author": "Barbara Pianese"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "Playbook Partners to invest over ₹100 crore in RCB through Times Cricket LLP",
-    "description": "Growth capital investor Playbook Partners is investing over ₹100 crore in Royal Challengers Bengaluru (RCB) through Times Cricket LLP, joining the consortium acquiring the IPL franchise. The investment, which is subject to closing conditions, marks a notable …",
-    "url": "https://www.thehindubusinessline.com/companies/playbook-partners-to-invest-over-100-crore-in-rcb-through-times-cricket-llp/article71819120.ece",
-    "image": "https://bl-i.thgim.com/public/incoming/ihkim0/article71819435.ece/alternates/LANDSCAPE_1200/image%207.jpeg",
-    "publishedAt": "2026-12-15T16:10:01Z",
-    "author": "Jyoti Banthia"
   }
 ]
 ;
