@@ -1,5 +1,23 @@
 window.cricketNews = [
   {
+    "source": "Regionalmedianews.com",
+    "title": "Rate hikes still expected after state cuts utility spending plans - Regional Media News",
+    "description": "(The Center Square) – More rate hike requests are expected from Ameren and ComEd after the Illinois Commerce Commission reduced the electric utilities’ spending proposals, but grid reliability is also a concern. The ICC cut around $374 million, or 9.9%, from …",
+    "url": "https://www.regionalmedianews.com/news/national/health/rate-hikes-still-expected-after-state-cuts-utility-spending-plans/",
+    "image": "https://www.regionalmedianews.com/wp-content/uploads/2026/11/68dab86a2580a.image_.jpg",
+    "publishedAt": "2026-12-17T22:11:43Z",
+    "author": "The Center Square"
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "White Ferns v Bangladesh live updates, first ODI",
+    "description": "The White Ferns and Bangladesh clash in the opening ODI.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-first-odi/IU6PBSESCRFSDCC3UNZYBAXHDM/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/FXKQHZMV65DC3DYTP42VNHD3IE.JPG?auth=45c574c0e86f4142e36b98f817c3a61a989ebd1ed0eef8cbf47604512ec7ab09",
+    "publishedAt": "2026-12-17T21:40:00Z",
+    "author": null
+  },
+  {
     "source": "BBC News",
     "title": "ECB announce new framework to protect county game",
     "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
@@ -70,51 +88,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/cae931dfc2c5376077b74876f359da8226f44a6bbaa6fae1eb190b0d5a48003f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F16b5d4de44f684183082aa327526333c.jpg_up.jpg",
     "publishedAt": "2026-12-17T17:19:04Z",
     "author": "ClutchPoints Randall Barnes"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-    "description": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-    "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-17T16:51:48Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL urged to reduce overseas-player limit from four to two: Why the proposal could be disastrous for the Indian Premier League",
-    "description": "Former India U-19 star Shreevats Goswami urged the IPL to cut overseas players from four to two after recent exits. Here is why that move could backfire.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-reduce-overseas-player-limit-why-disastrous/74353a8b1b7f97775c19afeb",
-    "image": "https://s.yimg.com/lo/mysterio/api/a95bd6d681132a827a407dd919b67a2134bd5e77ccbde06c34cb4ad8a2e9846d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F757e8cb284001e9b2410d1c80f8b3f61",
-    "publishedAt": "2026-12-17T16:50:53Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "The Times of India",
-    "title": "PM to address 40,000 women at Nari Shakti Vandan meet in Kashi on Dec 22",
-    "description": "PM Modi to address 40,000 women at Nari Shakti Vandan meet in Varanasi on Dec 22; International Cricket Stadium inauguration postponed to mid-January.",
-    "url": "https://timesofindia.indiatimes.com/city/varanasi/pm-to-address-40000-women-at-nari-shakti-vandan-meet-in-kashi-on-dec-22/articleshow/136827997.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-    "publishedAt": "2026-12-17T16:21:39Z",
-    "author": "Rajeev Dikshit"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL 2027: Home grounds, venues and stadiums of all 10 Indian Premier League teams",
-    "description": "Check the complete IPL 2027 venue table with home grounds and capacities for all 10 teams, plus reports that LSG may play select home matches in Varanasi.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-home-grounds-venues-stadiums-10-indian-premier-league-teams/bbc7990f988e5823d64bfe05",
-    "image": "https://s.yimg.com/lo/mysterio/api/3c5f08273166a6027fb03e625effdaaae03c19f8d3c66e9b3c8f59e6a1dec42d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F6b22d73139099d564127b2babbd6d291",
-    "publishedAt": "2026-12-17T15:59:19Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "PBKS co-owner confirms: How Punjab Kings can take legal action against Marco Jansen",
-    "description": "With Marco Jansen pulling out of the Punjab Kings at the last minute with a shocking IPL retirement, co-owner Ness Wadia confirms that they can take legal action against him.",
-    "url": "https://www.cricketnews.com/en/cricket/news/pbks-ness-wadia-confirms-legal-action-against-marco-jansen/73ef873a97d7dcbf9a33247e",
-    "image": "https://s.yimg.com/lo/mysterio/api/69752e67db228da83c91b67bce1c540c978f1c3ccca6165d0d8a8c27aed83d50/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffdf8c3995d752d94154ecb3734e9fac3",
-    "publishedAt": "2026-12-17T15:34:22Z",
-    "author": "Deepanjan Mitra"
   }
 ]
 ;
