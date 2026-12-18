@@ -1,6 +1,69 @@
 window.cricketNews = [
   {
     "source": "The Times of India",
+    "title": "PCB denies permission for BBL as star player reaches overseas league limit",
+    "description": "The PCB has denied Shadab Khan an NOC to play for Melbourne Stars in the ongoing BBL, as he has reportedly reached the limit of three overseas leagues allowed for T20 specialists, excluding the PSL. With domestic tournaments approaching, selectors want him to…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/pcb-denies-permission-for-bbl-as-star-player-reaches-overseas-league-limit/articleshow/136805879.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136805879/136805879.jpg",
+    "publishedAt": "2026-12-17T00:54:13Z",
+    "author": "Jyotirmoy Halder"
+  },
+  {
+    "source": "The Times of India",
+    "title": "IPL bid: CG’s Vikalp joins Rajasthan Royals for Rs 2.6 crore",
+    "description": "Chhattisgarh uncapped all-rounder Vikalp Tiwari sold to Rajasthan Royals for Rs 2.60 crore at IPL 2027 auction after stellar Syed Mushtaq Ali season.",
+    "url": "https://timesofindia.indiatimes.com/city/raipur/ipl-bid-cgs-vikalp-joins-rajasthan-royals-for-rs-2-6-crore/articleshow/136802459.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136802458/136802458.jpg",
+    "publishedAt": "2026-12-17T00:51:05Z",
+    "author": "Partha Behera"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "New Zealand bats first as injuries force a bowling overhaul for both sides in 2nd cricket test",
+    "description": "ADELAIDE, Australia (AP) — New Zealand won the toss and decided to bat Thursday in the second cricket test against Australia, with both teams having to overhaul their bowling attacks due to injuries from the drawn series-opener in Perth.Nathan Smith, with 11 …",
+    "url": "https://sports.yahoo.com/cricket/articles/zealand-bats-first-injuries-force-003000085.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/f67e529050e6f06a68152f8942b0c7224b8968cc119532d6f975fc564cb4f659/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F31efde6ab6f623543bb99997e889c7f8.jpg",
+    "publishedAt": "2026-12-17T00:30:00Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Bengaluru traffic police ensure smooth show on cricket match day",
+    "description": "Bengaluru traffic police deploy 1,000+ personnel, parking curbs and public transport push to ensure smooth flow near Chinnaswamy Stadium on match day.",
+    "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-traffic-police-ensure-smooth-show-on-cricket-match-day/articleshow/136802622.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+    "publishedAt": "2026-12-17T00:19:00Z",
+    "author": "TNN"
+  },
+  {
+    "source": "The Punch",
+    "title": "NCF targets bigger 2027 after 2026 achievements",
+    "description": "The Nigeria Cricket Federation says it is targeting greater achievements in 2027 after 2026 gains, with Uyi Akpata stressing partnerships and player growth\n\nRead More: https://punchng.com/ncf-targets-bigger-2027-after-2026-achievements/",
+    "url": "https://punchng.com/ncf-targets-bigger-2027-after-2026-achievements/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/16215528/Screenshot-2026-12-16-215411_1797454528-1106x630.webp",
+    "publishedAt": "2026-12-16T23:52:04Z",
+    "author": "Muthmainah Ishola"
+  },
+  {
+    "source": "Gossiplankanews.com",
+    "title": "India beats Sri Lanka by 96 runs in the second day-night ODI match",
+    "description": "The M. Chinnaswamy Stadium in Bengaluru is never an unfamiliar place for Rohit Sharma. Right at the same venue where he recorded his maiden ODI double century 13 years ago, Rohit once again built a magnificent innings with his bat on the night of December 16,…",
+    "url": "https://english.gossiplankanews.com/2026/12/india-beats-sri-lanka-by-96-runs-in.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vDJ2hYA4vFcp2ELgkOPzkMyj4Cd_k_6SyuZAM4TGwp7AT6JL5UDbICdt9kqtrse74vKvV6peIvCsZUbC8TC1rufQG5V6skFJMtbskL8tnxhtaEzDFfN9Cfs0anKYd0UncEGs_Ladz-QBBOdYN_VSfce4lcGTsAYcLnDNw=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-16T23:10:23Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Harmanpreet Kaur's century, bowlers' dominance power India to 80-run win over South Africa in 1st ODI",
+    "description": "India opened its ODI series against South Africa with an 80-run win at Boland Park, posting 286 after Harmanpreet Kaur’s commanding 110. Jemimah Rodrigues contributed 48 and Deepti Sharma made 32 amid late wickets. South Africa managed 206, led by Sune Luus’s…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_28135f7e-9440-4900-ada0-d81386dc03b9",
+    "image": null,
+    "publishedAt": "2026-12-16T21:31:00Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
     "title": "Twenty two teams to compete in Fortis Premier League cricket tournament in Jaipur from Dec 17 to 19",
     "description": "Fortis Premier League 2026: 22 corporate teams (20 men, 2 women) play a 10-over cricket tournament in Jaipur, Dec 17–19 at C3 Cricket Ground.",
     "url": "https://timesofindia.indiatimes.com/city/jaipur/twenty-two-teams-to-compete-in-fortis-premier-league-cricket-tournament-in-jaipur-from-dec-17-to-19/articleshow/136801921.cms",
@@ -88,132 +151,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136798437/136798437.jpg",
     "publishedAt": "2026-12-16T17:10:05Z",
     "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "Sky Sports",
-    "title": "South Africa vs England: Nasser analyses key battles ahead of first Test",
-    "description": "England and South Africa get underway in their three-Test series on Thursday and Nasser Hussain has analysed where the match could be won and lost; <strong>watch South Africa vs England live on <em>Sky Sports Cricket</em> and <em>Sky Sports Main Event</em> fr…",
-    "url": "https://www.skysports.com/cricket/news/13624529/south-africa-vs-england-nasser-hussain-hopes-joe-root-can-overcome-lbw-issues-and-identifies-hosts-weakness",
-    "image": "https://e0.365dm.com/26/12/2048x1152/skysports-harry-brook-joe-root_7434831.jpg?20261216181400",
-    "publishedAt": "2026-12-16T16:36:00Z",
-    "author": "Nasser Hussain"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Harmanpreet Kaur's century, bowlers' dominance power India to 80-run win over South Africa in 1st ODI",
-    "description": "India opened its ODI series against South Africa with an 80-run win at Boland Park, posting 286 after Harmanpreet Kaur’s commanding 110. Jemimah Rodrigues contributed 48 and Deepti Sharma made 32 amid late wickets. South Africa managed 206, led by Sune Luus’s…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-century-bowlers-dominance-power-india-to-80-run-win-over-south-africa-in-1st-odi/articleshow/136796580.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136796933/136796933.jpg",
-    "publishedAt": "2026-12-16T16:01:49Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "The big bucks list: From Pathirana to Ben Stokes - 10 most expensive IPL Auction 2027 buys",
-    "description": "He had not played a single senior-level match, even at the domestic level, but the unheralded Siddharth Joon became the most expensive uncapped player at",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/the-big-bucks-list-from-pathirana-to-ben-stokes-10-most-expensive-ipl-auction-2027-buys/articleshow/136796352.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136796352/136796352.jpg",
-    "publishedAt": "2026-12-16T15:43:57Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "Bullish franchises shatter IPL pay scale; Pathirana fetches record ₹28 cr",
-    "description": "Record-breaking IPL 2027 mini-auction sees Pathirana fetch ₹28 crore, bullish franchises splurge on uncapped stars and overseas talent.",
-    "url": "https://www.thehindubusinessline.com/news/variety/bullish-franchises-shatter-ipl-pay-scale-pathirana-fetches-record-28-cr/article71823998.ece",
-    "image": "https://bl-i.thgim.com/public/incoming/m8eoc3/article71823987.ece/alternates/LANDSCAPE_1200/DSC05591.JPG",
-    "publishedAt": "2026-12-16T15:40:15Z",
-    "author": "Meenakshi Verma Ambwani"
-  },
-  {
-    "source": "HITC - Football, Gaming, Movies, TV, Music",
-    "title": "Von Miller says he wants to retire with the Denver Broncos",
-    "description": "Two-time Super Bowl winner Von Miller has had quite a sensational career. Given that he won the Lombardi Trophy for two different teams where he was a key contributor, you would imagine it is a hard choice for the 8-time Pro Bowler to pick the destination whe…",
-    "url": "https://www.hitc.com/von-miller-says-hes-picked-which-nfl-team-hes-going-to-retire-at/",
-    "image": "https://s.yimg.com/lo/mysterio/api/84a5f53fc7f8f618d7925048f36bca1866e5f5041e56e516a0eb72c846c7a694/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhitc_articles_832%2F4b216bb08c0d13ffb4ec53713797f88a.jpg",
-    "publishedAt": "2026-12-16T15:35:34Z",
-    "author": "Godwin Mathew"
-  },
-  {
-    "source": "BBC News",
-    "title": "Batter McKinney ruled out of England tour",
-    "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cm9q8zzwpg18o",
-    "image": "https://s.yimg.com/lo/mysterio/api/6d5c44d5342a95ca85641b71dca65f56a2fd8e04babf1ccd8a9aaa5b7d2b0872/lightyear_networkapi/resizefill_w951_h535%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1898e1cbac200098c7fe283847f149f4.jpg_up.jpg",
-    "publishedAt": "2026-12-16T15:26:26Z",
-    "author": "Stephan Shemilt Cricket Correspondent in Johannesburg"
-  },
-  {
-    "source": "BBC News",
-    "title": "Batter McKinney ruled out of England tour",
-    "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d0f2/live/741ad4b0-f963-11f1-86f1-6bc2a33d8627.jpg",
-    "publishedAt": "2026-12-16T15:26:19Z",
-    "author": "Stephan Shemilt"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IPL Auction 2027: From Matheesha Pathirana to Siddharth Joon - Full list of players sold, check team-wise buys & auction prices",
-    "description": "The IPL 2027 mini-auction featured purchases by all ten franchises, with spending levels differing widely. Delhi Capitals led with Rs 36.80 crore in outlay, including Rs 24 crore for pacer Sonny Baker. Mumbai Indians paid the auction’s highest individual pric…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-from-matheesha-pathirana-to-siddharth-joon-full-list-of-players-sold-check-team-wise-buys-auction-prices/articleshow/136793363.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136795680/136795680.jpg",
-    "publishedAt": "2026-12-16T15:19:04Z",
-    "author": "Nitesh Dubey"
-  },
-  {
-    "source": "The Times of India",
-    "title": "From Siddharth Joon's Rs 19.75 crore deal to Gurbaz and Sehwag going unsold: IPL auction's biggest surprises",
-    "description": "Siddharth Joon has not played a single senior-level match, even in domestic cricket, but the uncapped wicketkeeper-batter became the most expensive player",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-siddharth-joons-rs-19-75-crore-deal-to-gurbaz-and-sehwag-going-unsold-ipl-auctions-biggest-surprises/articleshow/136794623.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136795667/136795667.jpg",
-    "publishedAt": "2026-12-16T15:12:26Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "SRH IPL Squad 2027: Sunrisers Hyderabad full players list with prices, complete list of players bought at IPL auction, retained and released players",
-    "description": "SRH IPL Squad 2027: Check the Sunrisers Hyderabad (SRH) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The former IPL champions will look to strengthen their …",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8188e8ee-f88e-4331-953f-1cf00e4e6836",
-    "image": null,
-    "publishedAt": "2026-12-16T15:12:00Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Lancashire wicketkeeper Moores signs new deal",
-    "description": "Lancashire wicketkeeper-batter Joe Moores signs a new deal to remain with the Red Rose until the end of 2028.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c54gn17nxj04o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/010b/live/28f88bb0-f960-11f1-9ec6-e95abe20823b.jpg",
-    "publishedAt": "2026-12-16T15:11:27Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Doors shut to the IPL: Players who retired from IPL and are now banned for life",
-    "description": "After retiring from the IPL to pursue other leagues, Devajit Saikia's latest comments make it clear that the BCCI is not taking things lightly by banning every overseas player who pulled out.",
-    "url": "https://www.cricketnews.com/en/cricket/news/doors-shut-ipl-players-who-retired-ipl-and-are-now-banned-life/e17f9cdf0c9e562e5b322aab",
-    "image": "https://s.yimg.com/lo/mysterio/api/d71d746d0ef55f526d4fe6b5e865cbe4106e220a43d978048caff0ab0354cbd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fe6aab28279690e394706814387968d06",
-    "publishedAt": "2026-12-16T15:04:20Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "CNA",
-    "title": "Australia's Hazlewood ruled out of second test against New Zealand",
-    "description": "Dec 16 : Australia fast bowler Josh Hazlewood has been ruled out of the second test against New Zealand in Adelaide due to back soreness, Cricket Australia said on Wednesday.The 35-year-old, who missed the drawn series opener in Perth, had been expected to re…",
-    "url": "https://www.channelnewsasia.com/sport/australias-hazlewood-ruled-out-second-test-against-new-zealand-6720846",
-    "image": "https://dam.mediacorp.sg/image/upload/s--DQ2EpoLw--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-16T145524Z_1_LYNXNPEMBF1HH_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=6cA6KOhS",
-    "publishedAt": "2026-12-16T14:55:24Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Ben Stokes to lead KKR in IPL 2027? KKR say 'We're going to put our heads together fast'",
-    "description": "KKR CEO Venky Mysore said the franchise had planned to sign Ben Stokes well before the auction. He also confirmed that a decision on the team's captaincy would be taken soon. The three-time IPL champions spent Rs 14 crore to sign the England all-rounder at th…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b2c69514-b28f-4969-b1b9-78d0f1f7b210",
-    "image": null,
-    "publishedAt": "2026-12-16T14:46:00Z",
-    "author": null
   }
 ]
 ;
