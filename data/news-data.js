@@ -1,5 +1,32 @@
 window.cricketNews = [
   {
+    "source": "Dailymail.com",
+    "title": "Sacked cricket chief banned for telling female colleague she had a 'big bum' on 'boozy night out' and asking woman to sit on his lap",
+    "description": "Sacked Middlesex chief executive Andrew Cornish has been handed a ban from cricket after telling one female colleague she had a 'big bum' and asking another to sit on his knee.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16380965/Cricket-chief-banned-female-colleague-big-bum-sit-knee.html",
+    "image": "https://i.dailymail.com/1s/2026/12/18/21/113175395-0-image-m-51_1797628346940.jpg",
+    "publishedAt": "2026-12-18T21:16:28Z",
+    "author": "Tamara Prenn"
+  },
+  {
+    "source": "Collegefootballnetwork.com",
+    "title": "“Aaron Rodgers Isn’t Walking Through That Door”: Former Pro Bowler Calls On Steelers to Bench Mason Rudolph in Favor of Drew Allar, Will Howard to Keep SB Hopes Alive",
+    "description": "After getting dominated by the Jacksonville Jaguars on Monday, the Pittsburgh Steelers are now facing a decision on whether or not to bench quarterback Mason Rudolph. He was the one who replaced Aaron Rodgers after the team released him following the Mike McC…",
+    "url": "https://collegefootballnetwork.com/nfl/aaron-rodgers-isnt-walking-through-that-door-former-pro-bowler-calls-on-steelers-to-bench-mason-rudolph-in-favor-of-drew-allar-will-howard-to-keep-sb-hopes-alive/",
+    "image": "https://s.yimg.com/lo/mysterio/api/0dfa5747943002d908181f9a592f3ca19ff3243fa70fc846a6c48598723e6e13/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2F18e65563a27e0510b5dbf6c78c6aa538.png",
+    "publishedAt": "2026-12-18T20:33:13Z",
+    "author": "Rick Tidoy"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
+    "description": "A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.",
+    "url": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
+    "image": "https://live-production.wcms.abc-cdn.net.au/a650ebf57d1cf8616417ba12e589678d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=104&width=862&height=485",
+    "publishedAt": "2026-12-18T20:14:22Z",
+    "author": null
+  },
+  {
     "source": "Economictimes.com",
     "title": "Mitchell Marsh and Liam Livingstone quit IPL for record PSL deals, but can Pakistan Super League sustain its spending spree?",
     "description": "Multi-year contracts have brought IPL stars Mitchell Marsh and Liam Livingstone to the PSL. Fawad Sarwar, owner of the Hyderabad Kingsmen, says Marsh’s three-year deal is worth $8.4 million. Fresh franchise fees and a four-year broadcast deal are helping fund…",
@@ -79,42 +106,6 @@ window.cricketNews = [
     "image": "https://slickdeals.net/attachment/2/5/4/6/2/4/450x450/22993983.thumb",
     "publishedAt": "2026-12-18T15:26:39Z",
     "author": "OnePlus7pro"
-  },
-  {
-    "source": "Business Standard",
-    "title": "Aditya Birla-led consortium completes ₹16,660 cr acquisition of RCB",
-    "description": "The ₹16,660 crore deal covers RCB's men's IPL team and women's WPL team, with Aryaman Birla named chairman and Satyan Gajwani vice-chairman of the franchise.",
-    "url": "https://www.business-standard.com/cricket/ipl/aditya-birla-led-consortium-completes-16-660-cr-acquisition-of-rcb-126121801232_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/01/full/1780289761-1596.jpg",
-    "publishedAt": "2026-12-18T14:50:07Z",
-    "author": "Press Trust of India"
-  },
-  {
-    "source": "Human Rights Watch",
-    "title": "Japan Should Uphold, Not Undermine, ICC’s Independence",
-    "description": "Click to expand Image\n \n\n\n\n \n \n \n\n \n \n \n \n The headquarters of the International Criminal Court in The Hague, Netherlands, March 11, 2024.\n © 2024 The Yomiuri Shimbun via AP Photo \n \n \n\n\n \nMember countries of the International Criminal Court (ICC) gathered in…",
-    "url": "https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence",
-    "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612ij_netherlands_icc.jpg?h=9eb0d413&itok=ClJenxFA",
-    "publishedAt": "2026-12-18T14:40:33Z",
-    "author": "Kanae Doi"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Stay grounded, ignore the noise': What LSG bosses told Rs 19.75 crore IPL recruit Siddharth Joon",
-    "description": "After securing his IPL auction deal, Joon said LSG coaches advised him to focus on cricket, practice, routine and family instead of outside comments. Owner Sanjeev Goenka congratulated him and encouraged him to keep practising and hitting sixes. Though the de…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/stay-grounded-ignore-the-noise-what-lsg-bosses-told-rs-19-75-crore-ipl-recruit-siddharth-joon/articleshow/136855703.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136855790/136855790.jpg",
-    "publishedAt": "2026-12-18T14:39:05Z",
-    "author": "Hijam Raju Singh"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "IPL vs PSL: The battle for cricket’s biggest stars",
-    "description": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797603477.jpg?resize=1920%2C1080&quality=80",
-    "publishedAt": "2026-12-18T14:18:33Z",
-    "author": null
   }
 ]
 ;
