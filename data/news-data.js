@@ -1,6 +1,204 @@
 window.cricketNews = [
   {
     "source": "The Times of India",
+    "title": "From tariffs to trade pacts: How India turned its market into bargaining power",
+    "description": "This week, we are tacking: Deal drive: With Act West, India is making a new trade order IPL makes stars.",
+    "url": "https://timesofindia.indiatimes.com/toi-blogs/toi-newsletters/from-the-editors-desk/from-tariffs-to-trade-pacts-how-india-turned-its-market-into-bargaining-power/articleshow/136838974.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136848384/136848384.jpg",
+    "publishedAt": "2026-12-18T10:35:23Z",
+    "author": "Indrajeet Rai"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'It's about growing the game': Graeme Smith opens up on SA20's growth, South African cricket and his new role",
+    "description": "The SA20’s fifth season is set to start on January 17, 2027, bringing six South African franchises into competition through February 21. In a Mumbai-recorded podcast, commissioner Graeme Smith spoke with former India captain Ajinkya Rahane about building the …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/its-about-growing-the-game-graeme-smith-opens-up-on-sa20s-growth-south-african-cricket-and-his-new-role/articleshow/136848398.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136848721/136848721.jpg",
+    "publishedAt": "2026-12-18T10:31:03Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Axar is 'not ahead', but for how long? The battle threatening Jadeja’s ODI future",
+    "description": "Ravindra Jadeja’s place in India’s ODI side is no longer guaranteed, with Axar Patel emerging as a strong alternative ahead of the 2027 World Cup. While Jadeja’s experience and all-round value remain significant, his recent bowling returns and limited batting…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/axar-patel-is-not-ahead-but-for-how-long-the-battle-threatening-ravindra-jadejas-odi-future/articleshow/136840748.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867336/136867336.jpg",
+    "publishedAt": "2026-12-18T10:30:22Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'They had an amazing auction': R Ashwin names his pick for best IPL 2027 auction",
+    "description": "Ashwin praised Sunrisers Hyderabad's auction strategy, calling Shai Hope its best buy. He said Hope and Shimron Hetmyer addressed squad needs, while local leg-spinner Bailapudi Yeswanth added depth. SRH paid Rs 5.80 crore for Hope, Rs 3.80 crore for Hetmyer a…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/they-had-an-amazing-auction-r-ashwin-names-his-pick-for-best-ipl-2027-auction/articleshow/136847778.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136848348/136848348.jpg",
+    "publishedAt": "2026-12-18T10:30:13Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Lalit Modi sees IPL media rights doubling to at least $12 billion, league expanding to 4-5 months",
+    "description": "Lalit Modi expects IPL media rights for the 2028-2032 cycle to double to at least $12 billion from the current $6 billion. The IPL co-founder believes the tournament could expand to four or five months, attracting global streaming platforms such as Netflix an…",
+    "url": "https://m.economictimes.com/news/sports/cricket/lalit-modi-sees-ipl-media-rights-doubling-to-at-least-12-billion-league-expanding-to-4-5-months/articleshow/136847704.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-47854,resizemode-75,msid-136847704/news/sports/cricket/lalit-modi-sees-ipl-media-rights-doubling-to-at-least-12-billion-league-expanding-to-4-5-months.jpg",
+    "publishedAt": "2026-12-18T10:11:10Z",
+    "author": "PTI"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL NOC snub",
+    "description": "Cricket South Africa (CSA) said it had received no request from Marco Jansen to join the Pakistan Super League (PSL), dismissing claims that it denied him permission as unfounded and factually wrong. Morris tied the reports to CSA’s BCCI relationship and the …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/unfounded-and-factually-incorrect-cricket-south-africa-breaks-silence-on-marco-jansens-reported-psl-noc-snub/articleshow/136847800.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136847943/136847943.jpg",
+    "publishedAt": "2026-12-18T10:03:52Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Will Australia host an IPL match? Adelaide Oval eyes prized fixture after BBL's Chennai move",
+    "description": "South Australian Premier Peter Malinauskas is backing a renewed push to bring a regular-season IPL match to Adelaide Oval in late March—following the BBL's Chennai move. Full details and BCCI hurdle.",
+    "url": "https://www.cricketnews.com/en/cricket/news/australia-host-ipl-match-adelaide-oval-bbl-chennai/b8a17a2bd03fd4bced3fb86b",
+    "image": "https://s.yimg.com/lo/mysterio/api/8e2e71e96464959e778e3ec192cf2e69a2acd12de2ccf1003749aa268091d2c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F4ebe02c91381cd76735bee299ab31f95",
+    "publishedAt": "2026-12-18T09:48:00Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Supreme Court BCCI tenure ruling: Why Rajeev Shukla stays on as vice-president under National Sports Governance Act",
+    "description": "Rajeev Shukla will continue as BCCI vice-president after the Supreme Court ruled NSG Act tenure rules apply until the board files its response.",
+    "url": "https://www.cricketnews.com/en/cricket/news/supreme-court-bcci-tenure-ruling-rajeev-shukla-vice-president/f0e12e33789a0ffcccb7e581",
+    "image": "https://s.yimg.com/lo/mysterio/api/5ac0e8c6dd295aae839ed578fdf5334267155686a8a181ebae87a1386611ba14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Faf77e7790f72ecd642e6d989222d1416_up.jpg",
+    "publishedAt": "2026-12-18T08:58:57Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'Nothing is as important as IPL': Parth Jindal backs BCCI crackdown on overseas players",
+    "description": "Jindal backed the BCCI’s stance on overseas players withdrawing from the IPL after retention deadlines. Jansen’s late exit disrupted Punjab Kings’ squad planning; Marsh and Livingstone also withdrew, then signed Pakistan Super League deals, citing its shorter…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9f54c63b-d742-41cd-90b2-6fe45b9d427c",
+    "image": null,
+    "publishedAt": "2026-12-18T08:30:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Suryakumar Yadav reveals how an ISPL player made him curious about his batting technique",
+    "description": "An ISPL performance by Abhishek Kumar Dalhor, better known as Karan Ambala, prompted a fellow cricketer to examine his batting swing. Struck by Dalhor's power and precise shot-making, the player contacted him to learn how he produced such force. By connecting…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba555bc2-8dba-408a-9bd5-bb6f7a7735c0",
+    "image": null,
+    "publishedAt": "2026-12-18T08:12:00Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "'My heart belongs to India': Ex-IPL chief Lalit Modi, now a British citizen, says he is 'dying' to return",
+    "description": "Former IPL chairman Lalit Modi, who acquired British citizenship last month, on Friday expressed his eagerness to return to India, having left the country in 2010.",
+    "url": "https://timesofindia.indiatimes.com/india/my-heart-belongs-to-india-ex-ipl-chief-lalit-modi-now-a-british-citizen-says-he-is-dying-to-return/articleshow/136843051.cms",
+    "image": "https://static.toiimg.com/thumb/msid-136843513,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "publishedAt": "2026-12-18T07:42:10Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
+    "source": "Fark.com",
+    "title": "Bitter fish and chip shop war erupts between rivals. Both sides are threatening to batter each other [Awkward]",
+    "description": "Bitter fish and chip shop war erupts between rivals. Both sides are threatening to batter each other",
+    "url": "https://www.fark.com/comments/14295436/Bitter-fish-chip-shop-war-erupts-between-rivals-Both-sides-are-threatening-to-batter-each-other",
+    "image": "https://usrimg-full.fark.net/1/14/fark_14pkEq9TMdaAOYkyiu4ZhXbez8s.jpg?AWSAccessKeyId=JO3ELGV4BGLFW7Y3EZXN&Expires=1797829200&Signature=feuTZuqHoEM60rnM22lZpMkSGJU%3D",
+    "publishedAt": "2026-12-18T07:35:00Z",
+    "author": "The Submitter"
+  },
+  {
+    "source": "Business Standard",
+    "title": "How AI, food orders and fan travel are taking IPL beyond jersey ads",
+    "description": "IPL teams earned ₹1,033 cr from sponsors in 2025, WPP Media estimates. Now franchises are leaning on AI tools, in-stream commerce, match-day travel and off-season fashion to build year-round revenue.",
+    "url": "https://www.business-standard.com/sports/business/ipl-commercial-growth-ai-sponsors-live-commerce-fan-travel-beyond-jersey-126121800403_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-03/22/full/1711089108-3549.jpg",
+    "publishedAt": "2026-12-18T07:25:51Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Lalkaara' UPDATE: Ashutosh Gowariker finalizes match atmosphere near parel for Aamir Khan's upcoming movie - Reports",
+    "description": "Aamir Khan is set to portray Lala Amarnath in Lalkaara, a film about the 1952 India-Pakistan Test series. Director Ashutosh Gowariker has completed a final cricket-sequence test shoot at a ground near Parel before filming begins. The crew reviewed match chore…",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/lalkaara-update-ashutosh-gowariker-finalizes-match-atmosphere-near-parel-for-aamir-khans-upcoming-movie-reports/articleshow/136842752.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136842800/136842800.jpg",
+    "publishedAt": "2026-12-18T07:03:29Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
+    "source": "Nextbigwhat.com",
+    "title": "How regional commentary won more of India’s IPL viewing time in 2026",
+    "description": "Regional commentary’s share of IPL streaming time rose by a third. Kannada led reach growth among three southern feeds, while Telugu gained the most watch-time share.\nThe post How regional commentary won more of India’s IPL viewing time in 2026 appeared first…",
+    "url": "https://nextbigwhat.com/ipl-2026-regional-commentary-viewing-trends-india/",
+    "image": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/india-consumer-behavior-2026-ipl-commentary.webp?fit=1254%2C306&ssl=1",
+    "publishedAt": "2026-12-18T06:38:25Z",
+    "author": "Ashish Sinha"
+  },
+  {
+    "source": "Business Standard",
+    "title": "IPL vs the world: How rival T20 leagues compare on money and scale",
+    "description": "The PSL is betting on bigger paycheques and a shorter tournament to attract overseas cricketers. But how much financial muscle do rival T20 leagues have to take on the IPL?",
+    "url": "https://www.business-standard.com/cricket/ipl/ipl-vs-the-world-how-rival-t20-leagues-compare-on-money-and-scale-126121800257_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/18/full/1797575692-1527.jpg",
+    "publishedAt": "2026-12-18T06:34:49Z",
+    "author": "Apexa Rai"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Aamir Khan fumes at fan asking for selfie at airport: ‘You are disturbing me’",
+    "description": "Aamir Khan’s interaction spread online after he asked a woman requesting a selfie to wait. The actor left the airport with security, while the clip showed him locating his car. Khan prepares to portray Lala Amarnath in Lalkaara, a cricket drama directed by As…",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aamir-khan-fumes-at-fan-asking-for-selfie-at-airport-you-are-disturbing-me/articleshow/136841520.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136841717/136841717.jpg",
+    "publishedAt": "2026-12-18T06:34:17Z",
+    "author": "TOI Entertainment Desk"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Napoleon complex, chihuahua energy': PSL franchise Hyderabad Kingsmen's owner slams IPL & BCCI over Marco Jansen row",
+    "description": "Hyderabad Kingsmen owner Fawad Sarwar slammed the IPL and BCCI for \"Napoleon complex\" and \"Chihuahua energy\" while hinting his PSL side is close to signing Marco Jansen. Full quotes and context.",
+    "url": "https://www.cricketnews.com/en/cricket/news/napoleon-complex-chihuahua-energy-psl-ipl-bcci-marco-jansen/de21708f267f54e8fce09c5e",
+    "image": "https://s.yimg.com/lo/mysterio/api/d71d746d0ef55f526d4fe6b5e865cbe4106e220a43d978048caff0ab0354cbd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fe6aab28279690e394706814387968d06",
+    "publishedAt": "2026-12-18T06:27:12Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Naturalnews.com",
+    "title": "ICC Issues Arrest Warrants Against Two Senior Venezuelan Officials for Crimes Against Humanity",
+    "description": "The International Criminal Court announced on Dec. 17, 2026, that it had issued two arrest warrants against Venezuelan officials accused of crimes against humanity, including torture, rape, and persecution, committed during the rule of former president Nicola…",
+    "url": "https://www.naturalnews.com/2026-12-18-icc-arrest-warrants-venezuelan-officials-crimes-humanity.html",
+    "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/international-criminal-court-crimes-against-humanity-arrest-warrants-8102-97d29cee-original.jpg",
+    "publishedAt": "2026-12-18T06:00:00Z",
+    "author": "Garrison Vance"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Red-flag' moment for IPL? How franchises want to counter PSL poaching with ₹5 crore base prices & lawsuits",
+    "description": "After Mitchell Marsh and Liam Livingstone left the IPL for the PSL, IPL franchises call it a 'red-flag' moment and push for a ₹5 crore base price, higher match fees, and legal action against defaulting players.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-counter-psl-poaching-%E2%82%B95-crore-base-price-lawsuits-2028-mega-auction/4d3a0f88d2c47fa089c4fc8c",
+    "image": "https://s.yimg.com/lo/mysterio/api/69752e67db228da83c91b67bce1c540c978f1c3ccca6165d0d8a8c27aed83d50/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffdf8c3995d752d94154ecb3734e9fac3",
+    "publishedAt": "2026-12-18T05:15:02Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'We believe in your ability': IPL auction's biggest heartbreak Satyanarayana Raju gets words of encouragement",
+    "description": "Andhra Cricket Association backed pacer Satyanarayana Raju after he went unsold at the IPL 2027 auction despite taking a record 23 wickets in the Syed Mushtaq Ali Trophy. Raju shared an emotional message on Instagram, assuring supporters that he would continu…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/we-believe-in-your-ability-ipl-auctions-biggest-heartbreak-satyanarayana-raju-gets-words-of-encouragement/articleshow/136839895.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136839895/136839895.jpg",
+    "publishedAt": "2026-12-18T05:13:05Z",
+    "author": "Jyotirmoy Halder"
+  },
+  {
+    "source": "Free Malaysia Today",
+    "title": "Cricket Australia ‘very hopeful’ the sport will make the cut for 2032 Games",
+    "description": "Twenty20 cricket, set to make its Olympic debut in Los Angeles in 2028, is among the disciplines vying for inclusion in the 2032 Games.",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/cricket-australia-very-hopeful-the-sport-will-make-the-cut-for-2032-games",
+    "image": null,
+    "publishedAt": "2026-12-18T05:02:34Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "The Times of India",
     "title": "Kieron Pollard officially ends playing career with heartfelt note: 'I could never have imagined'",
     "description": "Kieron Pollard has brought his 16-year playing journey with the Mumbai Indians family to an end following MI Emirates' ILT20 exit. The West Indies great leaves behind a remarkable legacy, including five IPL titles and several trophies across leagues. After th…",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/kieron-pollard-officially-ends-playing-career-with-heartfelt-note-i-could-never-have-imagined/articleshow/136838697.cms",
@@ -70,87 +268,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136837856/136837856.jpg",
     "publishedAt": "2026-12-18T02:42:24Z",
     "author": "TNN"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "World Cup Qualifier Playoff: Nepal face Namibia in title decider today",
-    "description": "KATHMANDU: Nepal is taking on Namibia in the sixth match of the ICC Men’s Cricket World Cup Qualifier Playoff ODI tournament at the Tribhuvan University International Cricket Ground in Kirtipur today, with the title and a place in the World Cup Qualifiers at …",
-    "url": "https://english.khabarhub.com/2026/18/579829/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/11/Cricket-Nepal.jpg",
-    "publishedAt": "2026-12-18T01:51:33Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Let me bowl bodyline': Shoaib Akhtar wants T20 cricket to give fast bowlers a fair chance",
-    "description": "Former Pakistan seamer Shoaib Akhtar has warned that fast bowling is becoming a dying art as run-scoring becomes easier. In a free-wheeling chat, he also questioned cricket's limited global reach, what the game is getting wrong, why T20 needs to give bowlers …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/let-me-bowl-bodyline-shoaib-akhtar-wants-t20-cricket-to-give-fast-bowlers-a-fair-chance/articleshow/136836814.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136836888/136836888.jpg",
-    "publishedAt": "2026-12-18T01:19:59Z",
-    "author": "Tanuj Lakhina"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'This behaviour is unacceptable': Shoaib Akhtar urges India, Pakistan youngsters to respect the game",
-    "description": "Having played through some of cricket's fiercest India-Pakistan battles, Shoaib Akhtar has a message for the next generation: compete hard, but know where to draw the line. Reacting to recent on-field incidents involving youngsters, the former Pakistan speeds…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/this-behaviour-is-unacceptable-shoaib-akhtar-urges-india-pakistan-youngsters-to-respect-the-game/articleshow/136836517.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136836687/136836687.jpg",
-    "publishedAt": "2026-12-18T00:57:26Z",
-    "author": "Tanuj Lakhina"
-  },
-  {
-    "source": "Heavy.com",
-    "title": "Seahawks Clear Air on Zach Charbonnet After Injury Report Error",
-    "description": "A change to Zach Charbonnet’s injury report could open the door for a two-time Pro Bowler to make his Seahawks debut Saturday. The post Seahawks Clear Air on Zach Charbonnet After Injury Report Error appeared first on HEAVY.",
-    "url": "https://heavy.com/sports/nfl/seattle-seahawks/clear-air-zach-charbonnet-knee-injury-report/",
-    "image": "https://s.yimg.com/lo/mysterio/api/da82423a6c44c8c6e3652c7a50c88c1852d7acba7c0235cb54317c0c66b98d07/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F1c35c19c2d9f6d8348b571a47293efff.jpg",
-    "publishedAt": "2026-12-18T00:43:29Z",
-    "author": "J.R. DeGroote"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Bowled 15 overs at our camp': How MI assessed Pathirana before Rs 28 crore bid",
-    "description": "Mumbai Indians co-owner Akash Ambani said the franchise had been tracking Sri Lanka fast bowler Matheesha Pathirana for six years before signing him for a",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bowled-15-overs-at-our-camp-how-mi-assessed-matheesha-pathirana-before-rs-28-crore-bid-at-ipl-auction/articleshow/136825472.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136825563/136825563.jpg",
-    "publishedAt": "2026-12-18T00:30:00Z",
-    "author": "Shubhanshu Dwivedi"
-  },
-  {
-    "source": "Regionalmedianews.com",
-    "title": "Rate hikes still expected after state cuts utility spending plans - Regional Media News",
-    "description": "(The Center Square) – More rate hike requests are expected from Ameren and ComEd after the Illinois Commerce Commission reduced the electric utilities’ spending proposals, but grid reliability is also a concern. The ICC cut around $374 million, or 9.9%, from …",
-    "url": "https://www.regionalmedianews.com/news/national/health/rate-hikes-still-expected-after-state-cuts-utility-spending-plans/",
-    "image": "https://www.regionalmedianews.com/wp-content/uploads/2026/11/68dab86a2580a.image_.jpg",
-    "publishedAt": "2026-12-17T22:11:43Z",
-    "author": "The Center Square"
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "White Ferns v Bangladesh live updates, first ODI",
-    "description": "The White Ferns and Bangladesh clash in the opening ODI.",
-    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-first-odi/IU6PBSESCRFSDCC3UNZYBAXHDM/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/FXKQHZMV65DC3DYTP42VNHD3IE.JPG?auth=45c574c0e86f4142e36b98f817c3a61a989ebd1ed0eef8cbf47604512ec7ab09",
-    "publishedAt": "2026-12-17T21:40:00Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "ECB announce new framework to protect county game",
-    "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1c02/live/9f687820-fa44-11f1-9e1b-4d8e13ed65dd.jpg",
-    "publishedAt": "2026-12-17T18:56:35Z",
-    "author": "Adam Lanigan"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'PSL might give him more money': SRH warned that Shimron Hetmyer could ditch IPL after Rs 2 crore deal",
-    "description": "etmyer was earning Rs 11 crore at Rajasthan Royals before being released ahead of the auction.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bb8aa396-acba-478e-ad5b-bca0666750e5",
-    "image": null,
-    "publishedAt": "2026-12-17T18:32:00Z",
-    "author": null
   }
 ]
 ;
