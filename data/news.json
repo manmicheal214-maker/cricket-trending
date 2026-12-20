@@ -1,5 +1,77 @@
 [
   {
+    "source": "India Today",
+    "title": "BCCI among corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud",
+    "description": "Fraudsters siphoned off Rs 9254 crore from multiple accounts at Bank of Maharashtra including one belonging to the BCCI in a cyberattack between December 14 and 17 Pune Cyber Police have registered an FIR and are investigating the case",
+    "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
+    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bcci-account-hit-as-fraudsters-siphon-off-rs-92-crore-from-bank-of-maharashtra-190537883-16x9_0.png?VersionId=54EYZBpQI9IHu6z29Dgf.ColXtA6nzJP&size=1280:720",
+    "publishedAt": "2026-12-19T18:26:42Z",
+    "author": "India Today News Desk"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.8.0",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.8.0/",
+    "image": null,
+    "publishedAt": "2026-12-19T18:25:59Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed",
+    "description": "While India won the third ODI by 9 wickets, their fielding woes continue with Rohit Sharma adding himself to the list.",
+    "url": "https://www.cricketnews.com/en/cricket/news/most-dropped-catches-odi-2023-listed/10e24ac5995046421095f840",
+    "image": "https://s.yimg.com/lo/mysterio/api/d1cec25d827fdb540cc77e84fbf3d1c91e4d8f8960f0d4a4461f22f216b56423/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0066fa242b740f5fb6baf7812cb7af4b",
+    "publishedAt": "2026-12-19T17:56:41Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "Cricket whites: Why parents deserve an end-of-season trophy too – Glenn Dwight",
+    "description": "OPINION: Who decided white was the best colour for a sport that involves running on grass?",
+    "url": "https://www.nzherald.co.nz/the-country/news/cricket-whites-why-parents-deserve-an-end-of-season-trophy-too-glenn-dwight/premium/ZROVMVGPABCCFJ2CV2IWC3GBTE/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/FGL3GQ56FVDSFLIZJHAWMP6VRM.jpg?auth=930614c96df6795c8dd1be69d006e0365fa585249e4aaa762fd3100ae3c0ae16",
+    "publishedAt": "2026-12-19T16:30:00Z",
+    "author": "Glenn Dwight"
+  },
+  {
+    "source": "CNA",
+    "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka",
+    "description": "Dec 19 : Captain Shubman Gill and Virat Kohli struck unbeaten centuries as India cruised to a nine-wicket victory over Sri Lanka in the third one-day international on Saturday to clinch the series 2-1Chasing 312, Gill led India's charge despite the early dism…",
+    "url": "https://www.channelnewsasia.com/sport/gill-kohli-tons-seal-indias-odi-series-win-over-sri-lanka-6727301",
+    "image": "https://dam.mediacorp.sg/image/upload/s--FqOY_iTd--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T161218Z_1_LYNXMPEMBI0DR_RTROPTP_3_CRICKET-ODI-AUS-IND.JPG?itok=zNgUgQJ3",
+    "publishedAt": "2026-12-19T16:12:18Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'Unique pick-up': Ricky Ponting decodes Vaibhav Sooryavanshi's batting technique",
+    "description": "Commenting on the Australia-New Zealand Test, Ricky Ponting praised Vaibhav Sooryavanshi’s power and six-hitting, noting his bat lift and recalling the six off Mohammed Siraj on his IPL debut. He said Sooryavanshi was not yet ready for India’s January-Februar…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a9adca1f-e19f-45b9-9bea-731345cc3a76",
+    "image": null,
+    "publishedAt": "2026-12-19T14:55:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Joe Root has injury scare after hitting another century for England against South Africa",
+    "description": "JOHANNESBURG (AP) — England captain Joe Root shook off an injury scare after his unbeaten 148 left South Africa a would-be record-breaking chase of 551 runs on Day 3 of the first cricket test Saturday.Root hobbled off the field with what appeared to be a twis…",
+    "url": "https://sports.yahoo.com/cricket/articles/joe-root-injury-scare-hitting-144507870.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/3570d4448ce41349a46c28dab0c32e33dcd3e5ea4c96268ec4f8e170234194aa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Facd56348ec2e665509a1067e0f9722a4.jpg",
+    "publishedAt": "2026-12-19T14:45:07Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Sheffunitedway.co.uk",
+    "title": "West Bromwich Albion 2-0 Sheffield United: Baggies Batter Blades Before Christmas",
+    "description": "Sheffield United suffered a 2-0 defeat away at West Bromwich Albion on Friday night in the EFL Championship.Harry Whitwell opened the scoring early on in the contest, while Rabby Nzingoula extended th...",
+    "url": "https://sheffunitedway.co.uk/2026/12/19/west-bromwich-albion-2-0-sheffield-united-baggies-batter-blades-before-christmas/",
+    "image": "https://s.yimg.com/lo/mysterio/api/aa1f29d4c6cabd76641bd012a562f600f1551621bc52dbeeb980d42584ba83a6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsheff_united_way_articles_864%2F2cc33fab01461310920ebd0545b8d0a9.jpg",
+    "publishedAt": "2026-12-19T14:31:00Z",
+    "author": "Sheff United Way"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "Highest successful run chases in ODI cricket at Narendra Modi Stadium, Ahmedabad: Full list of records",
     "description": "With the Narendra Modi Stadium in Ahmedabad being India's largest cricket stadium, it is the hardest to chase here, and here are the hardest successful run chases.",
@@ -196,77 +268,5 @@
     "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
     "publishedAt": "2026-12-19T05:45:45Z",
     "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
-    "description": "After scoring centuries in the first two matches against Sri Lanka, Rohit Sharma is now looking to become the first Indian and only the third cricketer overall to score hundreds in all three matches of a bilateral ODI series.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136869534/136869534.jpg",
-    "publishedAt": "2026-12-19T05:25:45Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "Nepal climbs to 16th place in ICC ODI rankings",
-    "description": "KATHMANDU: Nepal’s national men’s cricket team has moved up one position in the latest International Cricket Council (ICC) One-Day International (ODI) rankings following its eight-run victory over Namibia in the World Cup Qualifier Play-off. According to the …",
-    "url": "https://english.khabarhub.com/2026/19/579985/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket--e1796553085962.jpg",
-    "publishedAt": "2026-12-19T04:53:03Z",
-    "author": null
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "IND vs SL, 3rd ODI: Rohit Sharma eyes 21,000 international runs; Virat Kohli aims to end year on high",
-    "description": "Rohit Sharma and Virat Kohli will seek runs in Saturday’s series-deciding ODI against Sri Lanka in Ahmedabad. The series is level at 1-1, and both batters have yet to score an ODI century there. Rohit has 355 runs in eight Ahmedabad ODIs, while Kohli has 298 …",
-    "url": "https://m.economictimes.com/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-sharma-eyes-21000-international-runs-virat-kohli-aims-to-end-year-on-high/articleshow/136868255.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-290110,resizemode-75,msid-136868255/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-sharma-eyes-21000-international-runs-virat-kohli-aims-to-end-year-on-high.jpg",
-    "publishedAt": "2026-12-19T03:57:28Z",
-    "author": "ANI"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'I'm not a big advocate': PBKS co-owner reveals stance on taking legal action against Marco Jansen, leaves it to BCCI",
-    "description": "Punjab Kings co-owner Mohit Buman revealed the franchise's stance on taking legal action against Marco Jansen after his late IPL 2027 exit and backed the BCC...",
-    "url": "https://www.cricketnews.com/en/cricket/news/pbks-mohit-burman-reveals-stance-legal-action-against-marco-jansen/b038b11e9ed2b25858ca3a06",
-    "image": "https://s.yimg.com/lo/mysterio/api/ae15751c3e6b75e34866b344a04886b7a4694a4fb02342ee01583620f225900d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8be314aab8137efa7827f4eb193a1add",
-    "publishedAt": "2026-12-19T03:57:21Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "The Times of India",
-    "title": "At 6-ft-4, Samant Jakhar’s straight hits land a CSK deal",
-    "description": "Anirudh Chaudhry had watched Samant tear into attacks at the U-23 level, hammering two quick centuries studded with 10-plus sixes each to rescue Haryana in 50-over games, and knew the youngster was ready for the senior T20 stage.",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/at-6-ft-4-samant-jakhars-straight-hits-land-a-csk-deal/articleshow/136868186.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136868211/136868211.jpg",
-    "publishedAt": "2026-12-19T03:53:31Z",
-    "author": "Mandakini Shalya"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Travis Head scripts history, becomes only the second after Kane Williamson to achieve this rare Test feat",
-    "description": "Travis Head made history at Adelaide Oval on Saturday, scoring his fifth consecutive Test century against New Zealand. He became only the second batter to make five straight Test hundreds at one venue. His 14th career century took him past 5,000 Test runs and…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/travis-head-scripts-history-becomes-only-the-second-after-kane-williamson-to-achieve-this-rare-test-feat/articleshow/136868080.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136868113/136868113.jpg",
-    "publishedAt": "2026-12-19T03:46:00Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IND vs SL 3rd ODI | Don’t think dew will be a factor at World Cup: Sairaj Bahutule",
-    "description": "Bahutule expects dew not to affect spin bowling during the ODI World Cup scheduled in South Africa as day games. He linked India’s Vizag loss of a 340-run total to difficulty gripping the ball amid dew. Bahutule said Bengaluru had less dew and bowlers practis…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-3rd-odi-dont-think-dew-will-be-a-factor-at-world-cup-sairaj-bahutule/articleshow/136867875.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867911/136867911.jpg",
-    "publishedAt": "2026-12-19T03:41:16Z",
-    "author": "Gaurav Gupta"
-  },
-  {
-    "source": "Ozbargain.com.au",
-    "title": "$10 Off $80+ Spend (Online Only) @ Liquorland",
-    "description": "Advertised on channel 7's cricket broadcast. Not sure when it ends, or if it's state based (viewed from NSW)",
-    "url": "https://www.ozbargain.com.au/node/989609",
-    "image": "https://files.ozbargain.com.au/n/09/989609l.jpg?h=7a6fc243",
-    "publishedAt": "2026-12-19T03:24:48Z",
-    "author": "mickop"
   }
 ]
