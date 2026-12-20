@@ -1,5 +1,41 @@
 window.cricketNews = [
   {
+    "source": "BusinessLine",
+    "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
+    "description": "Pune police said teams have been formed to identify those involved, while the bank assesses the incident and implements remedial measures now",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/92-crore-allegedly-siphoned-from-bank-of-maharashtra-bcci-account-loses-35-crore/article71836476.ece",
+    "image": "https://bl-i.thgim.com/public/migration_catalog/article18221501.ece/alternates/LANDSCAPE_1200/bl10_bmbsp_CybeBL11_05_CYBER.jpg.jpg",
+    "publishedAt": "2026-12-19T23:13:06Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.8.1",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.8.1/",
+    "image": null,
+    "publishedAt": "2026-12-19T22:16:24Z",
+    "author": null
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Broncos Facing Difficult Decision on 2-Time Pro Bowler After Down Season",
+    "description": "The Denver Broncos are 10-3 and a game clear of the Kansas City Chiefs in the AFC West, but their most accomplished wide receiver has seemingly been left behind.\nAnd it could cost him his spot in Denver.\nESPN's Dan Graziano named Courtland Sutton one of 10 ve…",
+    "url": "https://biztoc.com/x/0adfbaf3844a3162",
+    "image": "https://cdn.biztoc.com/0adfbaf3844a3162_s.webp",
+    "publishedAt": "2026-12-19T21:46:25Z",
+    "author": null
+  },
+  {
+    "source": "CNA",
+    "title": "South Africa's Pretorius ruled out of England series with broken thumb",
+    "description": "JOHANNESBURG, Dec 19 : South Africa batsman Lhuan-dre Pretorius will miss the rest of the test series against England after fracturing his right thumb, but will bat if needed in the first test, coach Shukri Conrad said on Saturday.South Africa face an uphill …",
+    "url": "https://www.channelnewsasia.com/sport/south-africas-pretorius-ruled-out-england-series-broken-thumb-6727466",
+    "image": "https://dam.mediacorp.sg/image/upload/s--R4LqTzEY--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T201657Z_1_LYNXMPEMBI0IK_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=rdvuGbNN",
+    "publishedAt": "2026-12-19T20:16:57Z",
+    "author": null
+  },
+  {
     "source": "India Today",
     "title": "BCCI among corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud",
     "description": "Fraudsters siphoned off Rs 9254 crore from multiple accounts at Bank of Maharashtra including one belonging to the BCCI in a cyberattack between December 14 and 17 Pune Cyber Police have registered an FIR and are investigating the case",
@@ -231,42 +267,6 @@ window.cricketNews = [
     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f74d1b32-632c-4951-825c-b6173e0a38bb",
     "image": null,
     "publishedAt": "2026-12-19T07:27:49Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'Found himself in the middle': Cricket Australia CEO backs Mitchell Marsh amid IPL-PSL power struggle",
-    "description": "Cricket Australia chief Todd Greenberg backed Mitchell Marsh’s move from IPL to PSL after his departure from Lucknow Super Giants for a three-year, USD 8.4 million Hyderabad Kingsmen deal. He said players had more choices and CA faced no BCCI pressure. Severa…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_572f2d8a-94be-4e28-ac76-f829d745df6f",
-    "image": null,
-    "publishedAt": "2026-12-19T05:55:00Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Automatic fit': SRH reveal who will replace Travis Head as opener in IPL 2027",
-    "description": "Sunrisers Hyderabad strengthened their batting at the IPL 2027 auction by signing Shai Hope and Shimron Hetmyer. Varun Aaron suggested Hope could partner Abhishek Sharma at the top, with Travis Head set to miss the season. Hope was bought for Rs 3.8 crore and…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/automatic-fit-srh-reveal-who-will-replace-travis-head-as-opener-in-ipl-2027/articleshow/136869851.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136869892/136869892.jpg",
-    "publishedAt": "2026-12-19T05:50:14Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'$50 million for three years’: Virat Kohli offered staggering PSL deal by Hyderabad Kingsmen owner to quit IPL",
-    "description": "Hyderabad Kingsmen owner Fawad Sarwar says he would offer Virat Kohli a $50 million, three-year PSL contract paid upfront, prompting a sharp jibe from Lalit Modi.",
-    "url": "https://www.cricketnews.com/en/cricket/news/virat-kohli-offered-psl-deal-hyderabad-kingsmen-owner-quit-ipl/8936c09fe76828ad9e09c837",
-    "image": "https://s.yimg.com/lo/mysterio/api/c847bcb94ebd014fe330154f8152aeb30749305233b450606eb07acbfcb65c56/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F325530abc834a3189aa4e307f90d92d1",
-    "publishedAt": "2026-12-19T05:49:08Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IND vs SL Live: Rohit, Virat in focus as India face Sri Lanka in series decider",
-    "description": "India vs Sri Lanka Live Score, 3rd ODI: Hello and welcome to our live coverage of the third and final ODI between India and Sri Lanka at the Narendra",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-3rd-odi-2026-match-today-scorecard-shubman-gill-narendra-modi-stadium-weather-forecast-live-streaming/liveblog/136869832.cms",
-    "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
-    "publishedAt": "2026-12-19T05:45:45Z",
     "author": null
   }
 ]
