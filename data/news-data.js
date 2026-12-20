@@ -1,5 +1,149 @@
 window.cricketNews = [
   {
+    "source": "Cricketnews.com",
+    "title": "Highest successful run chases in ODI cricket at Narendra Modi Stadium, Ahmedabad: Full list of records",
+    "description": "With the Narendra Modi Stadium in Ahmedabad being India's largest cricket stadium, it is the hardest to chase here, and here are the hardest successful run chases.",
+    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-odi-narendra-modi-stadium-ahmedabad/360f2b0f383b91e80566f898",
+    "image": "https://s.yimg.com/lo/mysterio/api/c8727807effe44d84dc8d1a6daeef1b9f1ad80d17eb4831e6a4b4d06d210c012/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbc96473deccfcd4383ce0448b86239e1",
+    "publishedAt": "2026-12-19T13:17:41Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Can Joe Root break Sachin Tendulkar's 51 centuries record in Test cricket? Exploring England captain's chances of setting new record",
+    "description": "With Joe Root scoring his 42nd century in the 1st Test against the Proteas, here's a look if the England skipper has any chance of breaking Sachin Tendulkar's record of 51 tons.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8c94c1dc-f8c6-4172-822f-cda41af40009",
+    "image": null,
+    "publishedAt": "2026-12-19T13:08:32Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+    "description": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-12-19T12:58:43Z",
+    "author": "Manasi Pathak"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Virat Kohli vs Gautam Gambhir fight in IPL 2023: ChatGPT appears to decode words exchanged during infamous LSG-RCB match",
+    "description": "The 2023 IPL fight between Virat Kohli and Gautam Gambhir has been infamous for 3 years but now ChatGPT's Astra 6.3 might've decoded ku.",
+    "url": "https://www.cricketnews.com/en/cricket/news/kohli-gambhir-fight-ipl-2023-chatgpt-decode-words-lsg-rcb-match/4a997c9ec1436948cf478510",
+    "image": "https://s.yimg.com/lo/mysterio/api/9c0e30d621e6e71248ba603e93ce70ea9e844a0dc2a73fb803d55448edd50df6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F2b45a80e969939f8a61417771a82ca37",
+    "publishedAt": "2026-12-19T12:03:54Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Unprofessional' 'New low': Fans react to Sunil Gavaskar's 'in my pocket' gesture supposedly aimed at Gautam Gambhir",
+    "description": "Fans are divided over Sunil Gavaskar's viral pocket gesture during the IND vs SL 2nd ODI after chants of 'Gambhir-Gambhir' rang out. Here is the full context...",
+    "url": "https://www.cricketnews.com/en/cricket/news/fans-react-sunil-gavaskar-pocket-gesture-aimed-gautam-gambhir/8736fda0535985214942650e",
+    "image": "https://s.yimg.com/lo/mysterio/api/2ba2afe256470853fe62d3aad8734d1bbca729560e25071e485a766455bd99ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F58d021d32cf196873d9da7b7989045e7",
+    "publishedAt": "2026-12-19T11:24:46Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Essentially Sports",
+    "title": "3x Bills Pro Bowler Wants Josh Allen to Play \"Reckless\" Against Bears Amid Costly Turnovers",
+    "description": "The Buffalo Bills came back from a 17-point deficit to upset the Green Bay Packers in Week 14. Now, as they await the Chicago Bears, former Bills offensive lineman Richie Incognito wants to see the same Josh Allen that helped spark that massive turnaround.",
+    "url": "https://www.essentiallysports.com/nfl-active-news-threex-bills-pro-bowler-wants-josh-allen-to-play-reckless-against-bears-amid-costly-turnovers/",
+    "image": "https://s.yimg.com/lo/mysterio/api/56c4db6fb548f6582a3ce3aa36b6538942978a95803568ca8e3b2bee0bfb1f98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Ffd494153461d6f55a8c2338e8d2751b1.jpg",
+    "publishedAt": "2026-12-19T10:40:15Z",
+    "author": "Dhruv Singh"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "England extends lead to 409 as Root scores a half-century in 1st test against South Africa",
+    "description": "JOHANNESBURG (AP) — England aimed to bat out South Africa in the first cricket test with captain Joe Root scoring a half-century and extending the tourists' lead to 409 on Saturday.Root, resuming on 20, moved to a patient 60 off 108 balls and Jordan Cox was n…",
+    "url": "https://sports.yahoo.com/cricket/articles/england-extends-lead-409-root-103721778.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/aa6179bb6f689db224814d40404b6ab4a790b203d4035e05911cbd0caba7f088/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fc8d5d1602b4d0b37f7ed495c85d1dbfb.jpg",
+    "publishedAt": "2026-12-19T10:37:21Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Marco Jansen left us in the lurch': Upset Ricky Ponting holds back on SA star's PBKS exit, backs Nikhil Chaudhary in IPL",
+    "description": "PBKS coach Ricky Ponting says Marco Jansen left Punjab Kings 'in the lurch' and reveals he hasn't heard from him, while backing Nikhil Chaudhary as Stoinis cover.",
+    "url": "https://www.cricketnews.com/en/cricket/news/marco-jansen-upset-ricky-ponting-pbks-exit-nikhil-chaudhary-ipl/0f99b35fc0289c568b4357a2",
+    "image": "https://s.yimg.com/lo/mysterio/api/c87938b4a062896bdd11ad5797abc5fcb3eb48d7b23b87656c86664e83718768/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F11cca5c90859a102f26f9cf9c856b0ab",
+    "publishedAt": "2026-12-19T10:05:05Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "The Times of India",
+    "title": "BCCI ethics officer seeks PCA's reply to allegations of irregularities in Bathinda and Amritsar stadium land deals as ED examines suspected overpricing and transactions worth Rs 77.99 crore",
+    "description": "Ombudsman Arun Mishra notified PCA to answer complaints alleging irregularities in Bathinda and Amritsar land purchases. Notice gave PCA ten days to respond, with the matter scheduled for January 4, 2027. Complaints sought inquiry, audit, suspension of office…",
+    "url": "https://timesofindia.indiatimes.com/city/chandigarh/bcci-ethics-officer-seeks-pcas-reply-to-allegations-of-irregularities-in-bathinda-and-amritsar-stadium-land-deals-as-ed-examines-suspected-overpricing-and-transactions-worth-rs-77-99-crore/articleshow/136873154.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136873278/136873278.jpg",
+    "publishedAt": "2026-12-19T09:35:11Z",
+    "author": "Neel Kamal"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Unique pick-up': Ricky Ponting decodes Vaibhav Sooryavanshi's batting technique",
+    "description": "Commenting on the Australia-New Zealand Test, Ricky Ponting praised Vaibhav Sooryavanshi’s power and six-hitting, noting his bat lift and recalling the six off Mohammed Siraj on his IPL debut. He said Sooryavanshi was not yet ready for India’s January-Februar…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/unique-pick-up-ricky-ponting-decodes-vaibhav-sooryavanshis-batting-technique/articleshow/136873077.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136873146/136873146.jpg",
+    "publishedAt": "2026-12-19T09:26:07Z",
+    "author": "Pranav Shukla"
+  },
+  {
+    "source": "The Times of India",
+    "title": "The Man Who Walked Away",
+    "description": "medium nocaption South African player Marco Jansen did IPL a great favour when, at 26, with a lifetime of riches ahead of him, he retired from the",
+    "url": "https://timesofindia.indiatimes.com/toi-plus/sports/the-man-who-walked-away/articleshow/136872217.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872536/136872536.jpg",
+    "publishedAt": "2026-12-19T08:50:56Z",
+    "author": "Anand Vasu"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Vijay Hazare Trophy: Rishabh Pant sends strong message to selectors with a century",
+    "description": "Pant scored 112 from 82 balls for Delhi against Rajasthan in the Vijay Hazare match. He hit fours and six sixes at number four as Delhi posted 376 for nine. The century strengthens Pant's bid as India consider a left-handed batter for India's middle order. Se…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vijay-hazare-trophy-rishabh-pant-sends-strong-message-to-selectors-with-a-century/articleshow/136872339.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872377/136872377.jpg",
+    "publishedAt": "2026-12-19T08:36:55Z",
+    "author": "Amit Kumar"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "India wins the toss and will bowl against Sri Lanka in deciding cricket ODI match",
+    "description": "AHMEDEBAD, India (AP) — Shubman Gill won the toss and India opted to bowl against Sri Lanka in the third and deciding one-day cricket international on Saturday.India has opted for an unchanged side for this deciding game.",
+    "url": "https://sports.yahoo.com/cricket/articles/india-wins-toss-bowl-against-082813651.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+    "publishedAt": "2026-12-19T08:28:13Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "BCCI secretary promises improved fan experience in 13 venues of IPL 2027",
+    "description": "The focus ahead of IPL 2027 will be on providing a pleasant fan experience whether it is the general stands or hospitality areas",
+    "url": "https://www.thehindubusinessline.com/news/sports/bcci-secretary-promises-improved-fan-experience-in-13-venues-of-ipl-2027/article71834274.ece",
+    "image": "https://bl-i.thgim.com/public/incoming/srthco/article71834501.ece/alternates/LANDSCAPE_1200/th19-ipl-base-pGN6GUVKOV.3.jpg.jpg",
+    "publishedAt": "2026-12-19T08:01:47Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'Don't change his game': Wasim Akram's advice to India coaches on Vaibhav Sooryavanshi",
+    "description": "15-year-old Vaibhav Sooryavanshi has taken the cricket world by storm, and Wasim Akram believes India must resist the temptation to turn him into a different kind of batter. The former Pakistan captain explains why the teenager's fearless approach should be l…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4c83e631-b382-4a43-8c17-a7bd0b79b005",
+    "image": null,
+    "publishedAt": "2026-12-19T08:01:00Z",
+    "author": null
+  },
+  {
+    "source": "Rediff.com",
+    "title": "Sanju Samson's quiet support helps Kerala fisherman's son win Khelo India gold",
+    "description": "Kerala sprinter Athul T M, son of a fisherman and supported by India cricketer Sanju Samson's Foundation, overcame a hamstring injury to win the men's 100m gold at the Khelo India Youth Games 2026.",
+    "url": "https://www.rediff.com/sports/report/sanju-samson-quiet-support-helps-fishermans-son-athul-win-khelo-india-gold/20261219.htm",
+    "image": "https://im.rediff.com/1600-900/sports/2026/dec/19samson-athul.jpg",
+    "publishedAt": "2026-12-19T08:00:58Z",
+    "author": "REDIFF SPORTS"
+  },
+  {
     "source": "The Times of India",
     "title": "'Ticks neither box': Ex-India cricketer questions MI’s Rs 28 crore gamble on Matheesha Pathirana",
     "description": "Mumbai Indians paid Rs 28 crore for Matheesha Pathirana at the IPL 2027 auction in Goa, prompting India batter Sadagoppan Ramesh to question the price because of Pathirana’s injuries and limited IPL 2026 involvement. After hamstring surgery and missing much o…",
@@ -124,60 +268,6 @@ window.cricketNews = [
     "image": "https://files.ozbargain.com.au/n/09/989609l.jpg?h=7a6fc243",
     "publishedAt": "2026-12-19T03:24:48Z",
     "author": "mickop"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Dodgy YouTube stream': Sonny Baker reveals how he tracked his Rs 24 crore IPL deal",
-    "description": "Baker learned Delhi Capitals had spent Rs 24 crore on him at the IPL 2027 auction while watching a YouTube stream in his hotel room, having found no TV coverage. He called auction prices a reflection of team requirements and player skill, not always a measure…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/dodgy-youtube-stream-sonny-baker-reveals-how-he-tracked-his-rs-24-crore-ipl-deal/articleshow/136867579.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867614/136867614.jpg",
-    "publishedAt": "2026-12-19T03:17:53Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "The Times of India",
-    "title": "IND vs SL 3rd ODI | Runs aplenty, answers scarce: India face big test in Sri Lanka series decider",
-    "description": "The three-match series is locked at 1-1, setting up an intriguing decider. Sri Lanka won the opener at Visakhapatnam by six wickets after chasing down 341 with seven overs to spare, before India bounced back with a commanding 96-run victory in Bengaluru on We…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-3rd-odi-runs-aplenty-answers-scarce-india-face-big-test-in-sri-lanka-series-decider/articleshow/136867721.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867757/136867757.jpg",
-    "publishedAt": "2026-12-19T03:17:37Z",
-    "author": "Gaurav Gupta"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Don't change his game': Wasim Akram's advice to India coaches on Vaibhav Sooryavanshi",
-    "description": "15-year-old Vaibhav Sooryavanshi has taken the cricket world by storm, and Wasim Akram believes India must resist the temptation to turn him into a different kind of batter. The former Pakistan captain explains why the teenager's fearless approach should be l…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/dont-change-his-game-wasim-akrams-advice-to-india-coaches-on-vaibhav-sooryavanshi/articleshow/136867216.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867254/136867254.jpg",
-    "publishedAt": "2026-12-19T02:31:54Z",
-    "author": "Tanuj Lakhina"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Alzarri Joseph creates history as Gulf Giants storm into ILT20 final",
-    "description": "Alzarri Joseph picked up four wickets for 31 runs to take his season tally to 22 wickets, the highest by any bowler in a single edition of the tournament. Akeal Hosein also played a key role with three wickets for just 13 runs as the Capitals were bowled out …",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/alzarri-joseph-creates-history-as-gulf-giants-storm-into-ilt20-final/articleshow/136866506.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136866531/136866531.jpg",
-    "publishedAt": "2026-12-19T01:05:18Z",
-    "author": "TOI Sports Desk"
-  },
-  {
-    "source": "The Times of India",
-    "title": "‘IPL like a grandfather, has no competition’: Bhaji on why PSL cannot challenge IPL",
-    "description": "Harbhajan Singh dismissed suggestions that the Pakistan Super League (PSL) poses a threat to the Indian Premier League (IPL), calling the Indian competition \"an ocean\" with no competition. The former India cricketer says the IPL does not depend on overseas st…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-like-a-grandfather-has-no-competition-harbhajan-singh-on-why-psl-cannot-challenge-ipl/articleshow/136827175.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136827386/136827386.jpg",
-    "publishedAt": "2026-12-19T00:30:00Z",
-    "author": "Pratyush Raj"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Found himself in the middle': CA CEO backs Mitchell Marsh amid IPL-PSL power struggle",
-    "description": "Cricket Australia chief Todd Greenberg backed Mitchell Marsh’s move from IPL to PSL after his departure from Lucknow Super Giants for a three-year, USD 8.4 million Hyderabad Kingsmen deal. He said players had more choices and CA faced no BCCI pressure. Severa…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/found-himself-in-the-middle-cricket-australia-ceo-backs-mitchell-marsh-amid-ipl-psl-power-struggle/articleshow/136858907.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136858998/136858998.jpg",
-    "publishedAt": "2026-12-19T00:25:00Z",
-    "author": "Hijam Raju Singh"
   }
 ]
 ;
