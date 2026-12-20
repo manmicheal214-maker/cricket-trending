@@ -1,5 +1,32 @@
 window.cricketNews = [
   {
+    "source": "The Times of India",
+    "title": "Alzarri Joseph creates history as Gulf Giants storm into ILT20 final",
+    "description": "Alzarri Joseph picked up four wickets for 31 runs to take his season tally to 22 wickets, the highest by any bowler in a single edition of the tournament. Akeal Hosein also played a key role with three wickets for just 13 runs as the Capitals were bowled out …",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/alzarri-joseph-creates-history-as-gulf-giants-storm-into-ilt20-final/articleshow/136866506.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136866531/136866531.jpg",
+    "publishedAt": "2026-12-19T01:05:18Z",
+    "author": "TOI Sports Desk"
+  },
+  {
+    "source": "The Times of India",
+    "title": "‘IPL like a grandfather, has no competition’: Bhaji on why PSL cannot challenge IPL",
+    "description": "Harbhajan Singh dismissed suggestions that the Pakistan Super League (PSL) poses a threat to the Indian Premier League (IPL), calling the Indian competition \"an ocean\" with no competition. The former India cricketer says the IPL does not depend on overseas st…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-like-a-grandfather-has-no-competition-harbhajan-singh-on-why-psl-cannot-challenge-ipl/articleshow/136827175.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136827386/136827386.jpg",
+    "publishedAt": "2026-12-19T00:30:00Z",
+    "author": "Pratyush Raj"
+  },
+  {
+    "source": "The Times of India",
+    "title": "'Found himself in the middle': CA CEO backs Mitchell Marsh amid IPL-PSL power struggle",
+    "description": "Cricket Australia chief Todd Greenberg backed Mitchell Marsh’s move from IPL to PSL after his departure from Lucknow Super Giants for a three-year, USD 8.4 million Hyderabad Kingsmen deal. He said players had more choices and CA faced no BCCI pressure. Severa…",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/found-himself-in-the-middle-cricket-australia-ceo-backs-mitchell-marsh-amid-ipl-psl-power-struggle/articleshow/136858907.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136858998/136858998.jpg",
+    "publishedAt": "2026-12-19T00:25:00Z",
+    "author": "Hijam Raju Singh"
+  },
+  {
     "source": "Dailymail.com",
     "title": "Sacked cricket chief banned for telling female colleague she had a 'big bum' on 'boozy night out' and asking woman to sit on his lap",
     "description": "Sacked Middlesex chief executive Andrew Cornish has been handed a ban from cricket after telling one female colleague she had a 'big bum' and asking another to sit on his knee.",
@@ -88,24 +115,6 @@ window.cricketNews = [
     "image": "https://dam.mediacorp.sg/image/upload/s--PRckg4Na--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T164544Z_1_LYNXNPEMBH1NH_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=WynTQPMP",
     "publishedAt": "2026-12-18T16:42:41Z",
     "author": null
-  },
-  {
-    "source": "Human Rights Watch",
-    "title": "ICC Unseals Venezuela Arrest Warrants",
-    "description": "Click to expand Image\n \n\n\n\n \n \n \n\n \n \n \n \n The International Criminal Court (ICC) is seen in The Hague, Netherlands, November 7, 2019. \n © 2019 AP Photo/Peter Dejong, File\n \n \n\n\n \n(New York) – International Criminal Court judges on December 17, 2026 unsealed …",
-    "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
-    "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2020/12/202012global_icc_building.jpg?h=310ac57c&itok=SoWVISGC",
-    "publishedAt": "2026-12-18T15:45:22Z",
-    "author": "Federico Borello"
-  },
-  {
-    "source": "Slickdeals.net",
-    "title": "Cricket Wireless 128GB Apple iPhone 16e (Locked) + 3 Months of Supreme Unlimited Plan for $180 WITH PORT IN",
-    "description": "Cricket Wireless deal is back again. \n128GB Apple iPhone 16e (Locked) + 3 Months Supreme Unlimited Plan for $180 WITH PORT IN \n \nI also see a $25 discount on the service since Im an existing customer...",
-    "url": "https://slickdeals.net/f/20554869-cricket-wireless-128gb-apple-iphone-16e-locked-3-months-of-supreme-unlimited-plan-for-180-with-port-in",
-    "image": "https://slickdeals.net/attachment/2/5/4/6/2/4/450x450/22993983.thumb",
-    "publishedAt": "2026-12-18T15:26:39Z",
-    "author": "OnePlus7pro"
   }
 ]
 ;
