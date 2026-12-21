@@ -1,5 +1,221 @@
 [
   {
+    "source": "YouTube",
+    "title": "Virat Kohli की Fitness का राज! 2008 से नहीं खाया अन्न का दाना? Jay Shah का बड़ा खुलासा | BCCI",
+    "description": "Virat Kohli की Fitness का राज! 2008 से नहीं खाया अन्न का दाना? Jay Shah का बड़ा खुलासा | BCCIyoutube.com",
+    "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5luId1nH4VU",
+    "image": null,
+    "publishedAt": "2026-12-20T14:43:30Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Will Hardik Pandya be available for full IPL 2027 season? PBKS coach gives key update on injured star",
+    "description": "With Hardik Pandya already being seen as a game-changer for the Punjab Kings, bowling coach Paras Mhambray has a new update on the injured star.",
+    "url": "https://www.cricketnews.com/en/cricket/news/will-hardik-pandya-available-full-ipl-2027-season-pbks-coach-update/90d974aaec65bf9a4de0a02c",
+    "image": "https://s.yimg.com/lo/mysterio/api/fe81368dee5708c15d343a8c4e4e455d2528d50dce85f7ecd4b0269b1df067dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F77524144360ae5ce8ee28236e3073104",
+    "publishedAt": "2026-12-20T14:15:24Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.9.1",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.9.1/",
+    "image": null,
+    "publishedAt": "2026-12-20T14:03:39Z",
+    "author": null
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
+    "description": "Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.",
+    "url": "https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130",
+    "image": "https://live-production.wcms.abc-cdn.net.au/ef99a515d1d4930642296ce8e89f4b55?impolicy=wcms_crop_resize&cropH=2302&cropW=4092&xPos=0&yPos=153&width=862&height=485",
+    "publishedAt": "2026-12-20T14:03:01Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "India cricket board says funds recovered after bank cyberattack",
+    "description": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2015/02/4d54c8307aa04ed7b6462b530682e6c3_18.jpeg?resize=1200%2C675",
+    "publishedAt": "2026-12-20T13:01:20Z",
+    "author": "AFP"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Don't want to be in the wrong basket with wrong people': Glenn Phillips outright rejects PSL offer to stay in IPL with GT",
+    "description": "With PSL successfully poaching multiple top players from the IPL, New Zealand batter Glenn Philips has outright rejected their attempts.",
+    "url": "https://www.cricketnews.com/en/cricket/news/glenn-phillips-outright-rejects-psl-offer-stay-ipl-gt/72889c24e3fd15e6fe814bee",
+    "image": "https://s.yimg.com/lo/mysterio/api/f0241059fc94a15ac05a49f5ef07e51eba5d4af37e6d448755c3ecfcab041533/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fcbae5e7c89c179879a613e38e9563e60",
+    "publishedAt": "2026-12-20T12:53:42Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Business Standard",
+    "title": "Vedanta chairman announces ₹1 trn Bihar investment plan, backs IPL team",
+    "description": "Vedanta plans to invest up to ₹1 lakh crore in a Bihar manufacturing facility and explore critical mineral reserves, while also backing a proposed IPL team for the state.",
+    "url": "https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/20/full/1795198515-8545.jpg",
+    "publishedAt": "2026-12-20T12:32:51Z",
+    "author": "Press Trust of India"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Ukraine strikes Putin's prized £3billion Crimea bridge in another attack as more than 200 drones and missiles batter pivotal crossing",
+    "description": "More than 200 drones and missiles thundered down on the vital £3billion Crimean Bridge overnight, the main 12-mile lifeline between Russia and the annexed Black Sea peninsula.",
+    "url": "https://www.dailymail.com/news/article-16383407/Ukraine-strikes-Putins-prized-3billion-Crimea-bridge-attack-200-drones-missiles-batter-pivotal-crossing.html",
+    "image": "https://i.dailymail.com/1s/2026/12/20/12/113162441-0-Damage_is_seen_to_the_bridge_after_an_attack_in_November_collaps-a-25_1797768099759.jpg",
+    "publishedAt": "2026-12-20T12:04:49Z",
+    "author": "Jake Holden, Will Stewart"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.9.0",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.9.0/",
+    "image": null,
+    "publishedAt": "2026-12-20T11:59:02Z",
+    "author": null
+  },
+  {
+    "source": "The Punch",
+    "title": "Jonathan, Diri pay last respects to ex-minister Isoun",
+    "description": "Goodluck Jonathan and Governor Douye Diri joined mourners at the Isoun funeral in Odi, Bayelsa, honouring the former science minister who died aged 87.\n\nRead More: https://punchng.com/jonathan-diri-pay-last-respects-to-ex-minister-isoun/",
+    "url": "https://punchng.com/jonathan-diri-pay-last-respects-to-ex-minister-isoun/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/20120846/328169-1_1797764926-1080x630.webp",
+    "publishedAt": "2026-12-20T11:25:20Z",
+    "author": "LInus Effiong"
+  },
+  {
+    "source": "B3ta.com",
+    "title": "Well, batter me backwards",
+    "description": "and fuck my conveniently meat-based hat. Quarter of a century on this place. Happy b3taday to me!\n\nHere's one of my earliest wordplay images, conceived over 10, maybe 20 wine-powered minutes.",
+    "url": "https://b3ta.com/board/11433872",
+    "image": "https://f0p.co.uk/bearyfairy.jpg",
+    "publishedAt": "2026-12-20T10:50:51Z",
+    "author": "witchy"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "England back in control of first test against South Africa after dangerous Ackerman falls for 124",
+    "description": "JOHANNESBURG, South Africa (AP) — England got the crucial wicket of the aggressive Marques Ackerman and left South Africa on 229-4 on the fourth day of the first cricket test on Sunday.South Africa still needed 322 runs for an improbable victory with captain …",
+    "url": "https://sports.yahoo.com/cricket/articles/england-back-control-first-test-104712067.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/815e4fccf3d302464245846a97ae1b260650aaeff2f46c4d6bd167bdd5989a73/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F1e6521a804c3deca96f98187e8d864e9.jpg",
+    "publishedAt": "2026-12-20T10:47:12Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "BBC News",
+    "title": "Tribe hits Jersey record in Italy World Cup qualifier win",
+    "description": "Jersey beat Italy by 19 runs as Zak Tribe breaks sets the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
+    "url": "https://www.bbc.com/sport/cricket/articles/cxnv4v9pev74o",
+    "image": "https://s.yimg.com/lo/mysterio/api/dee5c1ab6578a176abe255a334e25438ef5e4f435f06138f2d38753f3d05a108/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fad813280582c173880376afc1ca7cc27.jpg",
+    "publishedAt": "2026-12-20T10:14:40Z",
+    "author": "Brent Pilnick BBC Sport"
+  },
+  {
+    "source": "BBC News",
+    "title": "Zak Tribe breaks brother's record in Jersey win over Italy",
+    "description": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7ae6/live/d673fad0-fc59-11f1-9f6d-4559d999607c.jpg",
+    "publishedAt": "2026-12-20T10:14:36Z",
+    "author": "Brent Pilnick"
+  },
+  {
+    "source": "Deccan Chronicle",
+    "title": "IPL 2027: Hardik Pandya Nearing Full Fitness, Says PBKS Bowling Coach Mhambrey",
+    "description": "Pandya has not played any competitive cricket since leading Mumbai Indians in the 2026 IPL and has suffered fresh injury setbacks on multiple occasions",
+    "url": "https://www.deccanchronicle.com/sports/ipl-2027-hardik-pandya-nearing-full-fitness-says-pbks-bowling-coach-mhambrey-2015747",
+    "image": "https://www.deccanchronicle.com/h-upload/2026/12/20/2129080-la-3301521.webp",
+    "publishedAt": "2026-12-20T10:02:45Z",
+    "author": "Pti"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Vijay Hazare Trophy: SKY returns, but asks Sarfaraz Khan to continue as Mumbai captain",
+    "description": "Ahmedabad: Prolific first-class batter Sarfaraz Khan will continue to lead Mumbai in the ongoing Vijay Hazare Trophy even after India's 2026 T20 World Cup-winning captain Suryakumar Yadav has joined the team in Bengaluru after recovering from a niggle, TOI ha…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ada814ce-5feb-4e7d-a403-eb0085b48c03",
+    "image": null,
+    "publishedAt": "2026-12-20T09:51:00Z",
+    "author": null
+  },
+  {
+    "source": "Business Standard",
+    "title": "BCCI says no financial loss after Bank of Maharashtra cyber fraud",
+    "description": "The BCCI said Bank of Maharashtra had reversed the entire ₹3.92 crore debited from its account during the cyber attack, resulting in no financial loss to the board",
+    "url": "https://www.business-standard.com/cricket/news/bcci-says-no-financial-loss-after-bank-of-maharashtra-cyber-fraud-126122000317_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/10/full/1786345821-4676.jpg",
+    "publishedAt": "2026-12-20T08:53:26Z",
+    "author": "Barkha Mathur"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+    "description": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2262659915-1797751206.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-20T07:43:34Z",
+    "author": "Al Jazeera Staff"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Rs 138 crore! Travis Head offered record-breaking deal by PSL franchise Multan Sultans",
+    "description": "Australia batter Travis Head has reportedly received an offer from Multan Sultans worth AUD 23.2 million. If accepted, the deal would run across three years, begin in 2028 and set a franchise cricket record. Broadcaster 7Cricket said the offer came from the t…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5ba23380-a267-43c1-8f5c-9bc4c5687878",
+    "image": null,
+    "publishedAt": "2026-12-20T07:33:00Z",
+    "author": null
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Character, conviction: Gautam Gambhir breaks silence after ODI series win over Sri Lanka",
+    "description": "India head coach Gautam Gambhir praised his team's character and collective effort after India recovered from an opening defeat to beat Sri Lanka 2-1 in the three-match ODI series. In his first public comments since a controversial press conference in Christc…",
+    "url": "https://m.economictimes.com/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka/articleshow/136891402.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-61154,resizemode-75,msid-136891402/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka.jpg",
+    "publishedAt": "2026-12-20T07:30:15Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Who are the 20 players in contention for India's 2027 ODI World Cup squad?",
+    "description": "Captain Shubman Gill confirms India have narrowed their 2027 ODI World Cup pool to 20 players, while Test regulars are set to miss the Zimbabwe ODI series.",
+    "url": "https://www.cricketnews.com/en/cricket/news/20-players-contention-india-2027-odi-world-cup-squad/3a014a085ff5cc0245cc0b64",
+    "image": "https://s.yimg.com/lo/mysterio/api/971c7000f5642d7d68e92b3cd88665b0f08a454e431ed340cee3b5dae32c12f9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffafb148a4448295734441bac8681c328",
+    "publishedAt": "2026-12-20T07:09:17Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "CNA",
+    "title": "Australia's Head offered record PSL deal by Multan Sultans, reports say",
+    "description": "Dec 20 : Australia batter Travis Head has been offered a three-year contract worth A$23.2 million ($15 million) by Pakistan Super League (PSL) franchise Multan Sultans from 2028, in what would be the richest deal in franchise cricket history, Australian media…",
+    "url": "https://www.channelnewsasia.com/sport/australias-head-offered-record-psl-deal-multan-sultans-reports-say-6727781",
+    "image": "https://dam.mediacorp.sg/image/upload/s--EWoZFFWh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-20T063500Z_1_LYNXMPEMBJ03F_RTROPTP_3_CRICKET-AUSTRALIA-HEAD.JPG?itok=js-PzE-S",
+    "publishedAt": "2026-12-20T06:35:00Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+    "description": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZV8FD__v1__HighRes__CricketIndSriOdi-1797743796_11355f-1797744380.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-12-20T05:44:55Z",
+    "author": null
+  },
+  {
+    "source": "Business Standard",
+    "title": "BCCI, state scheme accounts hit in ₹92 cr Bank of Maharashtra cyber fraud",
+    "description": "The fraud took place between December 14 and 17, during which the accused allegedly compromised the bank's system and transferred funds from two major accounts",
+    "url": "https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-04/26/full/1714122090-8954.jpg",
+    "publishedAt": "2026-12-20T05:44:06Z",
+    "author": "Press Trust of India"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "Top 10 most attended cricket matches in India & worldwide",
     "description": "The IND vs SL 3rd ODI in Ahmedabad drew 95,803 fans. Check the top 10 most attended cricket matches in India and worldwide across Tests, ODIs, and T20s.",
@@ -52,221 +268,5 @@
     "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/bf74ec50-d39b-4e9b-8b65-6a9266713223_1797711308337_wusN_1797711312252_qBMe_4080f389-10ee-4291-a2e9-ad46e33466a6_aAUe.png",
     "publishedAt": "2026-12-20T00:53:06Z",
     "author": "Shivam Shukla"
-  },
-  {
-    "source": "La Repubblica",
-    "title": "ICC vice-president Aitala: “We will not let those who commit crimes write history”",
-    "description": "The vice-president of the International Criminal Court, who received the European Parliament’s Sakharov Prize in Strasbourg alongside his colleagues, speaks about US sanctions, the need for European support and the Court’s determination to resist pressure",
-    "url": "https://www.repubblica.it/en/world/2026/12/15/news/aitala_icc_it_will_not_be_those_who_commit_crimes_who_write_history_we_at_the_court_will_prevent_that-425797707/",
-    "image": "https://www.repstatic.it/content/nazionale/img/2026/12/15/174306486-dda3049a-caba-48d0-aef0-16ca64318ef2.jpg",
-    "publishedAt": "2026-12-20T00:00:00Z",
-    "author": "Redazione Repubblica.it"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
-    "description": "Pune police said teams have been formed to identify those involved, while the bank assesses the incident and implements remedial measures now",
-    "url": "https://www.thehindubusinessline.com/money-and-banking/92-crore-allegedly-siphoned-from-bank-of-maharashtra-bcci-account-loses-35-crore/article71836476.ece",
-    "image": "https://bl-i.thgim.com/public/migration_catalog/article18221501.ece/alternates/LANDSCAPE_1200/bl10_bmbsp_CybeBL11_05_CYBER.jpg.jpg",
-    "publishedAt": "2026-12-19T23:13:06Z",
-    "author": "PTI"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "python-lcms2 0.8.1",
-    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
-    "url": "https://pypi.org/project/python-lcms2/0.8.1/",
-    "image": null,
-    "publishedAt": "2026-12-19T22:16:24Z",
-    "author": null
-  },
-  {
-    "source": "Biztoc.com",
-    "title": "Broncos Facing Difficult Decision on 2-Time Pro Bowler After Down Season",
-    "description": "The Denver Broncos are 10-3 and a game clear of the Kansas City Chiefs in the AFC West, but their most accomplished wide receiver has seemingly been left behind.\nAnd it could cost him his spot in Denver.\nESPN's Dan Graziano named Courtland Sutton one of 10 ve…",
-    "url": "https://biztoc.com/x/0adfbaf3844a3162",
-    "image": "https://cdn.biztoc.com/0adfbaf3844a3162_s.webp",
-    "publishedAt": "2026-12-19T21:46:25Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "South Africa's Pretorius ruled out of England series with broken thumb",
-    "description": "JOHANNESBURG, Dec 19 : South Africa batsman Lhuan-dre Pretorius will miss the rest of the test series against England after fracturing his right thumb, but will bat if needed in the first test, coach Shukri Conrad said on Saturday.South Africa face an uphill …",
-    "url": "https://www.channelnewsasia.com/sport/south-africas-pretorius-ruled-out-england-series-broken-thumb-6727466",
-    "image": "https://dam.mediacorp.sg/image/upload/s--R4LqTzEY--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T201657Z_1_LYNXMPEMBI0IK_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=rdvuGbNN",
-    "publishedAt": "2026-12-19T20:16:57Z",
-    "author": null
-  },
-  {
-    "source": "India Today",
-    "title": "BCCI among corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud",
-    "description": "Fraudsters siphoned off Rs 9254 crore from multiple accounts at Bank of Maharashtra including one belonging to the BCCI in a cyberattack between December 14 and 17 Pune Cyber Police have registered an FIR and are investigating the case",
-    "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
-    "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bcci-account-hit-as-fraudsters-siphon-off-rs-92-crore-from-bank-of-maharashtra-190537883-16x9_0.png?VersionId=54EYZBpQI9IHu6z29Dgf.ColXtA6nzJP&size=1280:720",
-    "publishedAt": "2026-12-19T18:26:42Z",
-    "author": "India Today News Desk"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "python-lcms2 0.8.0",
-    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
-    "url": "https://pypi.org/project/python-lcms2/0.8.0/",
-    "image": null,
-    "publishedAt": "2026-12-19T18:25:59Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed",
-    "description": "While India won the third ODI by 9 wickets, their fielding woes continue with Rohit Sharma adding himself to the list.",
-    "url": "https://www.cricketnews.com/en/cricket/news/most-dropped-catches-odi-2023-listed/10e24ac5995046421095f840",
-    "image": "https://s.yimg.com/lo/mysterio/api/d1cec25d827fdb540cc77e84fbf3d1c91e4d8f8960f0d4a4461f22f216b56423/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0066fa242b740f5fb6baf7812cb7af4b",
-    "publishedAt": "2026-12-19T17:56:41Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "Cricket whites: Why parents deserve an end-of-season trophy too – Glenn Dwight",
-    "description": "OPINION: Who decided white was the best colour for a sport that involves running on grass?",
-    "url": "https://www.nzherald.co.nz/the-country/news/cricket-whites-why-parents-deserve-an-end-of-season-trophy-too-glenn-dwight/premium/ZROVMVGPABCCFJ2CV2IWC3GBTE/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/FGL3GQ56FVDSFLIZJHAWMP6VRM.jpg?auth=930614c96df6795c8dd1be69d006e0365fa585249e4aaa762fd3100ae3c0ae16",
-    "publishedAt": "2026-12-19T16:30:00Z",
-    "author": "Glenn Dwight"
-  },
-  {
-    "source": "CNA",
-    "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka",
-    "description": "Dec 19 : Captain Shubman Gill and Virat Kohli struck unbeaten centuries as India cruised to a nine-wicket victory over Sri Lanka in the third one-day international on Saturday to clinch the series 2-1Chasing 312, Gill led India's charge despite the early dism…",
-    "url": "https://www.channelnewsasia.com/sport/gill-kohli-tons-seal-indias-odi-series-win-over-sri-lanka-6727301",
-    "image": "https://dam.mediacorp.sg/image/upload/s--FqOY_iTd--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-19T161218Z_1_LYNXMPEMBI0DR_RTROPTP_3_CRICKET-ODI-AUS-IND.JPG?itok=zNgUgQJ3",
-    "publishedAt": "2026-12-19T16:12:18Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'Unique pick-up': Ricky Ponting decodes Vaibhav Sooryavanshi's batting technique",
-    "description": "Commenting on the Australia-New Zealand Test, Ricky Ponting praised Vaibhav Sooryavanshi’s power and six-hitting, noting his bat lift and recalling the six off Mohammed Siraj on his IPL debut. He said Sooryavanshi was not yet ready for India’s January-Februar…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a9adca1f-e19f-45b9-9bea-731345cc3a76",
-    "image": null,
-    "publishedAt": "2026-12-19T14:55:00Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Joe Root has injury scare after hitting another century for England against South Africa",
-    "description": "JOHANNESBURG (AP) — England captain Joe Root shook off an injury scare after his unbeaten 148 left South Africa a would-be record-breaking chase of 551 runs on Day 3 of the first cricket test Saturday.Root hobbled off the field with what appeared to be a twis…",
-    "url": "https://sports.yahoo.com/cricket/articles/joe-root-injury-scare-hitting-144507870.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/3570d4448ce41349a46c28dab0c32e33dcd3e5ea4c96268ec4f8e170234194aa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Facd56348ec2e665509a1067e0f9722a4.jpg",
-    "publishedAt": "2026-12-19T14:45:07Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Sheffunitedway.co.uk",
-    "title": "West Bromwich Albion 2-0 Sheffield United: Baggies Batter Blades Before Christmas",
-    "description": "Sheffield United suffered a 2-0 defeat away at West Bromwich Albion on Friday night in the EFL Championship.Harry Whitwell opened the scoring early on in the contest, while Rabby Nzingoula extended th...",
-    "url": "https://sheffunitedway.co.uk/2026/12/19/west-bromwich-albion-2-0-sheffield-united-baggies-batter-blades-before-christmas/",
-    "image": "https://s.yimg.com/lo/mysterio/api/aa1f29d4c6cabd76641bd012a562f600f1551621bc52dbeeb980d42584ba83a6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsheff_united_way_articles_864%2F2cc33fab01461310920ebd0545b8d0a9.jpg",
-    "publishedAt": "2026-12-19T14:31:00Z",
-    "author": "Sheff United Way"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Highest successful run chases in ODI cricket at Narendra Modi Stadium, Ahmedabad: Full list of records",
-    "description": "With the Narendra Modi Stadium in Ahmedabad being India's largest cricket stadium, it is the hardest to chase here, and here are the hardest successful run chases.",
-    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-odi-narendra-modi-stadium-ahmedabad/360f2b0f383b91e80566f898",
-    "image": "https://s.yimg.com/lo/mysterio/api/c8727807effe44d84dc8d1a6daeef1b9f1ad80d17eb4831e6a4b4d06d210c012/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbc96473deccfcd4383ce0448b86239e1",
-    "publishedAt": "2026-12-19T13:17:41Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Can Joe Root break Sachin Tendulkar's 51 centuries record in Test cricket? Exploring England captain's chances of setting new record",
-    "description": "With Joe Root scoring his 42nd century in the 1st Test against the Proteas, here's a look if the England skipper has any chance of breaking Sachin Tendulkar's record of 51 tons.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8c94c1dc-f8c6-4172-822f-cda41af40009",
-    "image": null,
-    "publishedAt": "2026-12-19T13:08:32Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-    "description": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
-    "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250408__39KE9KA__v1__HighRes__CricketIndIplT20PunjabChennai-1797683501_589773-1797683786.jpg?resize=1200%2C630&quality=80",
-    "publishedAt": "2026-12-19T12:58:43Z",
-    "author": "Manasi Pathak"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Virat Kohli vs Gautam Gambhir fight in IPL 2023: ChatGPT appears to decode words exchanged during infamous LSG-RCB match",
-    "description": "The 2023 IPL fight between Virat Kohli and Gautam Gambhir has been infamous for 3 years but now ChatGPT's Astra 6.3 might've decoded ku.",
-    "url": "https://www.cricketnews.com/en/cricket/news/kohli-gambhir-fight-ipl-2023-chatgpt-decode-words-lsg-rcb-match/4a997c9ec1436948cf478510",
-    "image": "https://s.yimg.com/lo/mysterio/api/9c0e30d621e6e71248ba603e93ce70ea9e844a0dc2a73fb803d55448edd50df6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F2b45a80e969939f8a61417771a82ca37",
-    "publishedAt": "2026-12-19T12:03:54Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Unprofessional' 'New low': Fans react to Sunil Gavaskar's 'in my pocket' gesture supposedly aimed at Gautam Gambhir",
-    "description": "Fans are divided over Sunil Gavaskar's viral pocket gesture during the IND vs SL 2nd ODI after chants of 'Gambhir-Gambhir' rang out. Here is the full context...",
-    "url": "https://www.cricketnews.com/en/cricket/news/fans-react-sunil-gavaskar-pocket-gesture-aimed-gautam-gambhir/8736fda0535985214942650e",
-    "image": "https://s.yimg.com/lo/mysterio/api/2ba2afe256470853fe62d3aad8734d1bbca729560e25071e485a766455bd99ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F58d021d32cf196873d9da7b7989045e7",
-    "publishedAt": "2026-12-19T11:24:46Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Essentially Sports",
-    "title": "3x Bills Pro Bowler Wants Josh Allen to Play \"Reckless\" Against Bears Amid Costly Turnovers",
-    "description": "The Buffalo Bills came back from a 17-point deficit to upset the Green Bay Packers in Week 14. Now, as they await the Chicago Bears, former Bills offensive lineman Richie Incognito wants to see the same Josh Allen that helped spark that massive turnaround.",
-    "url": "https://www.essentiallysports.com/nfl-active-news-threex-bills-pro-bowler-wants-josh-allen-to-play-reckless-against-bears-amid-costly-turnovers/",
-    "image": "https://s.yimg.com/lo/mysterio/api/56c4db6fb548f6582a3ce3aa36b6538942978a95803568ca8e3b2bee0bfb1f98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Ffd494153461d6f55a8c2338e8d2751b1.jpg",
-    "publishedAt": "2026-12-19T10:40:15Z",
-    "author": "Dhruv Singh"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "England extends lead to 409 as Root scores a half-century in 1st test against South Africa",
-    "description": "JOHANNESBURG (AP) — England aimed to bat out South Africa in the first cricket test with captain Joe Root scoring a half-century and extending the tourists' lead to 409 on Saturday.Root, resuming on 20, moved to a patient 60 off 108 balls and Jordan Cox was n…",
-    "url": "https://sports.yahoo.com/cricket/articles/england-extends-lead-409-root-103721778.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/aa6179bb6f689db224814d40404b6ab4a790b203d4035e05911cbd0caba7f088/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fc8d5d1602b4d0b37f7ed495c85d1dbfb.jpg",
-    "publishedAt": "2026-12-19T10:37:21Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Marco Jansen left us in the lurch': Upset Ricky Ponting holds back on SA star's PBKS exit, backs Nikhil Chaudhary in IPL",
-    "description": "PBKS coach Ricky Ponting says Marco Jansen left Punjab Kings 'in the lurch' and reveals he hasn't heard from him, while backing Nikhil Chaudhary as Stoinis cover.",
-    "url": "https://www.cricketnews.com/en/cricket/news/marco-jansen-upset-ricky-ponting-pbks-exit-nikhil-chaudhary-ipl/0f99b35fc0289c568b4357a2",
-    "image": "https://s.yimg.com/lo/mysterio/api/c87938b4a062896bdd11ad5797abc5fcb3eb48d7b23b87656c86664e83718768/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F11cca5c90859a102f26f9cf9c856b0ab",
-    "publishedAt": "2026-12-19T10:05:05Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "The Times of India",
-    "title": "BCCI ethics officer seeks PCA's reply to allegations of irregularities in Bathinda and Amritsar stadium land deals as ED examines suspected overpricing and transactions worth Rs 77.99 crore",
-    "description": "Ombudsman Arun Mishra notified PCA to answer complaints alleging irregularities in Bathinda and Amritsar land purchases. Notice gave PCA ten days to respond, with the matter scheduled for January 4, 2027. Complaints sought inquiry, audit, suspension of office…",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/bcci-ethics-officer-seeks-pcas-reply-to-allegations-of-irregularities-in-bathinda-and-amritsar-stadium-land-deals-as-ed-examines-suspected-overpricing-and-transactions-worth-rs-77-99-crore/articleshow/136873154.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136873278/136873278.jpg",
-    "publishedAt": "2026-12-19T09:35:11Z",
-    "author": "Neel Kamal"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Unique pick-up': Ricky Ponting decodes Vaibhav Sooryavanshi's batting technique",
-    "description": "Commenting on the Australia-New Zealand Test, Ricky Ponting praised Vaibhav Sooryavanshi’s power and six-hitting, noting his bat lift and recalling the six off Mohammed Siraj on his IPL debut. He said Sooryavanshi was not yet ready for India’s January-Februar…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/unique-pick-up-ricky-ponting-decodes-vaibhav-sooryavanshis-batting-technique/articleshow/136873077.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136873146/136873146.jpg",
-    "publishedAt": "2026-12-19T09:26:07Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "The Times of India",
-    "title": "The Man Who Walked Away",
-    "description": "medium nocaption South African player Marco Jansen did IPL a great favour when, at 26, with a lifetime of riches ahead of him, he retired from the",
-    "url": "https://timesofindia.indiatimes.com/toi-plus/sports/the-man-who-walked-away/articleshow/136872217.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872536/136872536.jpg",
-    "publishedAt": "2026-12-19T08:50:56Z",
-    "author": "Anand Vasu"
   }
 ]
