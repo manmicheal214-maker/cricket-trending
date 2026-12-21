@@ -1,5 +1,68 @@
 window.cricketNews = [
   {
+    "source": "Cricketnews.com",
+    "title": "Top 10 most attended cricket matches in India & worldwide",
+    "description": "The IND vs SL 3rd ODI in Ahmedabad drew 95,803 fans. Check the top 10 most attended cricket matches in India and worldwide across Tests, ODIs, and T20s.",
+    "url": "https://www.cricketnews.com/en/cricket/news/top-10-most-attended-cricket-matches-india-worldwide/2ef071352879607499f48b56",
+    "image": "https://s.yimg.com/lo/mysterio/api/3c93541bcc7d328eb0873064916857527bd979abcfa0b5dd94aa87f211acca66/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fa3c295bc6e8fd5452b780522992f7a1a",
+    "publishedAt": "2026-12-20T04:19:07Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-espncricinfo 1.2.1",
+    "description": "Python client for ESPNcricinfo cricket data: matches, series, seasons, teams and players",
+    "url": "https://pypi.org/project/python-espncricinfo/1.2.1/",
+    "image": null,
+    "publishedAt": "2026-12-20T02:41:43Z",
+    "author": null
+  },
+  {
+    "source": "Gossiplankanews.com",
+    "title": "India defeats Sri Lanka in the final ODI to win the series",
+    "description": "In front of a packed crowd of 95,803 spectators at the Narendra Modi Stadium in Ahmedabad, Shubman Gill sealed victory for the match with a straight boundary off Dushmantha Chameera's bowling. Winning the third and deciding day-night ODI between Sri Lanka and…",
+    "url": "https://english.gossiplankanews.com/2026/12/india-defeats-sri-lanka-in-final-odi-to.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tXnZ7V-YXz0h82E9xX0pG_fmzaNfTNYYoMU0uoA07Eo69oL56mp_D8ddENAhOymeGrAACBakCsN_BmC-IkJxqeBJ-ZY2YkIw8l9bkREAxDuihJ3v6hESGy-dTrp_ZVFp9tDI_998tL0F4PgsG70LZXEiD7s5SYh5It8g=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-20T02:35:12Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "Trak.in",
+    "title": "Bank Of Maharashtra’s OTP System Hacked, Rs 92 Crore Stolen",
+    "description": "Cybercriminals breached Bank of Maharashtra's OTP system over four days in December, draining Rs 92.5 crore from multiple accounts including BCCI and a state road scheme.\nThe post Bank Of Maharashtra’s OTP System Hacked, Rs 92 Crore Stolen appeared first on T…",
+    "url": "https://trak.in/stories/bank-of-maharashtra-otp-hack-92-5-crore-bcci-cyber-attack/",
+    "image": "https://trak.in/stories/wp-content/uploads/2026/12/images-2026-12-20t070524-461.webp",
+    "publishedAt": "2026-12-20T01:35:44Z",
+    "author": "Mohul Ghosh"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
+    "description": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14–17, targeting accounts linked to BCCI and Maharashtra’s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI…",
+    "url": "https://m.economictimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-132338,resizemode-75,msid-136888086/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted.jpg",
+    "publishedAt": "2026-12-20T01:32:46Z",
+    "author": "ET Online"
+  },
+  {
+    "source": "Livemint",
+    "title": "Bank of Maharashtra cyber fraud: BCCI, Maharashtra accounts lose ₹92 crore; key lessons for bank customers explained",
+    "description": "Bank of Maharashtra cyber fraud: Cybercriminals allegedly siphoned off  ₹92 crore from BCCI and Maharashtra government accounts. Here is what the bank said and five essential digital banking safety tips customers should follow.",
+    "url": "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html",
+    "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/bf74ec50-d39b-4e9b-8b65-6a9266713223_1797711308337_wusN_1797711312252_qBMe_4080f389-10ee-4291-a2e9-ad46e33466a6_aAUe.png",
+    "publishedAt": "2026-12-20T00:53:06Z",
+    "author": "Shivam Shukla"
+  },
+  {
+    "source": "La Repubblica",
+    "title": "ICC vice-president Aitala: “We will not let those who commit crimes write history”",
+    "description": "The vice-president of the International Criminal Court, who received the European Parliament’s Sakharov Prize in Strasbourg alongside his colleagues, speaks about US sanctions, the need for European support and the Court’s determination to resist pressure",
+    "url": "https://www.repubblica.it/en/world/2026/12/15/news/aitala_icc_it_will_not_be_those_who_commit_crimes_who_write_history_we_at_the_court_will_prevent_that-425797707/",
+    "image": "https://www.repstatic.it/content/nazionale/img/2026/12/15/174306486-dda3049a-caba-48d0-aef0-16ca64318ef2.jpg",
+    "publishedAt": "2026-12-20T00:00:00Z",
+    "author": "Redazione Repubblica.it"
+  },
+  {
     "source": "BusinessLine",
     "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
     "description": "Pune police said teams have been formed to identify those involved, while the bank assesses the incident and implements remedial measures now",
@@ -205,69 +268,6 @@ window.cricketNews = [
     "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872536/136872536.jpg",
     "publishedAt": "2026-12-19T08:50:56Z",
     "author": "Anand Vasu"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Vijay Hazare Trophy: Rishabh Pant sends strong message to selectors with a century",
-    "description": "Pant scored 112 from 82 balls for Delhi against Rajasthan in the Vijay Hazare match. He hit fours and six sixes at number four as Delhi posted 376 for nine. The century strengthens Pant's bid as India consider a left-handed batter for India's middle order. Se…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vijay-hazare-trophy-rishabh-pant-sends-strong-message-to-selectors-with-a-century/articleshow/136872339.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872377/136872377.jpg",
-    "publishedAt": "2026-12-19T08:36:55Z",
-    "author": "Amit Kumar"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "India wins the toss and will bowl against Sri Lanka in deciding cricket ODI match",
-    "description": "AHMEDEBAD, India (AP) — Shubman Gill won the toss and India opted to bowl against Sri Lanka in the third and deciding one-day cricket international on Saturday.India has opted for an unchanged side for this deciding game.",
-    "url": "https://sports.yahoo.com/cricket/articles/india-wins-toss-bowl-against-082813651.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-    "publishedAt": "2026-12-19T08:28:13Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "BCCI secretary promises improved fan experience in 13 venues of IPL 2027",
-    "description": "The focus ahead of IPL 2027 will be on providing a pleasant fan experience whether it is the general stands or hospitality areas",
-    "url": "https://www.thehindubusinessline.com/news/sports/bcci-secretary-promises-improved-fan-experience-in-13-venues-of-ipl-2027/article71834274.ece",
-    "image": "https://bl-i.thgim.com/public/incoming/srthco/article71834501.ece/alternates/LANDSCAPE_1200/th19-ipl-base-pGN6GUVKOV.3.jpg.jpg",
-    "publishedAt": "2026-12-19T08:01:47Z",
-    "author": "PTI"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'Don't change his game': Wasim Akram's advice to India coaches on Vaibhav Sooryavanshi",
-    "description": "15-year-old Vaibhav Sooryavanshi has taken the cricket world by storm, and Wasim Akram believes India must resist the temptation to turn him into a different kind of batter. The former Pakistan captain explains why the teenager's fearless approach should be l…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4c83e631-b382-4a43-8c17-a7bd0b79b005",
-    "image": null,
-    "publishedAt": "2026-12-19T08:01:00Z",
-    "author": null
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Sanju Samson's quiet support helps Kerala fisherman's son win Khelo India gold",
-    "description": "Kerala sprinter Athul T M, son of a fisherman and supported by India cricketer Sanju Samson's Foundation, overcame a hamstring injury to win the men's 100m gold at the Khelo India Youth Games 2026.",
-    "url": "https://www.rediff.com/sports/report/sanju-samson-quiet-support-helps-fishermans-son-athul-win-khelo-india-gold/20261219.htm",
-    "image": "https://im.rediff.com/1600-900/sports/2026/dec/19samson-athul.jpg",
-    "publishedAt": "2026-12-19T08:00:58Z",
-    "author": "REDIFF SPORTS"
-  },
-  {
-    "source": "The Times of India",
-    "title": "'Ticks neither box': Ex-India cricketer questions MI’s Rs 28 crore gamble on Matheesha Pathirana",
-    "description": "Mumbai Indians paid Rs 28 crore for Matheesha Pathirana at the IPL 2027 auction in Goa, prompting India batter Sadagoppan Ramesh to question the price because of Pathirana’s injuries and limited IPL 2026 involvement. After hamstring surgery and missing much o…",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ticks-neither-box-ex-india-cricketer-questions-mis-rs-28-crore-gamble-on-matheesha-pathirana/articleshow/136871654.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136871691/136871691.jpg",
-    "publishedAt": "2026-12-19T07:42:57Z",
-    "author": "Pranav Shukla"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "IND vs SL 3rd ODI 2026 live scorecard, toss winner, winning probability, result and highlights from Ahmedabad",
-    "description": "Follow IND vs SL 3rd ODI 2026 live scorecard, toss winner, win probability, playing XIs, result and highlights from Narendra Modi Stadium, Ahmedabad.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f74d1b32-632c-4951-825c-b6173e0a38bb",
-    "image": null,
-    "publishedAt": "2026-12-19T07:27:49Z",
-    "author": null
   }
 ]
 ;
