@@ -1,5 +1,41 @@
 window.cricketNews = [
   {
+    "source": "New Zealand Herald",
+    "title": "White Ferns v Bangladesh live updates, second ODI",
+    "description": "Live updates of the second ODI between the White Ferns and Bangladesh.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-second-odi/M5A5GXK4UVACBIKJOFH7SDRDSI/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/OQIZX2FRRNFE3JKTMCUNRBIEQU.JPG?auth=ca9165b2e3532bbce5bbf9602e69289adec1f05bba6750235af98a1bdd9ae03b",
+    "publishedAt": "2026-12-20T21:40:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "UAE, Namibia seal 2027 ODI World Cup Qualifier spots; one place still up for grabs",
+    "description": "UAE booked a place in the 2027 Cricket World Cup Qualifier with a 21-run win over Namibia. Harpreet Singh made 70 as UAE scored 228 for eight, then restricted Namibia to 207. Jersey beat Italy by 19 runs after posting 308 for four. Tribe's unbeaten 123 took I…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_063c6623-7ee0-4c49-b330-75f70505a795",
+    "image": null,
+    "publishedAt": "2026-12-20T18:53:00Z",
+    "author": null
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Travis Head keeps PSL options open for 2028, choices will depend on 'days per year'",
+    "description": "Travis Head has left open a return to franchise cricket in 2028, including the PSL, after taking a break in 2027 to prioritise Australia’s commitments and family balance. His future participation will depend on the time required, while his immediate focus is …",
+    "url": "https://m.economictimes.com/news/sports/cricket/travis-head-keeps-psl-options-open-for-2028-choices-will-depend-on-days-per-year/articleshow/136903209.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-94634,resizemode-75,msid-136903209/news/sports/cricket/travis-head-keeps-psl-options-open-for-2028-choices-will-depend-on-days-per-year.jpg",
+    "publishedAt": "2026-12-20T18:21:33Z",
+    "author": "PTI"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.10.0",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.10.0/",
+    "image": null,
+    "publishedAt": "2026-12-20T14:53:16Z",
+    "author": null
+  },
+  {
     "source": "YouTube",
     "title": "Virat Kohli की Fitness का राज! 2008 से नहीं खाया अन्न का दाना? Jay Shah का बड़ा खुलासा | BCCI",
     "description": "Virat Kohli की Fitness का राज! 2008 से नहीं खाया अन्न का दाना? Jay Shah का बड़ा खुलासा | BCCIyoutube.com",
@@ -232,42 +268,6 @@ window.cricketNews = [
     "image": null,
     "publishedAt": "2026-12-20T02:41:43Z",
     "author": null
-  },
-  {
-    "source": "Gossiplankanews.com",
-    "title": "India defeats Sri Lanka in the final ODI to win the series",
-    "description": "In front of a packed crowd of 95,803 spectators at the Narendra Modi Stadium in Ahmedabad, Shubman Gill sealed victory for the match with a straight boundary off Dushmantha Chameera's bowling. Winning the third and deciding day-night ODI between Sri Lanka and…",
-    "url": "https://english.gossiplankanews.com/2026/12/india-defeats-sri-lanka-in-final-odi-to.html",
-    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tXnZ7V-YXz0h82E9xX0pG_fmzaNfTNYYoMU0uoA07Eo69oL56mp_D8ddENAhOymeGrAACBakCsN_BmC-IkJxqeBJ-ZY2YkIw8l9bkREAxDuihJ3v6hESGy-dTrp_ZVFp9tDI_998tL0F4PgsG70LZXEiD7s5SYh5It8g=w1200-h675-p-k-no-nu",
-    "publishedAt": "2026-12-20T02:35:12Z",
-    "author": "Unknown"
-  },
-  {
-    "source": "Trak.in",
-    "title": "Bank Of Maharashtra’s OTP System Hacked, Rs 92 Crore Stolen",
-    "description": "Cybercriminals breached Bank of Maharashtra's OTP system over four days in December, draining Rs 92.5 crore from multiple accounts including BCCI and a state road scheme.\nThe post Bank Of Maharashtra’s OTP System Hacked, Rs 92 Crore Stolen appeared first on T…",
-    "url": "https://trak.in/stories/bank-of-maharashtra-otp-hack-92-5-crore-bcci-cyber-attack/",
-    "image": "https://trak.in/stories/wp-content/uploads/2026/12/images-2026-12-20t070524-461.webp",
-    "publishedAt": "2026-12-20T01:35:44Z",
-    "author": "Mohul Ghosh"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
-    "description": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14–17, targeting accounts linked to BCCI and Maharashtra’s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI…",
-    "url": "https://m.economictimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-132338,resizemode-75,msid-136888086/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted.jpg",
-    "publishedAt": "2026-12-20T01:32:46Z",
-    "author": "ET Online"
-  },
-  {
-    "source": "Livemint",
-    "title": "Bank of Maharashtra cyber fraud: BCCI, Maharashtra accounts lose ₹92 crore; key lessons for bank customers explained",
-    "description": "Bank of Maharashtra cyber fraud: Cybercriminals allegedly siphoned off  ₹92 crore from BCCI and Maharashtra government accounts. Here is what the bank said and five essential digital banking safety tips customers should follow.",
-    "url": "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html",
-    "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/bf74ec50-d39b-4e9b-8b65-6a9266713223_1797711308337_wusN_1797711312252_qBMe_4080f389-10ee-4291-a2e9-ad46e33466a6_aAUe.png",
-    "publishedAt": "2026-12-20T00:53:06Z",
-    "author": "Shivam Shukla"
   }
 ]
 ;
