@@ -1,6 +1,141 @@
 window.cricketNews = [
   {
     "source": "Cricketnews.com",
+    "title": "Youngest cricketers to feature in an international match in India: Vaibhav Sooryavanshi scripts history again",
+    "description": "At 15 years, 270 days, Vaibhav Sooryavanshi breaks Nitish Kumar and Piyush Chawla's records to become the youngest to play international cricket in India.",
+    "url": "https://www.cricketnews.com/en/cricket/news/youngest-cricketers-feature-international-match-india/16d57d4dc11c26a4e141412e",
+    "image": "https://s.yimg.com/lo/mysterio/api/ed3d29260fe126084825077d36b3998af3d0ae173ed698d8d8d4bab07e65850c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F2f8dfe7e7082bf32193662497ee81f8e",
+    "publishedAt": "2026-12-22T15:02:48Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "yorkerapi 0.3.2",
+    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
+    "url": "https://pypi.org/project/yorkerapi/0.3.2/",
+    "image": null,
+    "publishedAt": "2026-12-22T14:47:37Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Highest successful run chases in all T20 cricket at Niranjan Shah Stadium, Rajkot: Full list of records including IPL and T20Is",
+    "description": "With the first T20I between India and Sri Lanka set for Rajkot, here's a look at the highest successful run chases at the Niranjan Shah Stadium.",
+    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-t20-niranjan-shah-stadium-rajkot/66f0c85cd153372730ed1d40",
+    "image": "https://s.yimg.com/lo/mysterio/api/87374785a6b6ec6096b3aa0fde41990cfb197ad883edfb6ddc2713ae7def0afe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fc5660309bd95b85392eb9be471dcc973_up.jpg",
+    "publishedAt": "2026-12-22T14:30:00Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Get the best out of Harry Brook! Stephen Fleming's big task | The Telegraph Cricket podcast",
+    "description": "Nick Hoult reflect on England's impressive win against South Africa in Stephen Fleming's first game in charge and what he can do ...",
+    "url": "https://biztoc.com/x/6dd9356fdc6da090",
+    "image": "https://cdn.biztoc.com/6dd9356fdc6da090_s.webp",
+    "publishedAt": "2026-12-22T12:49:41Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Steve Smith heads to PSL: Australia star's salary, earning and contract details in Pakistan Super League revealed",
+    "description": "Steve Smith has signed a three-year PSL deal with Multan Sultans (2027–2029). Check his reported salary, earnings, and comparison with past IPL contracts.",
+    "url": "https://www.cricketnews.com/en/cricket/news/steve-smith-psl-salary-earning-contract-pakistan-super-league/62730aa837b17571f0ed428f",
+    "image": "https://s.yimg.com/lo/mysterio/api/c624d635deee2ea415c0019e14b0adeed4b6ebfdbc20f37894cad2c8a8d838ba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fe279797bce025f7c0ebad02450ca7390",
+    "publishedAt": "2026-12-22T12:21:15Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+    "description": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-28T180847Z_1675578338_UP1EM6S1EELBO_RTRMADP_3_CRICKET-ENG-NZL-1797940734.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-22T12:15:24Z",
+    "author": "AFP"
+  },
+  {
+    "source": "Rediff.com",
+    "title": "Dhoni Confident In India's Gaming Talent",
+    "description": "Cricket legend Mahendra Singh Dhoni expressed strong confidence in India's potential to excel on the global gaming stage, highlighting the country's inherent strength in skill-based activities and the increasing accessibility of gaming through smartphone adop…",
+    "url": "https://www.rediff.com/sports/report/dhoni-backs-indias-potential-on-global-gaming-stage/20261222.htm",
+    "image": "https://im.rediff.com/1600-900/money/2021/aug/02dhoni.jpg",
+    "publishedAt": "2026-12-22T12:10:15Z",
+    "author": "Rediff Sports Desk"
+  },
+  {
+    "source": "CNA",
+    "title": "Selection dilemma for England after test victory over South Africa",
+    "description": "PRETORIA, Dec 22 : England face a selection dilemma with Jamie Smith back in contention to play the second test against South Africa, which starts at Centurion on Saturday.First-choice wicketkeeper Smith sat out England's 218-run win in the first test in Joha…",
+    "url": "https://www.channelnewsasia.com/sport/selection-dilemma-england-after-test-victory-over-south-africa-6732026",
+    "image": "https://dam.mediacorp.sg/image/upload/s--tHeVUlTQ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T115828Z_1_LYNXMPEMBL0XE_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=f6Kc5mNU",
+    "publishedAt": "2026-12-22T11:58:28Z",
+    "author": null
+  },
+  {
+    "source": "Rediff.com",
+    "title": "Pranesh M Crowned Chess Champion At Google Play Arena",
+    "description": "Grandmaster Pranesh M secured the chess title at the inaugural Google Play Arena by defeating Arjun Erigaisi in an Armageddon decider. The multi-title gaming championship also saw cricket icon MS Dhoni participate in a Battle Royale show match, drawing signif…",
+    "url": "https://www.rediff.com/sports/report/pranesh-stuns-arjun-erigaisi-to-win-google-play-arena-chess-title/20261222.htm",
+    "image": "https://im.rediff.com/1600-900/money/2019/oct/22ms-dhoni.jpg",
+    "publishedAt": "2026-12-22T11:28:03Z",
+    "author": "Rediff Sports Desk"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+    "description": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
+    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-09T164820Z_885548944_UP1EM791AOIW2_RTRMADP_3_CRICKET-T20-ENG-IND-1797932988.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-22T11:17:23Z",
+    "author": "Kevin Hand"
+  },
+  {
+    "source": "BBC News",
+    "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
+    "description": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+    "url": "https://www.bbc.com/sport/cricket/articles/cqr7752j4grjo",
+    "image": "https://s.yimg.com/lo/mysterio/api/07b644215754eb0497b80156882f2a93c1672950d6958121fc3f04a13af3a408/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3ffe6d6e732c63bb06147dc07ccca5f5.jpg_up.jpg",
+    "publishedAt": "2026-12-22T10:09:58Z",
+    "author": "Ffion Wynne"
+  },
+  {
+    "source": "BBC News",
+    "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
+    "description": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg",
+    "publishedAt": "2026-12-22T10:09:54Z",
+    "author": "Ffion Wynne"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Disgraced cricket chief banned for 'inappropriate behaviour' is the stepfather of Made In Chelsea star Andy Jordan and attended his lavish wedding before being probed over complaint from junior female colleagues",
+    "description": "Middlesex chief executive Andrew Cornish was handed a ban from the sport after a seven-month investigation upheld a complaint of 'engaging in unwanted physical contact with a female employee.'",
+    "url": "https://www.dailymail.com/tvshowbiz/article-16387739/Disgraced-cricket-chief-banned-inappropriate-behaviour-stepfather-Andy-Jordan.html",
+    "image": "https://i.dailymail.com/1s/2026/12/22/08/113225509-0-image-m-22_1797928956479.jpg",
+    "publishedAt": "2026-12-22T09:19:57Z",
+    "author": "Laura Fox, Tamara Prenn"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Start showing a bit of common sense': Geoffrey Boycott criticises Harry Brook's 'village green slogs' batting in SA vs ENG Test",
+    "description": "Geoffrey Boycott criticised Harry Brook's reckless batting approach during England's Test against South Africa, urging the batter to show better judgement at the crease.",
+    "url": "https://www.cricketnews.com/en/cricket/news/geoffrey-boycott-criticises-harry-brook-batting-sa-vs-eng-test/fc13739efb641361d03ae169",
+    "image": "https://s.yimg.com/lo/mysterio/api/0549c3fc6023cedb9efbe00af32f220655a308f1fac05c6fefe6bede67ce3caa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fef0b73383b05f87a4a785b389a6666c8",
+    "publishedAt": "2026-12-22T07:35:01Z",
+    "author": "Anselm Noronha"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "ISPL: Unbeaten Majhi Mumbai go top after eight-wicket win; Ahmedabad Lions beat Bengaluru Strikers",
+    "description": "Majhi Mumbai continued their winning run in Season 4 of the Indian Street Premier League (ISPL), registering an eight-wicket victory over Falcon Risers Hyderabad at the 1919 Sportz Cricket Stadium on Monday.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ad99ed83-cc69-4070-8bbe-b52513c714dc",
+    "image": null,
+    "publishedAt": "2026-12-22T07:34:00Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
     "title": "'The world's bowlers will thank me': IPL founder Lalit Modi jokes that he's 'confiscated' Vaibhav Sooryavanshi's bat",
     "description": "IPL founder Lalit Modi took a cheeky dig at Vaibhav Sooryavanshi's explosive batting, joking that he had confiscated the youngster's bat to give bowlers some relief.",
     "url": "https://www.cricketnews.com/en/cricket/news/lalit-modi-jokes-confiscated-vaibhav-sooryavanshi-bat/16392aeb81efb9e15f8117c9",
@@ -133,141 +268,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/711f6d9b17dfe3b40574e932eead8cce7bed141d1871b71248482f7f983b802f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdallas_cowboys_wire_usa_today_sports_articles_693%2Fddf6d215d203b4720868e0d20d262f6f.jpg",
     "publishedAt": "2026-12-21T17:23:48Z",
     "author": "Todd Brock, Cowboys Wire"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'IPL is a hub for gambling': Irfan Pathan calls out fake video attributing anti-India remarks to him amid IPL-PSL tensions",
-    "description": "After multiple fake videos of Irfan Pathan surfaced with the all-rounder spreading anti-India remarks, the former India star has finally spoken on the videos...",
-    "url": "https://www.cricketnews.com/en/cricket/news/irfan-pathan-calls-out-fake-video-anti-ipl-remarks-psl-tensions/c96f0b94e2be8a4abdca8f41",
-    "image": "https://s.yimg.com/lo/mysterio/api/a9d9f945d49b022195c42539033a789c2f68160d6dd2a2fd7e0932be1c688f3f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F177c64b86e1e7b6b08ab93f1edfe9278",
-    "publishedAt": "2026-12-21T16:55:59Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'World cricket will die if India own everything': IPL founder Lalit Modi warns against Indian control of overseas leagues",
-    "description": "Lalit Modi warned cricket boards that Indian ownership could harm overseas T20 leagues and called for a one-team-per-owner rule.",
-    "url": "https://www.cricketnews.com/en/cricket/news/world-cricket-die-if-india-own-ipl-founder-warns-overseas-t20-leagues/4950d0f3a8f1d8ad63331ca8",
-    "image": "https://s.yimg.com/lo/mysterio/api/3e3c92ce02c268bfcbc765e970823bfc5098c9b2f6c3169ab7f4c61ed04446d0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Feba18aa2c92c26ce819880c84e313312_up.jpg",
-    "publishedAt": "2026-12-21T16:50:01Z",
-    "author": "Saino Zachariah"
-  },
-  {
-    "source": "Business Standard",
-    "title": "BCCI should keep PSL defections from becoming a political contest",
-    "description": "The BCCI should resist political reactions to player moves to the PSL and focus instead on the IPL and the game",
-    "url": "https://www.business-standard.com/opinion/editorial/bcci-should-keep-psl-defections-from-becoming-a-political-contest-126122101346_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/07/full/1788758824-5161.jpg",
-    "publishedAt": "2026-12-21T16:16:05Z",
-    "author": "Business Standard Editorial Comment"
-  },
-  {
-    "source": "Biztoc.com",
-    "title": "England's perfect start: The Telegraph Cricket Podcast",
-    "description": "England are up and running under Stephen Fleming! Jake, Nick and Will reflect on a perfect start for the new England head coach ...",
-    "url": "https://biztoc.com/x/5bdb13bb61c2c59f",
-    "image": "https://cdn.biztoc.com/5bdb13bb61c2c59f_s.webp",
-    "publishedAt": "2026-12-21T16:10:37Z",
-    "author": null
-  },
-  {
-    "source": "Business Standard",
-    "title": "Ben Stokes appointed KKR captain for IPL 2027, targets fourth title",
-    "description": "Former England captain Ben Stokes was on Monday appointed skipper of three-time IPL champions Kolkata Knight Riders ahead of the 2027 season.\nStokes had joined the franchise last week at the mini auction held in Goa for Rs 14 crore.\n\"It's a fantastic franchis…",
-    "url": "https://www.business-standard.com/cricket/ipl/ben-stokes-appointed-kkr-captain-for-ipl-2027-targets-fourth-title-126122101179_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-07/31/full/1753939402-1536.jpg",
-    "publishedAt": "2026-12-21T15:54:06Z",
-    "author": "Press Trust of India"
-  },
-  {
-    "source": "Sylhetmirror.com",
-    "title": "Jersey earn ODI status, 10 teams confirmed for 2027 World Cup Qualifier",
-    "description": "Jersey have made history by earning ODI status for the Details \nThe post Jersey earn ODI status, 10 teams confirmed for 2027 World Cup Qualifier appeared first on SYLHETMIRROR.COM.",
-    "url": "https://sylhetmirror.com/2026/12/21/jersey-earn-odi-status-10-teams-confirmed-for-2027-world-cup-qualifier/",
-    "image": "http://sylhetmirror.com/files/uploads/2026/12/ferfrtg.jpg",
-    "publishedAt": "2026-12-21T15:04:33Z",
-    "author": "Enamul Haque Renu"
-  },
-  {
-    "source": "CNA",
-    "title": "Kolkata appoint Stokes as captain for IPL 2027",
-    "description": "Dec 21 : Former England all-rounder Ben Stokes will captain Kolkata Knight Riders in the 2027 Indian Premier League, the three-time champions announced on Monday.Stokes, who has retired from international cricket, last played in the IPL in 2023 and was bought…",
-    "url": "https://www.channelnewsasia.com/sport/kolkata-appoint-stokes-captain-ipl-2027-6730141",
-    "image": "https://dam.mediacorp.sg/image/upload/s--kUs5klkF--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T144922Z_2_LYNXMPEMBK17J_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=-WURIscB",
-    "publishedAt": "2026-12-21T14:38:15Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'It's 11 players who play': Shreyas Iyer fires back with Gautam Gambhir-esque response to Vaibhav Sooryavanshi question",
-    "description": "India T20 captain Shreyas Iyer fires back with an answer resembling head coach Gautam Gambhir when asked only about Vaibhav Sooryavanshi.",
-    "url": "https://www.cricketnews.com/en/cricket/news/shreyas-iyer-gautam-gambhir-response-vaibhav-sooryavanshi/aa8495f742638d15a281e060",
-    "image": "https://s.yimg.com/lo/mysterio/api/3484e912f08a6b18f32db42b7e40006e5ceb9ab9d6b24e6c0678d2e6ff90dc14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ff344456ef66f0ce740b17823369d6c21",
-    "publishedAt": "2026-12-21T14:35:23Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "CNA",
-    "title": "Pooran named Lucknow captain for IPL 2027",
-    "description": "Dec 21 : West Indies batter Nicholas Pooran will captain Lucknow Super Giants in the 2027 Indian Premier League, the franchise announced on Monday.• \"A bond built over seasons. A belief that runs deeper. A responsibility he now leads. Our vice-captain takes t…",
-    "url": "https://www.channelnewsasia.com/sport/pooran-named-lucknow-captain-ipl-2027-6730086",
-    "image": "https://dam.mediacorp.sg/image/upload/s--jzJdGZZk--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T140854Z_1_LYNXMPEMBK15F_RTROPTP_3_CRICKET-IPL-MI-LSG.JPG?itok=2lpMb4el",
-    "publishedAt": "2026-12-21T14:08:54Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-    "description": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
-    "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-21T13:40:58Z",
-    "author": "Abid Hussain"
-  },
-  {
-    "source": "Livemint",
-    "title": "Anil Agarwal unveils Vedanta’s ₹1 lakh cr investment plan in Bihar: Manufacturing hub, mineral exploration and IPL team",
-    "description": "Vedanta plans to invest up to  ₹1 lakh crore in Bihar, with a manufacturing hub in the Buxar-Bhagalpur region and critical mineral exploration near Gayaji. Chairman Anil Agarwal also pitched an IPL team and world-class cricket stadium for the state.",
-    "url": "https://www.livemint.com/companies/news/anil-agarwal-unveils-vedanta-s-1-lakh-cr-investment-plan-in-bihar-manufacturing-hub-mineral-exploration-and-ipl-team-11797856884832.html",
-    "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Anil_Agarwal_with_Bihar_Industry_and_Cricket_1797858538814_LP7O_1797858549017_igmb_a52c3d85-f929-47ba-9613-19b429d7bfa0_Mffl.png",
-    "publishedAt": "2026-12-21T13:31:43Z",
-    "author": "Bhanu Pratap"
-  },
-  {
-    "source": "Djangopackages.org",
-    "title": "cricket-api",
-    "description": "Django Packages stores information on fetched packages and provides easy comparison tools for them. Public APIs include PyPI, GitHub, and Bitbucket.",
-    "url": "https://www.djangopackages.org/packages/p/cricket-api/",
-    "image": "https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.djangopackages.org%2Fpackages%2Fp%2Fcricket-api%2Fopengraph%2F%3Fv%3D2/opengraph/",
-    "publishedAt": "2026-12-21T13:26:03Z",
-    "author": "No contributors listed"
-  },
-  {
-    "source": "Business Standard",
-    "title": "Nicholas Pooran appointed Lucknow Super Giants captain for IPL 2027",
-    "description": "West Indies' Nicholas Pooran was on Monday appointed captain of Lucknow Super Giants for the 2027 Indian Premier League season.\nThe 31-year-old wicketkeeper-batter takes over after Rishabh Pant stepped down from captaincy towards the end of the 2026 season be…",
-    "url": "https://www.business-standard.com/cricket/ipl/nicholas-pooran-appointed-lucknow-super-giants-captain-for-ipl-2027-126122100955_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-04/22/full/1776838622-1361.jpg",
-    "publishedAt": "2026-12-21T13:21:12Z",
-    "author": "Press Trust of India"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-    "description": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
-    "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261027__D4JK77Z__v1__HighRes__CricketNzlInd-1793098399-1797747213.jpg?resize=1200%2C630&quality=80",
-    "publishedAt": "2026-12-21T12:49:40Z",
-    "author": "Manasi Pathak"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Only the selectors can answer that': Shreyas Iyer distances himself from decision to drop Sanju Samson from India T20I team",
-    "description": "With Sanju Samson dropped from the T20 side against Sri Lanka, skipper Shreyas Iyer has made it clear that the decision lies solely with the selectors.",
-    "url": "https://www.cricketnews.com/en/cricket/news/shreyas-iyer-drop-sanju-samson-india-t20i-blame-selectors/f0058f298f18e1514ec38031",
-    "image": "https://s.yimg.com/lo/mysterio/api/3484e912f08a6b18f32db42b7e40006e5ceb9ab9d6b24e6c0678d2e6ff90dc14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ff344456ef66f0ce740b17823369d6c21",
-    "publishedAt": "2026-12-21T12:35:09Z",
-    "author": "Deepanjan Mitra"
   }
 ]
 ;
