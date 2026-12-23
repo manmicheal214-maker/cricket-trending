@@ -1,5 +1,104 @@
 [
   {
+    "source": "CBC News",
+    "title": "Jason Harper named new Cricket Canada CEO, will lead organization's ICC reinstatement bid",
+    "description": "Cricket Canada has named Jason Harper as its next chief executive officer. The organization said in a release issued Tuesday that Harper will take over the role Jan. 1. Harper will lead Cricket Canada's efforts to meet the International Cricket Council's rein…",
+    "url": "https://www.cbc.ca/sports/cricket-canada-ceo-jason-harper-9.7472270",
+    "image": "https://i.cbc.ca/ais/d0acc6c5-7410-40c5-931d-ffc6daf753d2,1797972683520/full/max/0/default.jpg?im=Crop%2Crect%3D%28775%2C1008%2C1499%2C843%29%3B",
+    "publishedAt": "2026-12-22T20:51:49Z",
+    "author": null
+  },
+  {
+    "source": "Pypi.org",
+    "title": "yorkerapi 0.3.3",
+    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
+    "url": "https://pypi.org/project/yorkerapi/0.3.3/",
+    "image": null,
+    "publishedAt": "2026-12-22T19:30:41Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+    "description": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+    "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ab7bd-1797961661.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-22T19:15:10Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Abhishek Kapoor on his love for cricket: Playing a cricketer on screen would be a dream role",
+    "description": "Abhishek Kapoor, who balances his acting career with his passion for cricket, captained Delhi Titans to their fourth consecutive Actors Cricket Bash title. He discusses his approach to preparing for tournaments, why he believes every child should take up a sp…",
+    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/abhishek-kapoor-on-his-love-for-cricket-playing-a-cricketer-on-screen-would-be-a-dream-role/articleshow/136958988.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136959317/136959317.jpg",
+    "publishedAt": "2026-12-22T17:31:01Z",
+    "author": "Neha Maheshwri"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Gautam Gambhir sleeping video row: BCCI takes firm action against employee who reportedly leaked secretly recorded video inside team bus",
+    "description": "BCCI has taken swift action after a third-party bus cleaner allegedly filmed and leaked a video of Gautam Gambhir sleeping on the team bus in Rajkot.",
+    "url": "https://www.cricketnews.com/en/cricket/news/gautam-gambhir-sleeping-video-bcci-action-team-bus/3179fdb90d246f498baa6cc5",
+    "image": "https://s.yimg.com/lo/mysterio/api/2ba2afe256470853fe62d3aad8734d1bbca729560e25071e485a766455bd99ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F58d021d32cf196873d9da7b7989045e7",
+    "publishedAt": "2026-12-22T17:26:24Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily",
+    "description": "RAJKOT, India (AP) — Spinner Axar Patel took the spotlight from teenager Vaibhav Sooryavanshi's home debut with 4-26 in four overs as India beat Sri Lanka in the first of three cricket Twenty20s on Tuesday.The 15-year-old Sooryavanshi's maiden appearance for …",
+    "url": "https://sports.yahoo.com/cricket/articles/patel-4-26-takes-spotlight-172026326.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/8e4c36083a0956aa04b6eee090bc8ee232dd46296ac1d77ef900bdad0f7682ac/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F33cbb34376e2efaf4cbfcaf44fd6c904.jpg",
+    "publishedAt": "2026-12-22T17:20:26Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Who averages the most runs per Test in men's cricket?",
+    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3d0d4061-2b79-4f1a-912d-94db3ab8eb4c",
+    "image": null,
+    "publishedAt": "2026-12-22T17:04:54Z",
+    "author": null
+  },
+  {
+    "source": "BBC News",
+    "title": "Who averages the most runs per Test in men's cricket?",
+    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/923a/live/d66236e0-fe22-11f1-8a12-ff4890b186c7.jpg",
+    "publishedAt": "2026-12-22T17:04:49Z",
+    "author": "Jonty Colman"
+  },
+  {
+    "source": "Heavy.com",
+    "title": "India vs Sri Lanka 1st T20 Live: Starting XI, Where to Watch, & Predictions",
+    "description": "India vs Sri Lanka 1st T20 (of 3): Here are the probably starting XI, predictions, and where you can watch the match. The post India vs Sri Lanka 1st T20 Live: Starting XI, Where to Watch, & Predictions appeared first on HEAVY.",
+    "url": "https://heavy.com/sports/cricket/india-sri-lanka-t20-xi-predictions-where-to-watch/",
+    "image": "https://s.yimg.com/lo/mysterio/api/c938e76ddc57945cc32618e2af6e9cca4f821eec7dc31fcd5d56107c859b7649/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F7de3defec5e9dd45d0a1c65e0a8d0add.jpg",
+    "publishedAt": "2026-12-22T16:07:54Z",
+    "author": "Caleb Kerney"
+  },
+  {
+    "source": "Heavy.com",
+    "title": "India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch",
+    "description": "India vs Sri Lanka 1st T20 (of 3): Here are the probably starting XI, predictions, and where you can watch the match. The post India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch appeared first on HEAVY.",
+    "url": "https://heavy.com/sports/cricket/india-sri-lanka-t20-vaibhav-sooryavanshi-xi-predictions-where-to-watch/",
+    "image": "https://s.yimg.com/lo/mysterio/api/c938e76ddc57945cc32618e2af6e9cca4f821eec7dc31fcd5d56107c859b7649/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F7de3defec5e9dd45d0a1c65e0a8d0add.jpg",
+    "publishedAt": "2026-12-22T16:07:54Z",
+    "author": "Caleb Kerney"
+  },
+  {
+    "source": "The Punch",
+    "title": "Christmas: Lagos council sells chickens to over 2,000 residents at N3,500 each",
+    "description": "Odi-Olowo/Ojuwoye LCDA chairman Seyi Jakande sold subsidised chickens at N3,500 each to over 2,000 residents to ease Christmas costs.\n\nRead More: https://punchng.com/christmas-lagos-council-sells-chickens-to-over-2000-residents-at-n3500-each/",
+    "url": "https://punchng.com/christmas-lagos-council-sells-chickens-to-over-2000-residents-at-n3500-each/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22164451/IMG_1934_1797954291-1013x630.webp",
+    "publishedAt": "2026-12-22T15:54:52Z",
+    "author": "Samuel Omotere"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "Youngest cricketers to feature in an international match in India: Vaibhav Sooryavanshi scripts history again",
     "description": "At 15 years, 270 days, Vaibhav Sooryavanshi breaks Nitish Kumar and Piyush Chawla's records to become the youngest to play international cricket in India.",
@@ -169,104 +268,5 @@
     "image": "https://s.yimg.com/lo/mysterio/api/27c7a7a633860fcc0d2849646c4cddff6c0bd0648ecd546d27d83ebdf3297b62/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F469456901d9c1f1bfb4b0d07b3d4c82e.jpg",
     "publishedAt": "2026-12-22T05:25:42Z",
     "author": "Priyanshu Choudhary"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals",
-    "description": "The BCCI reportedly reconsidered plans to reinstate Rohit Sharma as India's ODI captain for the Zimbabwe series, with a report revealing why the move was dropped.",
-    "url": "https://www.cricketnews.com/en/cricket/news/why-bcci-dropped-plans-rohit-sharma-back-india-captain-zimbabwe-odis/9f532d5383eb523bc914b434",
-    "image": "https://s.yimg.com/lo/mysterio/api/9d80fa9068694c83500516d5281af8de8bab729e2bdb3292efd9112ecc6ad339/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8400b59fe6bd95a920b04e7a20a5f85c",
-    "publishedAt": "2026-12-22T04:27:06Z",
-    "author": "Anselm Noronha"
-  },
-  {
-    "source": "Pro Football Network",
-    "title": "‘It’s Not by Accident’ — 5-Time Pro Bowler Ranks Bo Nix’s ‘Clutch Gene’ Ahead of Josh Allen in Buildup to Bills-Broncos Matchup",
-    "description": "Josh Allen and Bo Nix are set to share the stage on Christmas Day, with plenty on the line for the Bills and Broncos. Both quarterbacks have made a habit of delivering when games get tight, and both are coming off wins in Week 15.",
-    "url": "https://www.profootballnetwork.com/bo-nix-clutch-gene-ranked-ahead-josh-allen-bills-broncos/",
-    "image": "https://s.yimg.com/lo/mysterio/api/efc9b2ecfe5b86c48afb27d10d8fac303fc956eb4a477063043a385d418b7e82/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F5c85a32504b8374204bd6159b7e78f72.jpg",
-    "publishedAt": "2026-12-22T03:56:10Z",
-    "author": "Arjun Bernardshaw"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Australia scramble for reinforcements as Mitchell Starc joins injury list for 3rd test",
-    "description": "MELBOURNE, Australia (AP) — Australia has called in reinforcements for its injury-ravaged team ahead of the third cricket test against New Zealand, with Mitchell Starc the latest casualty after the pace spearhead broke down with a hamstring strain during the …",
-    "url": "https://sports.yahoo.com/cricket/articles/australia-scramble-reinforcements-mitchell-starc-034816499.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/e43157301b6a3b5d02d6bf95d073429309d0cb948d0d2bf37ea14f9e534aecde/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F4a2d970e341a9447e468a93c1798694e.jpg",
-    "publishedAt": "2026-12-22T03:48:16Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "How bone broth-drinking 'ball of energy' Sonny Baker became England's heir to Mark Wood - and got revenge on South Africa",
-    "description": "Sonny Baker certainly lives life to the maximum. Last week, he went for an English-record £2million in an IPL auction, was counter-punched for six fours in an over and beat the world's best team.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16385069/Sonny-Baker-England-South-Africa-revenge-bone-broth-Wood.html",
-    "image": "https://i.dailymail.com/1s/2026/12/21/15/113212679-0-image-m-83_1797865864235.jpg",
-    "publishedAt": "2026-12-22T02:00:46Z",
-    "author": "Richard Gibson"
-  },
-  {
-    "source": "The Punch",
-    "title": "ICC inspects Lagos venues ahead Women’s T20 W’Cup qualifiers",
-    "description": "The ICC has inspected Lagos cricket ovals ahead of the 2028 Women’s T20 World Cup Africa Division Two Qualifier, set for February 19 to 28, 2027.\n\nRead More: https://punchng.com/icc-inspects-lagos-venues-ahead-womens-t20-wcup-qualifiers/",
-    "url": "https://punchng.com/icc-inspects-lagos-venues-ahead-womens-t20-wcup-qualifiers/",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22010852/Screenshot-2026-12-22-010759_1797898132-1200x630.webp",
-    "publishedAt": "2026-12-22T01:55:27Z",
-    "author": "Abiodun Adewale"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Travis Head cops furious spray from Mitchell Starc over Test blunder - as Aussie cricket superstar weighs up staggering $23million offer",
-    "description": "Travis Head has come under fire twice in the same Test match as the Australian batting superstar weighs up the richest deal in franchise cricket history.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16386943/travis-head-mitchell-starc-furious-spray-23million-cricket-offer.html",
-    "image": "https://i.dailymail.com/1s/2026/12/22/00/113220831-0-image-m-32_1797900575974.jpg",
-    "publishedAt": "2026-12-22T00:50:07Z",
-    "author": "Josh Alston"
-  },
-  {
-    "source": "Mcalesternews.com",
-    "title": "Freedom Ford Shootout recap: Bulldogs take consolation champs, Pittsburg teams claim third",
-    "description": "Savanna boys claimed the consolation champions trophy while Savanna girls took consolation runners-up and Pittsburg boys and girls placed third in the Freedom Ford Shootout over the weekend. The Savanna boys started the tournament with a 58-45 loss to Class-2…",
-    "url": "https://www.mcalesternews.com/sports/freedom-ford-shootout-recap-bulldogs-take-consolation-champs-pittsburg-teams-claim-third/article_0b0bb87f-857e-4f7b-87ac-aa15b9633781.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-    "publishedAt": "2026-12-22T00:02:00Z",
-    "author": "Hayden Tucker McAlester News-Capital Okla"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Smith urges Australia to find 'old school' cricket after Adelaide loss",
-    "description": "Steve Smith has urged Australia to rediscover playing \"old school Test cricket\" so the team can snap out of a concerning run of form.",
-    "url": "https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394",
-    "image": "https://live-production.wcms.abc-cdn.net.au/842bcc3b6de9d7b45f73c54b3475da8e?impolicy=wcms_crop_resize&cropH=2534&cropW=4505&xPos=0&yPos=234&width=862&height=485",
-    "publishedAt": "2026-12-21T19:37:53Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "'It must be crucial for you. For me, it is just another series': Shreyas Iyer hits back over ODI form, Sri Lanka series",
-    "description": "Shreyas Iyer said his ODI omission would not distract him before India’s Sri Lanka T20I series. He understood selectors were seeking a team combination and vowed to seize future chances. After scoring 286 runs in 13 ODI innings in 2026, averaging 23.83, he ac…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_38e047e3-723a-4b7d-8473-4a423c110929",
-    "image": null,
-    "publishedAt": "2026-12-21T19:02:00Z",
-    "author": null
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "In series low on relevance, Shreyas Iyer has a lot to lose",
-    "description": "India will face Sri Lanka in Rajkot Tuesday, as Shreyas Iyer faces pressure to perform. Iyer needs runs after losing his ODI place, while the T20 series has limited relevance. Vaibhav Sooryavanshi is expected to open alongside Abhishek Sharma, with Ishan Kish…",
-    "url": "https://m.economictimes.com/news/sports/cricket/in-series-low-on-relevance-shreyas-iyer-has-a-lot-to-lose/articleshow/136931267.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-124564,resizemode-75,msid-136931267/news/sports/cricket/in-series-low-on-relevance-shreyas-iyer-has-a-lot-to-lose.jpg",
-    "publishedAt": "2026-12-21T18:06:10Z",
-    "author": "PTI"
-  },
-  {
-    "source": "USA Today",
-    "title": "'I got him': Rams' Myles Garrett admits luring Cowboys' Terence Steele into dumb penalty",
-    "description": "The 7x-Pro Bowler says he knew exactly what he was doing when he got Terence Steele to head-butt him late Sunday. It may have cost Dallas the game.",
-    "url": "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/21/cowboys-rams-myles-garrett-baited-terence-steele-penalty-head-butt/93331084007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/711f6d9b17dfe3b40574e932eead8cce7bed141d1871b71248482f7f983b802f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdallas_cowboys_wire_usa_today_sports_articles_693%2Fddf6d215d203b4720868e0d20d262f6f.jpg",
-    "publishedAt": "2026-12-21T17:23:48Z",
-    "author": "Todd Brock, Cowboys Wire"
   }
 ]
