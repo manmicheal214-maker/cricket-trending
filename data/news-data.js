@@ -1,5 +1,23 @@
 window.cricketNews = [
   {
+    "source": "Mcalesternews.com",
+    "title": "Freedom Ford Shootout recap: Bulldogs take consolation champs, Pittsburg teams claim third",
+    "description": "Savanna boys claimed the consolation champions trophy while Savanna girls took consolation runners-up and Pittsburg boys and girls placed third in the Freedom Ford Shootout over the weekend. The Savanna boys started the tournament with a 58-45 loss to Class-2…",
+    "url": "https://www.mcalesternews.com/sports/freedom-ford-shootout-recap-bulldogs-take-consolation-champs-pittsburg-teams-claim-third/article_0b0bb87f-857e-4f7b-87ac-aa15b9633781.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+    "publishedAt": "2026-12-22T00:02:00Z",
+    "author": "Hayden Tucker McAlester News-Capital Okla"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Smith urges Australia to find 'old school' cricket after Adelaide loss",
+    "description": "Steve Smith has urged Australia to rediscover playing \"old school Test cricket\" so the team can snap out of a concerning run of form.",
+    "url": "https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394",
+    "image": "https://live-production.wcms.abc-cdn.net.au/842bcc3b6de9d7b45f73c54b3475da8e?impolicy=wcms_crop_resize&cropH=2534&cropW=4505&xPos=0&yPos=234&width=862&height=485",
+    "publishedAt": "2026-12-21T19:37:53Z",
+    "author": null
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "'It must be crucial for you. For me, it is just another series': Shreyas Iyer hits back over ODI form, Sri Lanka series",
     "description": "Shreyas Iyer said his ODI omission would not distract him before India’s Sri Lanka T20I series. He understood selectors were seeking a team combination and vowed to seize future chances. After scoring 286 runs in 13 ODI innings in 2026, averaging 23.83, he ac…",
@@ -205,60 +223,6 @@ window.cricketNews = [
     "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-Kuwait-2.jpg",
     "publishedAt": "2026-12-21T08:37:23Z",
     "author": null
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Annie Knight and new husband Henry Brayshaw spending Christmas apart from his family as bitter feud with cricket legend James continues - and she shares plans to quit Australia",
-    "description": "Annie Knight has revealed that she and her husband Henry Brayshaw will be keeping their distance from his famous family this Christmas, as the bitter rift with his father.",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16384723/annie-knight-henry-brayshaw-james-brayshaw-christmas-family.html",
-    "image": "https://i.dailymail.com/1s/2026/12/21/04/113204053-0-image-m-5_1797828403115.jpg",
-    "publishedAt": "2026-12-21T06:13:40Z",
-    "author": "Jimmy Briggs"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Ricky Ponting explodes at Australian cricket bosses for 'sending kids out to do a man's job' as embarrassing Test blunder sparks furious backlash",
-    "description": "Ricky Ponting has unleashed on Australian cricket bosses over a baffling decision that backfired spectacularly during the second Test against New Zealand",
-    "url": "https://www.dailymail.com/sport/cricket/article-16384621/Ricky-Ponting-cricket-bosses-australia-new-zealand.html",
-    "image": "https://i.dailymail.com/1s/2026/12/21/03/113203453-0-image-m-88_1797824140611.jpg",
-    "publishedAt": "2026-12-21T06:01:01Z",
-    "author": "Josh Alston"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "Bank of Maharashtra shares sink 6% after Rs 93-crore cyber fraud; all funds recovered",
-    "description": "Bank of Maharashtra shares fell over 6% after cyber attackers siphoned off Rs 92.54 crore through 1,113 fraudulent transactions. The breach affected accounts belonging to the BCCI and Maharashtra government. The public sector lender has since restored the ent…",
-    "url": "https://m.economictimes.com/markets/stocks/news/bank-of-maharashtra-shares-sink-6-after-rs-93-crore-cyber-fraud-all-funds-recovered/articleshow/136911197.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-170422,resizemode-75,msid-136911197/markets/stocks/news/bank-of-maharashtra-shares-sink-6-after-rs-93-crore-cyber-fraud-all-funds-recovered.jpg",
-    "publishedAt": "2026-12-21T05:28:01Z",
-    "author": "Debaroti Adhikary"
-  },
-  {
-    "source": "CNA",
-    "title": "Grateful Perry sets Australian records with unbeaten hundred",
-    "description": "Dec 21 : Ellyse Perry scored a century to help Australia's women to a 2-0 one-day international series win over Sri Lanka at the weekend, in the process becoming her country's most prolific run-scorer in 50-overs cricket and across all formats. The all-rounde…",
-    "url": "https://www.channelnewsasia.com/sport/grateful-perry-sets-australian-records-unbeaten-hundred-6728906",
-    "image": "https://dam.mediacorp.sg/image/upload/s--OQ6wGz2A--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T033128Z_2_LYNXMPEMBK075_RTROPTP_3_CRICKET-WOMENS-WORLD-CUP-IND-AUS.JPG?itok=HG_RnRd8",
-    "publishedAt": "2026-12-21T03:31:28Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "India vs Sri Lanka 1st T20I predicted XI: Will Mohammed Siraj start in Rajkot?",
-    "description": "With the ODI series concluding in India's favour, here's a look at the predicted XI for the upcoming T20I series against Sri Lanka.",
-    "url": "https://www.cricketnews.com/en/cricket/news/india-vs-sri-lanka-1st-t20i-predicted-xi-siraj-start-rajkot/59fd9d8b3fb7da843fad6c0b",
-    "image": "https://s.yimg.com/lo/mysterio/api/971c7000f5642d7d68e92b3cd88665b0f08a454e431ed340cee3b5dae32c12f9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffafb148a4448295734441bac8681c328",
-    "publishedAt": "2026-12-21T03:30:01Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Matthew Fisher’s double-strike jolts Australia as New Zealand eyes a first win in 15 years",
-    "description": "ADELAIDE, Australia (AP) — Matthew Fisher took two key wickets Monday to improve New Zealand's prospects of winning a cricket test in Australia for the first time in 15 years.Australia resumed Monday at nine without loss, chasing a victory target of 351, and …",
-    "url": "https://sports.yahoo.com/general/articles/matthew-fisher-double-strike-jolts-030422752.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/198b5b5cc61d3eabc2576643ae830eb6e8ecf2811c5793599a0739b831d33467/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F4fb620d01223e6b9dfe4a8645d64af76.jpg",
-    "publishedAt": "2026-12-21T03:04:22Z",
-    "author": "Associated Press"
   }
 ]
 ;
