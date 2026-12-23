@@ -1,5 +1,95 @@
 window.cricketNews = [
   {
+    "source": "Cricketnews.com",
+    "title": "'The world's bowlers will thank me': IPL founder Lalit Modi jokes that he's 'confiscated' Vaibhav Sooryavanshi's bat",
+    "description": "IPL founder Lalit Modi took a cheeky dig at Vaibhav Sooryavanshi's explosive batting, joking that he had confiscated the youngster's bat to give bowlers some relief.",
+    "url": "https://www.cricketnews.com/en/cricket/news/lalit-modi-jokes-confiscated-vaibhav-sooryavanshi-bat/16392aeb81efb9e15f8117c9",
+    "image": "https://s.yimg.com/lo/mysterio/api/25cfdee34d474b994e18255106ae3572ce338d9cba31c73b7d564af41f02e256/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0f34209d6d6e30db075cc8766f197c03",
+    "publishedAt": "2026-12-22T06:34:43Z",
+    "author": "Anselm Noronha"
+  },
+  {
+    "source": "Business Standard",
+    "title": "How the top IPL bid for an uncapped Indian rose from ₹3.75 cr to ₹19.75 cr",
+    "description": "Siddharth Joon fetched more than all six capped Indians sold in Goa combined. Former Punjab Kings analyst Dan Weston says IPL teams are overpaying for young talent",
+    "url": "https://www.business-standard.com/sports/business/ipl-uncapped-player-bids-siddharth-joon-record-2027-126122100500_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797920297-4219.jpg",
+    "publishedAt": "2026-12-22T06:18:23Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "Business Standard",
+    "title": "Cricketer Mohammed Shami may join politics, in touch with RLD chief",
+    "description": "Amid speculation that fast bowler Mohammed Shami may join the Rashtriya Lok Dal, party sources said on Monday that the cricketer has been in touch with the party chief Jayant Chaudhary.\nA senior party leader, requesting anonymity, told PTI on Monday, \"Former …",
+    "url": "https://www.business-standard.com/politics/cricketer-mohammed-shami-may-join-politics-in-touch-with-rld-chief-126122200002_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/03/full/1793693613-3157.jpg",
+    "publishedAt": "2026-12-22T06:02:49Z",
+    "author": "Press Trust of India"
+  },
+  {
+    "source": "Pro Football Network",
+    "title": "‘He Is an Energy Vampire’ — 4-Time Pro Bowler Urges Patriots To ‘Move On’ From A.J. Brown",
+    "description": "The New England Patriots reached dizzying heights last season, but this year has been a step back. Injuries have played a major role, with superstar quarterback Drake Maye among those who have missed time.",
+    "url": "https://www.profootballnetwork.com/4-time-pro-bowler-urges-patriots-move-on-aj-brown/",
+    "image": "https://s.yimg.com/lo/mysterio/api/27c7a7a633860fcc0d2849646c4cddff6c0bd0648ecd546d27d83ebdf3297b62/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F469456901d9c1f1bfb4b0d07b3d4c82e.jpg",
+    "publishedAt": "2026-12-22T05:25:42Z",
+    "author": "Priyanshu Choudhary"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals",
+    "description": "The BCCI reportedly reconsidered plans to reinstate Rohit Sharma as India's ODI captain for the Zimbabwe series, with a report revealing why the move was dropped.",
+    "url": "https://www.cricketnews.com/en/cricket/news/why-bcci-dropped-plans-rohit-sharma-back-india-captain-zimbabwe-odis/9f532d5383eb523bc914b434",
+    "image": "https://s.yimg.com/lo/mysterio/api/9d80fa9068694c83500516d5281af8de8bab729e2bdb3292efd9112ecc6ad339/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8400b59fe6bd95a920b04e7a20a5f85c",
+    "publishedAt": "2026-12-22T04:27:06Z",
+    "author": "Anselm Noronha"
+  },
+  {
+    "source": "Pro Football Network",
+    "title": "‘It’s Not by Accident’ — 5-Time Pro Bowler Ranks Bo Nix’s ‘Clutch Gene’ Ahead of Josh Allen in Buildup to Bills-Broncos Matchup",
+    "description": "Josh Allen and Bo Nix are set to share the stage on Christmas Day, with plenty on the line for the Bills and Broncos. Both quarterbacks have made a habit of delivering when games get tight, and both are coming off wins in Week 15.",
+    "url": "https://www.profootballnetwork.com/bo-nix-clutch-gene-ranked-ahead-josh-allen-bills-broncos/",
+    "image": "https://s.yimg.com/lo/mysterio/api/efc9b2ecfe5b86c48afb27d10d8fac303fc956eb4a477063043a385d418b7e82/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F5c85a32504b8374204bd6159b7e78f72.jpg",
+    "publishedAt": "2026-12-22T03:56:10Z",
+    "author": "Arjun Bernardshaw"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Australia scramble for reinforcements as Mitchell Starc joins injury list for 3rd test",
+    "description": "MELBOURNE, Australia (AP) — Australia has called in reinforcements for its injury-ravaged team ahead of the third cricket test against New Zealand, with Mitchell Starc the latest casualty after the pace spearhead broke down with a hamstring strain during the …",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-scramble-reinforcements-mitchell-starc-034816499.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/e43157301b6a3b5d02d6bf95d073429309d0cb948d0d2bf37ea14f9e534aecde/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F4a2d970e341a9447e468a93c1798694e.jpg",
+    "publishedAt": "2026-12-22T03:48:16Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "How bone broth-drinking 'ball of energy' Sonny Baker became England's heir to Mark Wood - and got revenge on South Africa",
+    "description": "Sonny Baker certainly lives life to the maximum. Last week, he went for an English-record £2million in an IPL auction, was counter-punched for six fours in an over and beat the world's best team.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16385069/Sonny-Baker-England-South-Africa-revenge-bone-broth-Wood.html",
+    "image": "https://i.dailymail.com/1s/2026/12/21/15/113212679-0-image-m-83_1797865864235.jpg",
+    "publishedAt": "2026-12-22T02:00:46Z",
+    "author": "Richard Gibson"
+  },
+  {
+    "source": "The Punch",
+    "title": "ICC inspects Lagos venues ahead Women’s T20 W’Cup qualifiers",
+    "description": "The ICC has inspected Lagos cricket ovals ahead of the 2028 Women’s T20 World Cup Africa Division Two Qualifier, set for February 19 to 28, 2027.\n\nRead More: https://punchng.com/icc-inspects-lagos-venues-ahead-womens-t20-wcup-qualifiers/",
+    "url": "https://punchng.com/icc-inspects-lagos-venues-ahead-womens-t20-wcup-qualifiers/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22010852/Screenshot-2026-12-22-010759_1797898132-1200x630.webp",
+    "publishedAt": "2026-12-22T01:55:27Z",
+    "author": "Abiodun Adewale"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Travis Head cops furious spray from Mitchell Starc over Test blunder - as Aussie cricket superstar weighs up staggering $23million offer",
+    "description": "Travis Head has come under fire twice in the same Test match as the Australian batting superstar weighs up the richest deal in franchise cricket history.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16386943/travis-head-mitchell-starc-furious-spray-23million-cricket-offer.html",
+    "image": "https://i.dailymail.com/1s/2026/12/22/00/113220831-0-image-m-32_1797900575974.jpg",
+    "publishedAt": "2026-12-22T00:50:07Z",
+    "author": "Josh Alston"
+  },
+  {
     "source": "Mcalesternews.com",
     "title": "Freedom Ford Shootout recap: Bulldogs take consolation champs, Pittsburg teams claim third",
     "description": "Savanna boys claimed the consolation champions trophy while Savanna girls took consolation runners-up and Pittsburg boys and girls placed third in the Freedom Ford Shootout over the weekend. The Savanna boys started the tournament with a 58-45 loss to Class-2…",
@@ -178,51 +268,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/3484e912f08a6b18f32db42b7e40006e5ceb9ab9d6b24e6c0678d2e6ff90dc14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ff344456ef66f0ce740b17823369d6c21",
     "publishedAt": "2026-12-21T12:35:09Z",
     "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "IPL 2027 jerseys revealed: Full list of team kits for all 10 Indian Premier League franchises",
-    "description": "The countdown has begun for the upcoming edition of the Indian Premier League. Here are the jerseys of all 10 IPL franchises.",
-    "url": "https://www.cricketnews.com/en/cricket/news/ipl-2027-jerseys-list-team-kits-all-10-franchises/11dcf8bd6249308fc704b3b9",
-    "image": "https://s.yimg.com/lo/mysterio/api/af2e8d868b5ec85e575a4ec5c0cd6feb368013f342d87dc29454f00cd6ae6436/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F56886770e4cf03ac402cb4597a8a598d",
-    "publishedAt": "2026-12-21T10:16:40Z",
-    "author": "Ritabrata_Banerjee"
-  },
-  {
-    "source": "Asbury Park Press",
-    "title": "VOTE Who'll be Shore Boys Bowler of the Year? | Alliance Orthopedics poll (Exclusive)",
-    "description": "It's time to vote on who'll be the Shore Conference Boys Bowler of the Year.",
-    "url": "https://www.app.com/story/sports/high-school/bowling/2026/12/21/vote-shore-conference-boys-bowler-of-the-year-poll/93270044007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/f1b6289eaab685003657e255d9122f6b0d35a4d5eb2f6aea4958dd2f0ef64585/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2Ff0d8cbaa52a114fc53b9aa1b53f189d6.jpg_up.jpg",
-    "publishedAt": "2026-12-21T10:08:33Z",
-    "author": "Kevin Perrington-Turner"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jersey get ODI status & move closer to world cup",
-    "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cxddd7n5pre3o",
-    "image": "https://s.yimg.com/lo/mysterio/api/dee5c1ab6578a176abe255a334e25438ef5e4f435f06138f2d38753f3d05a108/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fad813280582c173880376afc1ca7cc27.jpg",
-    "publishedAt": "2026-12-21T09:04:49Z",
-    "author": "Brent Pilnick BBC Sport"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jersey get ODI status & move closer to world cup",
-    "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/025b/live/d9d076d0-fc5a-11f1-9f6d-4559d999607c.jpg",
-    "publishedAt": "2026-12-21T09:03:26Z",
-    "author": "Brent Pilnick"
-  },
-  {
-    "source": "Khabarhub.com",
-    "title": "Nepal crush Kuwait by 210 runs to end World Cup Qualifier campaign",
-    "description": "KATHMANDU: Nepal wrapped up their ICC World Cup Qualifier Play-off campaign in emphatic fashion, defeating Kuwait by 210 runs in their final match on Monday to register their biggest-ever victory by runs in One-Day International (ODI) cricket. The victory sur…",
-    "url": "https://english.khabarhub.com/2026/21/580313/",
-    "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-Kuwait-2.jpg",
-    "publishedAt": "2026-12-21T08:37:23Z",
-    "author": null
   }
 ]
 ;
