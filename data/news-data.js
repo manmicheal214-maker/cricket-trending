@@ -1,5 +1,50 @@
 window.cricketNews = [
   {
+    "source": "Dailymail.com",
+    "title": "Jonathan Trott interview: Mentoring Asa Tribe, why he took Bangladesh job and how to build a winning culture",
+    "description": "RICHARD GIBSON IN JOHANNESBURG: Preparing England's Test cricketers one day, trying to derail them the next. That's the unusual position Jonathan Trott finds himself in this Christmas.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16387809/Jonathan-Trott-interview-Tribe-England-Bangladesh.html",
+    "image": "https://i.dailymail.com/1s/2026/12/22/15/113232153-0-image-m-7_1797953326497.jpg",
+    "publishedAt": "2026-12-23T02:00:50Z",
+    "author": "Richard Gibson"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Hunt launched for masked thug with massive machete after attack on house",
+    "description": "The armed raider approaches the house in Doncaster before pulling out an enormous blade and using it to batter the front of the property.",
+    "url": "https://www.dailymail.com/news/article-16389363/Hunt-launched-masked-thug-massive-machete-attack-house.html",
+    "image": "https://i.dailymail.com/1s/2026/12/22/21/113237791-0-image-a-12_1797975426053.jpg",
+    "publishedAt": "2026-12-22T21:59:41Z",
+    "author": "Jamie Boys"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "yorkerapi 0.4.0",
+    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
+    "url": "https://pypi.org/project/yorkerapi/0.4.0/",
+    "image": null,
+    "publishedAt": "2026-12-22T21:48:55Z",
+    "author": null
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "White Ferns v Bangladesh live updates, third ODI from Bay Oval",
+    "description": "Live updates of the third ODI between the White Ferns and Bangladesh.",
+    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-third-odi-from-bay-oval/EQMYXRTCIVB7RPAN2PODG4JFQQ/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/FNPYQGYMNBCL5NSYUJNQPTTXCQ.jpg?auth=daedcdef0284fa8b1ab596c5566143ac0910e7ce5c3b2f1014a3fb5ea06af2f7",
+    "publishedAt": "2026-12-22T21:45:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket",
+    "description": "Smriti Mandhana struck her 19th international century as India posted 378 for five against South Africa. Her 137 off 117 balls took her past Laura Wolvaardt as women’s cricket’s leading century-maker. Mandhana and Shafali Verma added 255 for the second wicket…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ffab87d3-e0a7-495c-8d8d-3afd595f3405",
+    "image": null,
+    "publishedAt": "2026-12-22T21:19:00Z",
+    "author": null
+  },
+  {
     "source": "CBC News",
     "title": "Jason Harper named new Cricket Canada CEO, will lead organization's ICC reinstatement bid",
     "description": "Cricket Canada has named Jason Harper as its next chief executive officer. The organization said in a release issued Tuesday that Harper will take over the role Jan. 1. Harper will lead Cricket Canada's efforts to meet the International Cricket Council's rein…",
@@ -223,51 +268,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/0549c3fc6023cedb9efbe00af32f220655a308f1fac05c6fefe6bede67ce3caa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fef0b73383b05f87a4a785b389a6666c8",
     "publishedAt": "2026-12-22T07:35:01Z",
     "author": "Anselm Noronha"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "ISPL: Unbeaten Majhi Mumbai go top after eight-wicket win; Ahmedabad Lions beat Bengaluru Strikers",
-    "description": "Majhi Mumbai continued their winning run in Season 4 of the Indian Street Premier League (ISPL), registering an eight-wicket victory over Falcon Risers Hyderabad at the 1919 Sportz Cricket Stadium on Monday.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ad99ed83-cc69-4070-8bbe-b52513c714dc",
-    "image": null,
-    "publishedAt": "2026-12-22T07:34:00Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'The world's bowlers will thank me': IPL founder Lalit Modi jokes that he's 'confiscated' Vaibhav Sooryavanshi's bat",
-    "description": "IPL founder Lalit Modi took a cheeky dig at Vaibhav Sooryavanshi's explosive batting, joking that he had confiscated the youngster's bat to give bowlers some relief.",
-    "url": "https://www.cricketnews.com/en/cricket/news/lalit-modi-jokes-confiscated-vaibhav-sooryavanshi-bat/16392aeb81efb9e15f8117c9",
-    "image": "https://s.yimg.com/lo/mysterio/api/25cfdee34d474b994e18255106ae3572ce338d9cba31c73b7d564af41f02e256/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0f34209d6d6e30db075cc8766f197c03",
-    "publishedAt": "2026-12-22T06:34:43Z",
-    "author": "Anselm Noronha"
-  },
-  {
-    "source": "Business Standard",
-    "title": "How the top IPL bid for an uncapped Indian rose from ₹3.75 cr to ₹19.75 cr",
-    "description": "Siddharth Joon fetched more than all six capped Indians sold in Goa combined. Former Punjab Kings analyst Dan Weston says IPL teams are overpaying for young talent",
-    "url": "https://www.business-standard.com/sports/business/ipl-uncapped-player-bids-siddharth-joon-record-2027-126122100500_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797920297-4219.jpg",
-    "publishedAt": "2026-12-22T06:18:23Z",
-    "author": "Anish Kumar"
-  },
-  {
-    "source": "Business Standard",
-    "title": "Cricketer Mohammed Shami may join politics, in touch with RLD chief",
-    "description": "Amid speculation that fast bowler Mohammed Shami may join the Rashtriya Lok Dal, party sources said on Monday that the cricketer has been in touch with the party chief Jayant Chaudhary.\nA senior party leader, requesting anonymity, told PTI on Monday, \"Former …",
-    "url": "https://www.business-standard.com/politics/cricketer-mohammed-shami-may-join-politics-in-touch-with-rld-chief-126122200002_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/03/full/1793693613-3157.jpg",
-    "publishedAt": "2026-12-22T06:02:49Z",
-    "author": "Press Trust of India"
-  },
-  {
-    "source": "Pro Football Network",
-    "title": "‘He Is an Energy Vampire’ — 4-Time Pro Bowler Urges Patriots To ‘Move On’ From A.J. Brown",
-    "description": "The New England Patriots reached dizzying heights last season, but this year has been a step back. Injuries have played a major role, with superstar quarterback Drake Maye among those who have missed time.",
-    "url": "https://www.profootballnetwork.com/4-time-pro-bowler-urges-patriots-move-on-aj-brown/",
-    "image": "https://s.yimg.com/lo/mysterio/api/27c7a7a633860fcc0d2849646c4cddff6c0bd0648ecd546d27d83ebdf3297b62/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F469456901d9c1f1bfb4b0d07b3d4c82e.jpg",
-    "publishedAt": "2026-12-22T05:25:42Z",
-    "author": "Priyanshu Choudhary"
   }
 ]
 ;
