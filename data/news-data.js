@@ -1,5 +1,59 @@
 window.cricketNews = [
   {
+    "source": "Researchbuzz.me",
+    "title": "Ramesh Tendulkar, Shakespeare’s Gatehouse, Swarmholler, More: Wednesday ResearchBuzz, December 23, 2026",
+    "description": "NEW RESOURCES Free Press Journal: Sachin Tendulkar Uses ChatGPT To Create Website Showcasing Late Father Writings - VIDEO. \"Artificial intelligence is helping cricket legend Sachin Tendulkar preserve and share a deeply personal part of his family history. The…",
+    "url": "https://researchbuzz.me/2026/12/23/ramesh-tendulkar-shakespeares-gatehouse-swarmholler-more-wednesday-researchbuzz-december-23-2026/",
+    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+    "publishedAt": "2026-12-23T21:59:45Z",
+    "author": "Tara Calishain"
+  },
+  {
+    "source": "ClutchPoints",
+    "title": "Prairie View A&M’s Tremaine Jackson gets contract boost following HBCU National Championship",
+    "description": "Fresh off of his huge win in the Cricket Celebration Bowl, Tremaine Jackson is getting a contract boost from Prairie View A&M. According to a report by Chris Hummer of 247Sports, Prairie View A&M is amending Tremaine Jackson’s contract. “Fresh off a Celebrati…",
+    "url": "https://clutchpoints.com/hbcu/prairie-view-ams-tremaine-jackson-gets-contract-boost-following-hbcu-national-championship",
+    "image": "https://s.yimg.com/lo/mysterio/api/d322612b85b150bd9be72ab48bcf635cc3c4a3f3c8e45ca8843e38bc7a77ba71/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F548740d8866e394d1ad9e75184588b51.jpg_up.jpg",
+    "publishedAt": "2026-12-23T20:31:05Z",
+    "author": "ClutchPoints Randall Barnes"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
+    "description": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.",
+    "url": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
+    "image": "https://live-production.wcms.abc-cdn.net.au/316fb048091488170ff347336745bdb7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+    "publishedAt": "2026-12-23T20:26:10Z",
+    "author": null
+  },
+  {
+    "source": "ClutchPoints",
+    "title": "Buccaneers make official Tristan Wirfs IR decision",
+    "description": "The Tampa Bay Buccaneers will finish the 2026 season without left tackle Tristan Wirfs. The team placed the five-time Pro Bowler on injured reserve Wednesday after he suffered a knee injury in Sunday’s 32-20 home loss to the New Orleans Saints. The Buccaneers…",
+    "url": "https://clutchpoints.com/nfl/tampa-bay-buccaneers/buccaneers-news-tampa-bay-official-tristan-wirfs-ir-decision",
+    "image": "https://s.yimg.com/lo/mysterio/api/2f93c69294705122d99f125a5c6d51636c77d2bfdd84f26e8897bf8f35e269c7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fd1d154561bea08e77ab73f279eef79de.jpg_up.jpg",
+    "publishedAt": "2026-12-23T20:15:50Z",
+    "author": "ClutchPoints Josh Davis"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+    "description": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T085622Z_1774598791_UP1EMCI0OTX33_RTRMADP_3_CRICKET-TEST-ZAF-ENG-1798050604.jpg?resize=1872%2C1080",
+    "publishedAt": "2026-12-23T19:01:05Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "CNA",
+    "title": "Australia's Smith retained by PSL franchise Multan Sultans",
+    "description": "Dec 23 : Pakistan Super League (PSL) franchise Multan Sultans announced the retention of Australian batter Steve Smith on Wednesday, making him their third direct signing ahead of the 2027 season.The 37-year-old Smith, Australia's second highest test run scor…",
+    "url": "https://www.channelnewsasia.com/sport/australias-smith-retained-psl-franchise-multan-sultans-6734736",
+    "image": "https://dam.mediacorp.sg/image/upload/s--a2nLLGoy--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T180026Z_1_LYNXMPEMBM1F1_RTROPTP_3_CRICKET-ASHES.JPG?itok=d0iAODDy",
+    "publishedAt": "2026-12-23T18:00:26Z",
+    "author": null
+  },
+  {
     "source": "CNA",
     "title": "Pope stays behind to bolster England squad",
     "description": "PRETORIA, Dec 23 : England have kept Ollie Pope in their squad for the rest of the series against South Africa after he was drafted in as batting cover for their first test win, the England and Wales Cricket Board said on Wednesday.Pope was part of the second…",
@@ -214,60 +268,6 @@ window.cricketNews = [
     "image": "https://i.dailymail.com/1s/2026/12/22/21/113237791-0-image-a-12_1797975426053.jpg",
     "publishedAt": "2026-12-22T21:59:41Z",
     "author": "Jamie Boys"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "yorkerapi 0.4.0",
-    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
-    "url": "https://pypi.org/project/yorkerapi/0.4.0/",
-    "image": null,
-    "publishedAt": "2026-12-22T21:48:55Z",
-    "author": null
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "White Ferns v Bangladesh live updates, third ODI from Bay Oval",
-    "description": "Live updates of the third ODI between the White Ferns and Bangladesh.",
-    "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-third-odi-from-bay-oval/EQMYXRTCIVB7RPAN2PODG4JFQQ/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/FNPYQGYMNBCL5NSYUJNQPTTXCQ.jpg?auth=daedcdef0284fa8b1ab596c5566143ac0910e7ce5c3b2f1014a3fb5ea06af2f7",
-    "publishedAt": "2026-12-22T21:45:00Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket",
-    "description": "Smriti Mandhana struck her 19th international century as India posted 378 for five against South Africa. Her 137 off 117 balls took her past Laura Wolvaardt as women’s cricket’s leading century-maker. Mandhana and Shafali Verma added 255 for the second wicket…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ffab87d3-e0a7-495c-8d8d-3afd595f3405",
-    "image": null,
-    "publishedAt": "2026-12-22T21:19:00Z",
-    "author": null
-  },
-  {
-    "source": "CBC News",
-    "title": "Jason Harper named new Cricket Canada CEO, will lead organization's ICC reinstatement bid",
-    "description": "Cricket Canada has named Jason Harper as its next chief executive officer. The organization said in a release issued Tuesday that Harper will take over the role Jan. 1. Harper will lead Cricket Canada's efforts to meet the International Cricket Council's rein…",
-    "url": "https://www.cbc.ca/sports/cricket-canada-ceo-jason-harper-9.7472270",
-    "image": "https://i.cbc.ca/ais/d0acc6c5-7410-40c5-931d-ffc6daf753d2,1797972683520/full/max/0/default.jpg?im=Crop%2Crect%3D%28775%2C1008%2C1499%2C843%29%3B",
-    "publishedAt": "2026-12-22T20:51:49Z",
-    "author": null
-  },
-  {
-    "source": "Pypi.org",
-    "title": "yorkerapi 0.3.3",
-    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
-    "url": "https://pypi.org/project/yorkerapi/0.3.3/",
-    "image": null,
-    "publishedAt": "2026-12-22T19:30:41Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-    "description": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
-    "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ab7bd-1797961661.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-22T19:15:10Z",
-    "author": "Reuters"
   }
 ]
 ;
