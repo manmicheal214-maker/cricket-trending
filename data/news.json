@@ -1,5 +1,32 @@
 [
   {
+    "source": "Cricketnews.com",
+    "title": "Why did Marco Jansen retire from the IPL at 26? South Africa star explains Rs 7 crore PBKS exit amid PSL rumours",
+    "description": "South Africa all-rounder Marco Jansen breaks his silence after retiring from the IPL at 26, explaining why he turned down Rs 7 crore from PBKS to prioritise the Proteas.",
+    "url": "https://www.cricketnews.com/en/cricket/news/marco-jansen-breaks-silence-ipl-retirement-punjab-kings-psl/dab2a4b471a96e2f45f160e7",
+    "image": "https://s.yimg.com/lo/mysterio/api/4e39b02c391ac81b5979347b45e40db7c11ded2f77c30da45d6cdbc16ea46a97/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbe6594973d698143ce555501c5c00025_up.jpg",
+    "publishedAt": "2026-12-23T09:41:22Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Business Standard",
+    "title": "IPL teams overpay in the race to spot the next superstar, says Dan Weston",
+    "description": "Former Punjab Kings analyst Dan Weston discusses Siddharth Joon's ₹19.75 crore IPL 2027 deal and why teams risk overvaluing performances in state T20 leagues.",
+    "url": "https://www.business-standard.com/sports/business/ipl-ipl-2027-auction-dan-weston-interview-uncapped-players-126122300279_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-03/22/full/1711089108-3549.jpg",
+    "publishedAt": "2026-12-23T07:03:37Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "Pypi.org",
+    "title": "yorkerapi 0.4.1",
+    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
+    "url": "https://pypi.org/project/yorkerapi/0.4.1/",
+    "image": null,
+    "publishedAt": "2026-12-23T06:15:49Z",
+    "author": null
+  },
+  {
     "source": "Dailymail.com",
     "title": "Jonathan Trott interview: Mentoring Asa Tribe, why he took Bangladesh job and how to build a winning culture",
     "description": "RICHARD GIBSON IN JOHANNESBURG: Preparing England's Test cricketers one day, trying to derail them the next. That's the unusual position Jonathan Trott finds himself in this Christmas.",
@@ -241,32 +268,5 @@
     "image": "https://s.yimg.com/lo/mysterio/api/07b644215754eb0497b80156882f2a93c1672950d6958121fc3f04a13af3a408/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3ffe6d6e732c63bb06147dc07ccca5f5.jpg_up.jpg",
     "publishedAt": "2026-12-22T10:09:58Z",
     "author": "Ffion Wynne"
-  },
-  {
-    "source": "BBC News",
-    "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
-    "description": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg",
-    "publishedAt": "2026-12-22T10:09:54Z",
-    "author": "Ffion Wynne"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Disgraced cricket chief banned for 'inappropriate behaviour' is the stepfather of Made In Chelsea star Andy Jordan and attended his lavish wedding before being probed over complaint from junior female colleagues",
-    "description": "Middlesex chief executive Andrew Cornish was handed a ban from the sport after a seven-month investigation upheld a complaint of 'engaging in unwanted physical contact with a female employee.'",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16387739/Disgraced-cricket-chief-banned-inappropriate-behaviour-stepfather-Andy-Jordan.html",
-    "image": "https://i.dailymail.com/1s/2026/12/22/08/113225509-0-image-m-22_1797928956479.jpg",
-    "publishedAt": "2026-12-22T09:19:57Z",
-    "author": "Laura Fox, Tamara Prenn"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'Start showing a bit of common sense': Geoffrey Boycott criticises Harry Brook's 'village green slogs' batting in SA vs ENG Test",
-    "description": "Geoffrey Boycott criticised Harry Brook's reckless batting approach during England's Test against South Africa, urging the batter to show better judgement at the crease.",
-    "url": "https://www.cricketnews.com/en/cricket/news/geoffrey-boycott-criticises-harry-brook-batting-sa-vs-eng-test/fc13739efb641361d03ae169",
-    "image": "https://s.yimg.com/lo/mysterio/api/0549c3fc6023cedb9efbe00af32f220655a308f1fac05c6fefe6bede67ce3caa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fef0b73383b05f87a4a785b389a6666c8",
-    "publishedAt": "2026-12-22T07:35:01Z",
-    "author": "Anselm Noronha"
   }
 ]
