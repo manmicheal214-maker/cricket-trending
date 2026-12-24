@@ -1,5 +1,176 @@
 window.cricketNews = [
   {
+    "source": "CNA",
+    "title": "Pope stays behind to bolster England squad",
+    "description": "PRETORIA, Dec 23 : England have kept Ollie Pope in their squad for the rest of the series against South Africa after he was drafted in as batting cover for their first test win, the England and Wales Cricket Board said on Wednesday.Pope was part of the second…",
+    "url": "https://www.channelnewsasia.com/sport/pope-stays-behind-bolster-england-squad-6734536",
+    "image": "https://dam.mediacorp.sg/image/upload/s--KoXDLi9c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T152436Z_1_LYNXMPEMBM17T_RTROPTP_3_CRICKET-TEST-ENG-PAK-PREVIEW.JPG?itok=SVPGGqeN",
+    "publishedAt": "2026-12-23T15:24:36Z",
+    "author": null
+  },
+  {
+    "source": "BBC News",
+    "title": "Lancashire sign Worcestershire paceman Finch",
+    "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
+    "url": "https://www.bbc.com/sport/cricket/articles/c5744lgegrjyo",
+    "image": "https://s.yimg.com/lo/mysterio/api/8f91164653aa3bc23e9839e7c53e85e47ddb0cfcf33f5c10a578aa23ccfb92f0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F026e262a3c4f486d1419e44032407063.jpg",
+    "publishedAt": "2026-12-23T15:15:31Z",
+    "author": "BBC"
+  },
+  {
+    "source": "BBC News",
+    "title": "Lancashire sign England Lions paceman Finch",
+    "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6927/live/eeefd340-fd58-11f1-bba1-1dc7aaef0ea9.jpg",
+    "publishedAt": "2026-12-23T15:15:26Z",
+    "author": null
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+    "description": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-01-08T005020Z_1895976435_UP1EM1802BV7X_RTRMADP_3_CRICKET-ASHES-1798036841.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-23T15:05:33Z",
+    "author": "The Associated Press"
+  },
+  {
+    "source": "CNA",
+    "title": "South Africa must believe in their number one status, says Rickelton",
+    "description": "PRETORIA, Dec 23 : South Africa batter Ryan Rickelton concedes his side sometimes struggle to believe they are the world's top-ranked test team and says watching free-scoring teammate Marques Ackerman bat fills him with anxiety.The home side lost the first te…",
+    "url": "https://www.channelnewsasia.com/sport/south-africa-must-believe-in-their-number-one-status-says-rickelton-6734451",
+    "image": "https://dam.mediacorp.sg/image/upload/s--JAKT2Zki--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T143747Z_1_LYNXMPEMBM14K_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=zlLG6t03",
+    "publishedAt": "2026-12-23T14:38:17Z",
+    "author": null
+  },
+  {
+    "source": "Socialsamosa.com",
+    "title": "Netflix India's Vamsi Murthy on mapping audiences before marketing a title",
+    "description": "From cricket and celebrity associations to creators and commerce partnerships, the streaming platform is using varied routes to build title visibility.",
+    "url": "https://www.socialsamosa.com/marketing-shorts/netflix-india-vamsi-murthy-marketing-12940155",
+    "image": "https://img-cdn.publive.online/fit-in/1200x675/filters:format(webp)/socialsamosa/media/media_files/2026/12/23/vamsi-murthy-2026-12-23-16-59-56.jpeg",
+    "publishedAt": "2026-12-23T14:18:07Z",
+    "author": "Soumya Gawri"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "England cricketer Carse reprimanded over incident in early hours in August",
+    "description": "LONDON (AP) — Brydon Carse, who plays cricket for England, has been reprimanded after an incident in August when he was handcuffed by police on suspicion of being drunk and disorderly on a night out in Derby. The Cricket Regulator has completed its investigat…",
+    "url": "https://sports.yahoo.com/cricket/articles/england-cricketer-carse-reprimanded-over-135201347.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7f54b0c57e5cf87e11b6aa2085c1df7b36608cf16bebdc4925866ca0360a32be/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fc7c62790993b43192b161009585bade9.jpg",
+    "publishedAt": "2026-12-23T13:52:01Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "CNA",
+    "title": "Carse reprimanded over nightclub incident but avoids England ban",
+    "description": "Dec 23 : England bowler Brydon Carse has been reprimanded for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub, the Cricket Regulator said on Wednesday, with no further sanc…",
+    "url": "https://www.channelnewsasia.com/sport/carse-reprimanded-over-nightclub-incident-avoids-england-ban-6734391",
+    "image": "https://dam.mediacorp.sg/image/upload/s--l8Y3ILtJ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T135049Z_1_LYNXMPEMBM10S_RTROPTP_3_CRICKET-ASHES.JPG?itok=SnJkpEsx",
+    "publishedAt": "2026-12-23T13:50:49Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'We pay fair value': Multan Sultans owner explains why overseas PSL stars earn more than Pakistan players because of IPL",
+    "description": "With more and more talks about the finances of PSL, Multan Sultans owner Gohar Shah explains how the league can bring in all the big stars.",
+    "url": "https://www.cricketnews.com/en/cricket/news/gohar-shah-explains-why-overseas-psl-stars-paid-more-pakistan-players-ipl/1a46785f52a13a7f036bf801",
+    "image": "https://s.yimg.com/lo/mysterio/api/784a6855d18cd7c5778ac4e94c3fd1d18d89b9a3bf975f0431e32956f009225c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8380d0ef53a2ff7a4ca099312dd2233c",
+    "publishedAt": "2026-12-23T13:21:50Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Carse reprimanded for incident outside Derby nightclub",
+    "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_061f93fa-baec-4a8f-b101-11e9f916a8a2",
+    "image": null,
+    "publishedAt": "2026-12-23T12:08:35Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Brydon Carse avoids England ban over nightclub arrest",
+    "description": "The England and Wales Cricket Board says it now ‘considers the matter closed’",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39925119-34e4-4a86-ac43-d8b78484374d",
+    "image": null,
+    "publishedAt": "2026-12-23T12:08:05Z",
+    "author": null
+  },
+  {
+    "source": "BBC News",
+    "title": "Carse reprimanded for incident outside Derby nightclub",
+    "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a66e/live/bb46e000-fec6-11f1-9636-1b6afc693e7b.jpg",
+    "publishedAt": "2026-12-23T12:01:37Z",
+    "author": null
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "ICC ODI Rankings: Shubman Gill maintains top spot while Kohli lessens the gap; Rohit rises to 4th",
+    "description": "Gill increases his lead at the top of the rankings for ODI batters following his superb unbeaten 172 in the series finale with Sri Lanka, leaving India with three players - Gill (first), Virat Kohli (second) and Rohit (fourth) - inside the top four in this ca…",
+    "url": "https://m.economictimes.com/news/sports/cricket/icc-odi-rankings-gill-maintains-top-spot-while-kohli-lessens-the-gap-rohit-rises-to-4th/articleshow/136981881.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-139116,resizemode-75,msid-136981881/news/sports/cricket/icc-odi-rankings-gill-maintains-top-spot-while-kohli-lessens-the-gap-rohit-rises-to-4th.jpg",
+    "publishedAt": "2026-12-23T11:28:52Z",
+    "author": "ANI"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Elizabeth Metzger Reads Jean Valentine",
+    "description": "On The New Yorker’s Poetry Podcast, the poet Elizabeth Metzger joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.”",
+    "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
+    "image": "https://media.newyorker.com/photos/6b2978b73fa37ea8b5b7dbb2/16:9/w_1200,h_675,c_limit/Metzger_Yvette_Roman(2).jpeg",
+    "publishedAt": "2026-12-23T11:00:00Z",
+    "author": "Kevin Young"
+  },
+  {
+    "source": "The Times of India",
+    "title": "Hapur: PM Modi & Mohammad Shami share a warm hug; RLD hints at Cricketer's political alignment",
+    "description": "<p>Prime Minister Narendra Modi and Indian cricketer Mohammad Shami shared a warm hug during an event in Hapur, Uttar Pradesh. The interaction has sparked political speculation, with the Rashtriya Lok Dal (RLD) hinting at Shami's possible political alignment.…",
+    "url": "https://economictimes.indiatimes.com/news/short-videos/hapur-pm-modi-mohammad-shami-share-a-warm-hug-rld-hints-at-cricketers-political-alignment/videoshow/136980203.cms",
+    "image": "https://img.etimg.com/thumb/msid-136980203,width-1200,height-900,overlay-economictimes/news/short-videos/hapur-pm-modi-mohammad-shami-share-a-warm-hug-rld-hints-at-cricketers-political-alignment.jpg",
+    "publishedAt": "2026-12-23T10:49:02Z",
+    "author": "ET Online"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Raiders’ Maxx Crosby injury update is a sigh of relief for Las Vegas defense",
+    "description": "The Las Vegas Raiders received an encouraging update on star defensive end Maxx Crosby after concerns emerged about his shoulder . The five-time Pro Bowler appeared to be dealing with discomfort during the team’s latest loss, raising questions about his avail…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6cb91bc6-8f40-47ce-bc80-77bc11f8ed1e",
+    "image": null,
+    "publishedAt": "2026-12-23T10:46:20Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Vaibhav Sooryavanshi opens the ‘kewadi’ to his village home in Bihar's Samastipur; gives a sneak peek into his humble life showing everything from 'bathani’, ‘naad’ and ‘kothi’, takes viewers down childhood's memory lane",
+    "description": "Vaibhav Sooryavanshi showed parts of his home in Tajpur, Samastipur, before India's series against Sri Lanka. He showed the courtyard, veranda, cooking stove, hand pump, grain-storage equipment and items used for cattle. He had played ten T20 internationals f…",
+    "url": "https://timesofindia.indiatimes.com/etimes/trending/vaibhav-sooryavanshi-opens-the-kewadi-to-his-village-home-in-bihars-samastipur-gives-a-sneak-peek-into-his-humble-life-showing-everything-from-bathani-naad-and-kothi-takes-viewers-down-childhoods-memory-lane/articleshow/136979284.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136979512/136979512.jpg",
+    "publishedAt": "2026-12-23T10:44:02Z",
+    "author": "TOI Lifestyle Desk"
+  },
+  {
+    "source": "BBC News",
+    "title": "Jansen returns to Gloucestershire for 2027",
+    "description": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
+    "url": "https://www.bbc.com/sport/cricket/articles/cxm224qevg5mo",
+    "image": "https://s.yimg.com/lo/mysterio/api/acca9343c9c1a24724ec57f8f410fb2054cec08aadad0bc8212fea8a8e490f3b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F59017c070598c4ea5f887ca88febb764.jpg",
+    "publishedAt": "2026-12-23T10:40:28Z",
+    "author": "BBC"
+  },
+  {
+    "source": "BBC News",
+    "title": "Jansen returns to Gloucestershire for 2027",
+    "description": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5f74/live/86991eb0-feba-11f1-b629-6b90790b66f4.jpg",
+    "publishedAt": "2026-12-23T10:34:01Z",
+    "author": null
+  },
+  {
     "source": "Cricketnews.com",
     "title": "Why did Marco Jansen retire from the IPL at 26? South Africa star explains Rs 7 crore PBKS exit amid PSL rumours",
     "description": "South Africa all-rounder Marco Jansen breaks his silence after retiring from the IPL at 26, explaining why he turned down Rs 7 crore from PBKS to prioritise the Proteas.",
@@ -97,177 +268,6 @@ window.cricketNews = [
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ab7bd-1797961661.jpg?resize=1920%2C1440",
     "publishedAt": "2026-12-22T19:15:10Z",
     "author": "Reuters"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Abhishek Kapoor on his love for cricket: Playing a cricketer on screen would be a dream role",
-    "description": "Abhishek Kapoor, who balances his acting career with his passion for cricket, captained Delhi Titans to their fourth consecutive Actors Cricket Bash title. He discusses his approach to preparing for tournaments, why he believes every child should take up a sp…",
-    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/abhishek-kapoor-on-his-love-for-cricket-playing-a-cricketer-on-screen-would-be-a-dream-role/articleshow/136958988.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136959317/136959317.jpg",
-    "publishedAt": "2026-12-22T17:31:01Z",
-    "author": "Neha Maheshwri"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Gautam Gambhir sleeping video row: BCCI takes firm action against employee who reportedly leaked secretly recorded video inside team bus",
-    "description": "BCCI has taken swift action after a third-party bus cleaner allegedly filmed and leaked a video of Gautam Gambhir sleeping on the team bus in Rajkot.",
-    "url": "https://www.cricketnews.com/en/cricket/news/gautam-gambhir-sleeping-video-bcci-action-team-bus/3179fdb90d246f498baa6cc5",
-    "image": "https://s.yimg.com/lo/mysterio/api/2ba2afe256470853fe62d3aad8734d1bbca729560e25071e485a766455bd99ce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F58d021d32cf196873d9da7b7989045e7",
-    "publishedAt": "2026-12-22T17:26:24Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily",
-    "description": "RAJKOT, India (AP) — Spinner Axar Patel took the spotlight from teenager Vaibhav Sooryavanshi's home debut with 4-26 in four overs as India beat Sri Lanka in the first of three cricket Twenty20s on Tuesday.The 15-year-old Sooryavanshi's maiden appearance for …",
-    "url": "https://sports.yahoo.com/cricket/articles/patel-4-26-takes-spotlight-172026326.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/8e4c36083a0956aa04b6eee090bc8ee232dd46296ac1d77ef900bdad0f7682ac/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F33cbb34376e2efaf4cbfcaf44fd6c904.jpg",
-    "publishedAt": "2026-12-22T17:20:26Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Who averages the most runs per Test in men's cricket?",
-    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3d0d4061-2b79-4f1a-912d-94db3ab8eb4c",
-    "image": null,
-    "publishedAt": "2026-12-22T17:04:54Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Who averages the most runs per Test in men's cricket?",
-    "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/923a/live/d66236e0-fe22-11f1-8a12-ff4890b186c7.jpg",
-    "publishedAt": "2026-12-22T17:04:49Z",
-    "author": "Jonty Colman"
-  },
-  {
-    "source": "Heavy.com",
-    "title": "India vs Sri Lanka 1st T20 Live: Starting XI, Where to Watch, & Predictions",
-    "description": "India vs Sri Lanka 1st T20 (of 3): Here are the probably starting XI, predictions, and where you can watch the match. The post India vs Sri Lanka 1st T20 Live: Starting XI, Where to Watch, & Predictions appeared first on HEAVY.",
-    "url": "https://heavy.com/sports/cricket/india-sri-lanka-t20-xi-predictions-where-to-watch/",
-    "image": "https://s.yimg.com/lo/mysterio/api/c938e76ddc57945cc32618e2af6e9cca4f821eec7dc31fcd5d56107c859b7649/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F7de3defec5e9dd45d0a1c65e0a8d0add.jpg",
-    "publishedAt": "2026-12-22T16:07:54Z",
-    "author": "Caleb Kerney"
-  },
-  {
-    "source": "Heavy.com",
-    "title": "India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch",
-    "description": "India vs Sri Lanka 1st T20 (of 3): Here are the probably starting XI, predictions, and where you can watch the match. The post India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch appeared first on HEAVY.",
-    "url": "https://heavy.com/sports/cricket/india-sri-lanka-t20-vaibhav-sooryavanshi-xi-predictions-where-to-watch/",
-    "image": "https://s.yimg.com/lo/mysterio/api/c938e76ddc57945cc32618e2af6e9cca4f821eec7dc31fcd5d56107c859b7649/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F7de3defec5e9dd45d0a1c65e0a8d0add.jpg",
-    "publishedAt": "2026-12-22T16:07:54Z",
-    "author": "Caleb Kerney"
-  },
-  {
-    "source": "The Punch",
-    "title": "Christmas: Lagos council sells chickens to over 2,000 residents at N3,500 each",
-    "description": "Odi-Olowo/Ojuwoye LCDA chairman Seyi Jakande sold subsidised chickens at N3,500 each to over 2,000 residents to ease Christmas costs.\n\nRead More: https://punchng.com/christmas-lagos-council-sells-chickens-to-over-2000-residents-at-n3500-each/",
-    "url": "https://punchng.com/christmas-lagos-council-sells-chickens-to-over-2000-residents-at-n3500-each/",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22164451/IMG_1934_1797954291-1013x630.webp",
-    "publishedAt": "2026-12-22T15:54:52Z",
-    "author": "Samuel Omotere"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Youngest cricketers to feature in an international match in India: Vaibhav Sooryavanshi scripts history again",
-    "description": "At 15 years, 270 days, Vaibhav Sooryavanshi breaks Nitish Kumar and Piyush Chawla's records to become the youngest to play international cricket in India.",
-    "url": "https://www.cricketnews.com/en/cricket/news/youngest-cricketers-feature-international-match-india/16d57d4dc11c26a4e141412e",
-    "image": "https://s.yimg.com/lo/mysterio/api/ed3d29260fe126084825077d36b3998af3d0ae173ed698d8d8d4bab07e65850c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F2f8dfe7e7082bf32193662497ee81f8e",
-    "publishedAt": "2026-12-22T15:02:48Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "yorkerapi 0.3.2",
-    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
-    "url": "https://pypi.org/project/yorkerapi/0.3.2/",
-    "image": null,
-    "publishedAt": "2026-12-22T14:47:37Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Highest successful run chases in all T20 cricket at Niranjan Shah Stadium, Rajkot: Full list of records including IPL and T20Is",
-    "description": "With the first T20I between India and Sri Lanka set for Rajkot, here's a look at the highest successful run chases at the Niranjan Shah Stadium.",
-    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-t20-niranjan-shah-stadium-rajkot/66f0c85cd153372730ed1d40",
-    "image": "https://s.yimg.com/lo/mysterio/api/87374785a6b6ec6096b3aa0fde41990cfb197ad883edfb6ddc2713ae7def0afe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fc5660309bd95b85392eb9be471dcc973_up.jpg",
-    "publishedAt": "2026-12-22T14:30:00Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Biztoc.com",
-    "title": "Get the best out of Harry Brook! Stephen Fleming's big task | The Telegraph Cricket podcast",
-    "description": "Nick Hoult reflect on England's impressive win against South Africa in Stephen Fleming's first game in charge and what he can do ...",
-    "url": "https://biztoc.com/x/6dd9356fdc6da090",
-    "image": "https://cdn.biztoc.com/6dd9356fdc6da090_s.webp",
-    "publishedAt": "2026-12-22T12:49:41Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Steve Smith heads to PSL: Australia star's salary, earning and contract details in Pakistan Super League revealed",
-    "description": "Steve Smith has signed a three-year PSL deal with Multan Sultans (2027–2029). Check his reported salary, earnings, and comparison with past IPL contracts.",
-    "url": "https://www.cricketnews.com/en/cricket/news/steve-smith-psl-salary-earning-contract-pakistan-super-league/62730aa837b17571f0ed428f",
-    "image": "https://s.yimg.com/lo/mysterio/api/c624d635deee2ea415c0019e14b0adeed4b6ebfdbc20f37894cad2c8a8d838ba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fe279797bce025f7c0ebad02450ca7390",
-    "publishedAt": "2026-12-22T12:21:15Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-    "description": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
-    "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-28T180847Z_1675578338_UP1EM6S1EELBO_RTRMADP_3_CRICKET-ENG-NZL-1797940734.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-22T12:15:24Z",
-    "author": "AFP"
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Dhoni Confident In India's Gaming Talent",
-    "description": "Cricket legend Mahendra Singh Dhoni expressed strong confidence in India's potential to excel on the global gaming stage, highlighting the country's inherent strength in skill-based activities and the increasing accessibility of gaming through smartphone adop…",
-    "url": "https://www.rediff.com/sports/report/dhoni-backs-indias-potential-on-global-gaming-stage/20261222.htm",
-    "image": "https://im.rediff.com/1600-900/money/2021/aug/02dhoni.jpg",
-    "publishedAt": "2026-12-22T12:10:15Z",
-    "author": "Rediff Sports Desk"
-  },
-  {
-    "source": "CNA",
-    "title": "Selection dilemma for England after test victory over South Africa",
-    "description": "PRETORIA, Dec 22 : England face a selection dilemma with Jamie Smith back in contention to play the second test against South Africa, which starts at Centurion on Saturday.First-choice wicketkeeper Smith sat out England's 218-run win in the first test in Joha…",
-    "url": "https://www.channelnewsasia.com/sport/selection-dilemma-england-after-test-victory-over-south-africa-6732026",
-    "image": "https://dam.mediacorp.sg/image/upload/s--tHeVUlTQ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T115828Z_1_LYNXMPEMBL0XE_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=f6Kc5mNU",
-    "publishedAt": "2026-12-22T11:58:28Z",
-    "author": null
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Pranesh M Crowned Chess Champion At Google Play Arena",
-    "description": "Grandmaster Pranesh M secured the chess title at the inaugural Google Play Arena by defeating Arjun Erigaisi in an Armageddon decider. The multi-title gaming championship also saw cricket icon MS Dhoni participate in a Battle Royale show match, drawing signif…",
-    "url": "https://www.rediff.com/sports/report/pranesh-stuns-arjun-erigaisi-to-win-google-play-arena-chess-title/20261222.htm",
-    "image": "https://im.rediff.com/1600-900/money/2019/oct/22ms-dhoni.jpg",
-    "publishedAt": "2026-12-22T11:28:03Z",
-    "author": "Rediff Sports Desk"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-    "description": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-09T164820Z_885548944_UP1EM791AOIW2_RTRMADP_3_CRICKET-T20-ENG-IND-1797932988.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-22T11:17:23Z",
-    "author": "Kevin Hand"
-  },
-  {
-    "source": "BBC News",
-    "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
-    "description": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cqr7752j4grjo",
-    "image": "https://s.yimg.com/lo/mysterio/api/07b644215754eb0497b80156882f2a93c1672950d6958121fc3f04a13af3a408/lightyear_networkapi/resizefill_w1024_h576%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3ffe6d6e732c63bb06147dc07ccca5f5.jpg_up.jpg",
-    "publishedAt": "2026-12-22T10:09:58Z",
-    "author": "Ffion Wynne"
   }
 ]
 ;
