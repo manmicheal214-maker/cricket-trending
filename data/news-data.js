@@ -1,5 +1,59 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "Lions' Amon-Ra St. Brown suffered broken rib against Vikings, says he wants to play Week 16 vs. Giants",
+    "description": "The four-time Pro Bowler has played in all four of the Lions games this season and cited the importance of Detroit winning its next three games, which could earn the No. 2 seed in the NFC.",
+    "url": "https://sports.yahoo.com/nfl/article/lions-amon-ra-st-brown-suffered-broken-rib-against-vikings-says-he-wants-to-play-week-16-vs-giants-220408298.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/80752a207330e4144c4d217711f4929cf558390309a9b0278d2300ba84acb818/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcde63b34-526e-4fae-9778-7db0ab2fe92d",
+    "publishedAt": "2026-12-24T22:04:08Z",
+    "author": "Ian Casselberry"
+  },
+  {
+    "source": "CBC News",
+    "title": "Heavy wind and rains to batter southern Ontario, prompting weather alert",
+    "description": "Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain.",
+    "url": "https://www.cbc.ca/news/canada/ontario/heavy-wind-rains-southern-ontario-christmas-eve-9.7474654",
+    "image": "https://i.cbc.ca/ais/7af67cdb-439e-43d7-9fd9-becd6260372a,1798146107519/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B",
+    "publishedAt": "2026-12-24T21:11:55Z",
+    "author": null
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Ishan Kishan carries India to T20 series victory over Sri Lanka",
+    "description": "Ishan Kishan’s 82 anchored India’s innings in Cuttack, where they reached 191-8 against Sri Lanka. After early top-order losses, Kishan and Tilak Varma combined for 54 runs, while Arshdeep Singh picked up two wickets and Varma effected Liyanage’s run-out. Sri…",
+    "url": "https://m.economictimes.com/news/sports/cricket/ishan-kishan-carries-india-to-t20-series-victory-over-sri-lanka/articleshow/137025906.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-219984,resizemode-75,msid-137025906/news/sports/cricket/ishan-kishan-carries-india-to-t20-series-victory-over-sri-lanka.jpg",
+    "publishedAt": "2026-12-24T18:44:23Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "India celebrates 2,000th cricket international with T20 series-clinching win over Sri Lanka",
+    "description": "CUTTACK, India (AP) — Ishan Kishan scored 82 as India beat Sri Lanka by 30 runs in the second T20 cricket match on Thursday, taking a series-clinching 2-0 lead with a game to spare.It was India men’s 2,000th international, becoming only the third team after A…",
+    "url": "https://sports.yahoo.com/cricket/articles/india-celebrates-2-000th-cricket-181546106.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+    "publishedAt": "2026-12-24T18:15:46Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "description": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+    "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3D763C__v1__HighRes__CricketIndSriT20-1798133563.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-24T17:56:22Z",
+    "author": "AFP"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Sitting duck on South African pitches' Shreyas Iyer's weakness against short ball under scanner as India captain scored 0 in 2nd T20I vs SL",
+    "description": "After yet another duck against Sri Lanka, fans and critics didn't waste time to take a dig at Shreyas Iyer after he was dropped from the ODI squad earlier.",
+    "url": "https://www.cricketnews.com/en/cricket/news/shreyas-iyers-weakness-short-ball-india-captain-0-2nd-t20i-vs-sl/9799a9eb2df398707f5a827f",
+    "image": "https://s.yimg.com/lo/mysterio/api/3484e912f08a6b18f32db42b7e40006e5ceb9ab9d6b24e6c0678d2e6ff90dc14/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ff344456ef66f0ce740b17823369d6c21",
+    "publishedAt": "2026-12-24T17:36:04Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
     "source": "Rlsbb.cc",
     "title": "Babymonster – 2026-27 Babymonster World Tour (2026)",
     "description": "Tracklist: Babymonster - 2026-27 Babymonster World Tour (2026):01 - WE GO UP (Live Version)02 - CHOOM (Live Version)03 - BATTER UP (Live Version)04 - DRIP (Live Version)05 - MOON (Live Version)06 - CLIK CLAK (Live Version)07 - SHEESH (Live Version)08 - PSYCHO…",
@@ -196,51 +250,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/eef55f01fcd27fcc4fe0eb5a77e500003ccc6d1a9273b4940e5159953aa41cc3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fb1f6f9c86f06a3fc154bb67cbe764e1a",
     "publishedAt": "2026-12-24T03:52:24Z",
     "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Slickdeals.net",
-    "title": "2-Oz McCormick Cake Batter Flavor Extract $2.93 w/ S&S + Free Shipping w/ Prime or on $35+",
-    "description": "Amazon [amazon.com] has *2-Oz McCormick Cake Batter Flavor Extract* for $4.88 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe & Save =...",
-    "url": "https://slickdeals.net/f/20580930-2-oz-mccormick-cake-batter-flavor-extract-2-93-w-s-s-free-shipping-w-prime-or-on-35",
-    "image": "https://slickdeals.net/attachment/3/5/6/4/5/1/8/7/450x450/23055264.thumb",
-    "publishedAt": "2026-12-23T23:39:56Z",
-    "author": "charliebats"
-  },
-  {
-    "source": "Researchbuzz.me",
-    "title": "Ramesh Tendulkar, Shakespeare’s Gatehouse, Swarmholler, More: Wednesday ResearchBuzz, December 23, 2026",
-    "description": "NEW RESOURCES Free Press Journal: Sachin Tendulkar Uses ChatGPT To Create Website Showcasing Late Father Writings - VIDEO. \"Artificial intelligence is helping cricket legend Sachin Tendulkar preserve and share a deeply personal part of his family history. The…",
-    "url": "https://researchbuzz.me/2026/12/23/ramesh-tendulkar-shakespeares-gatehouse-swarmholler-more-wednesday-researchbuzz-december-23-2026/",
-    "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
-    "publishedAt": "2026-12-23T21:59:45Z",
-    "author": "Tara Calishain"
-  },
-  {
-    "source": "ClutchPoints",
-    "title": "Prairie View A&M’s Tremaine Jackson gets contract boost following HBCU National Championship",
-    "description": "Fresh off of his huge win in the Cricket Celebration Bowl, Tremaine Jackson is getting a contract boost from Prairie View A&M. According to a report by Chris Hummer of 247Sports, Prairie View A&M is amending Tremaine Jackson’s contract. “Fresh off a Celebrati…",
-    "url": "https://clutchpoints.com/hbcu/prairie-view-ams-tremaine-jackson-gets-contract-boost-following-hbcu-national-championship",
-    "image": "https://s.yimg.com/lo/mysterio/api/d322612b85b150bd9be72ab48bcf635cc3c4a3f3c8e45ca8843e38bc7a77ba71/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F548740d8866e394d1ad9e75184588b51.jpg_up.jpg",
-    "publishedAt": "2026-12-23T20:31:05Z",
-    "author": "ClutchPoints Randall Barnes"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
-    "description": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.",
-    "url": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
-    "image": "https://live-production.wcms.abc-cdn.net.au/316fb048091488170ff347336745bdb7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-    "publishedAt": "2026-12-23T20:26:10Z",
-    "author": null
-  },
-  {
-    "source": "ClutchPoints",
-    "title": "Buccaneers make official Tristan Wirfs IR decision",
-    "description": "The Tampa Bay Buccaneers will finish the 2026 season without left tackle Tristan Wirfs. The team placed the five-time Pro Bowler on injured reserve Wednesday after he suffered a knee injury in Sunday’s 32-20 home loss to the New Orleans Saints. The Buccaneers…",
-    "url": "https://clutchpoints.com/nfl/tampa-bay-buccaneers/buccaneers-news-tampa-bay-official-tristan-wirfs-ir-decision",
-    "image": "https://s.yimg.com/lo/mysterio/api/2f93c69294705122d99f125a5c6d51636c77d2bfdd84f26e8897bf8f35e269c7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fd1d154561bea08e77ab73f279eef79de.jpg_up.jpg",
-    "publishedAt": "2026-12-23T20:15:50Z",
-    "author": "ClutchPoints Josh Davis"
   }
 ]
 ;
