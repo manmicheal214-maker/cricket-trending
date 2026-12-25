@@ -1,5 +1,95 @@
 window.cricketNews = [
   {
+    "source": "Cricketnews.com",
+    "title": "Why Indian fans are looking forward to the IPL more than bilateral cricket: Sanjay Manjrekar shares his observation",
+    "description": "Former India batter Sanjay Manjrekar sparks a debate with his take on why Indian fans increasingly look forward to the IPL over routine bilateral cricket.",
+    "url": "https://www.cricketnews.com/en/cricket/news/why-indian-fans-ipl-more-bilateral-international-cricket/0de806a5094cd9590fbf0d6b",
+    "image": "https://s.yimg.com/lo/mysterio/api/971c7000f5642d7d68e92b3cd88665b0f08a454e431ed340cee3b5dae32c12f9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Ffafb148a4448295734441bac8681c328",
+    "publishedAt": "2026-12-24T09:24:00Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "CNA",
+    "title": "South Africa seamer Ngidi ruled out of test series against England",
+    "description": "Dec 24 : South Africa will be without seamer Lungi Ngidi for the remainder of the test series against England after he was declared not match-ready, Cricket South Africa confirmed on Thursday.• Ngidi missed the 218-run first test defeat at the Wanderers with …",
+    "url": "https://www.channelnewsasia.com/sport/south-africa-seamer-ngidi-ruled-out-test-series-against-england-6735921",
+    "image": "https://dam.mediacorp.sg/image/upload/s--vZDLe1TO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T091037Z_2_LYNXMPEMBN0GO_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=ZQ2sLcpA",
+    "publishedAt": "2026-12-24T09:04:35Z",
+    "author": null
+  },
+  {
+    "source": "Fark.com",
+    "title": "One dead and two injured at bowling pin manufacturing where a bowler blew up. BOILER. Where a BOILER blew up [Scary]",
+    "description": "One dead and two injured at bowling pin manufacturing where a bowler blew up. BOILER. Where a BOILER blew up",
+    "url": "https://www.fark.com/comments/14302128/One-dead-two-injured-at-bowling-pin-manufacturing-where-a-bowler-blew-up-BOILER-Where-a-BOILER-blew-up",
+    "image": "https://img.fark.net/images/2013/site/farkLogo2Big.gif",
+    "publishedAt": "2026-12-24T08:30:00Z",
+    "author": "The Submitter"
+  },
+  {
+    "source": "BusinessLine",
+    "title": "JioHotstar casts its spell with Cricket, Cinema",
+    "description": "HBO Original premieres in India on December 25 on HBO Max; campaign uses cinema and cricket to reach fans across six languages",
+    "url": "https://www.thehindubusinessline.com/news/variety/jiohotstar-casts-its-spell-with-cricket-cinema/article71852013.ece",
+    "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/tp-variety/7lv8nl/article70866700.ece/alternates/LANDSCAPE_1200/JioHotstar-to-lG4UFRSU9T.4.jpg.jpg",
+    "publishedAt": "2026-12-24T08:14:24Z",
+    "author": "BL Mumbai Bureau"
+  },
+  {
+    "source": "Rlsbb.cc",
+    "title": "Adhure Hum Adhure Tum 2026 1080p WEB h264-EDITH",
+    "description": "Plot: Raghav, a former cricketer separating from his wife Ria, becomes the coach of Armaan, a rising cricket star. Complications arise when Ria develops feelings for Armaan, creating a love triangle.Genre: Comedy | Drama | RomanceIMDB Rating Live: IMDB Rating…",
+    "url": "https://post.rlsbb.cc/adhure-hum-adhure-tum-2026-1080p-web-h264-edith/",
+    "image": null,
+    "publishedAt": "2026-12-24T07:45:07Z",
+    "author": "saamaan1@yahoo.com (Master), Master"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Aussie family's Christmas surprise ruined over a pair of Crocs as children are turned away from SCG and miss historic Big Bash moment",
+    "description": "Parents claimed young cricket fans were left in tears as gate attendants enforced a longstanding dress code they said had previously been relaxed for children.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16392245/scg-crocs-ban-aussie-family-christmas-big-bash.html",
+    "image": "https://i.dailymail.com/1s/2026/12/24/02/113262893-0-image-m-34_1798079415155.jpg",
+    "publishedAt": "2026-12-24T05:37:18Z",
+    "author": "Josh Alston"
+  },
+  {
+    "source": "Foreign Policy",
+    "title": "How a Piece of Sandpaper Roughed Up Australia’s Self-Image",
+    "description": "The national cricket team was caught out eight years ago—so why won’t this scandal go away?",
+    "url": "https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/",
+    "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/Cricket-Illo-V2.png?resize=1200,1200",
+    "publishedAt": "2026-12-24T05:01:53Z",
+    "author": "Ashish Malhotra"
+  },
+  {
+    "source": "Business Standard",
+    "title": "What IPL history tells us about Lucknow's ₹19.75 cr bet on Siddharth Joon",
+    "description": "Of the 10 signings that drew the highest bids for uncapped Indians at the previous nine IPL mini-auctions, seven were back on sale a season later. Six fetched lower bids",
+    "url": "https://www.business-standard.com/sports/business/ipl-2027-siddharth-joon-lsg-players-auction-retention-how-most-expensive-uncapped-buys-performed-in-ipl-history-126122400144_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/24/full/1798086944-2518.jpg",
+    "publishedAt": "2026-12-24T04:38:18Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "South Africa legend Graeme Smith suggests 'blacklisting' players who 'keep breaking contracts' after IPL-PSL controversy",
+    "description": "South Africa legend Graeme Smith says players who repeatedly break T20 contracts should face accountability amid the IPL-PSL controversy, while also calling out unpaid franchises.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9e1631ce-304a-4428-8ac0-07268fe018c1",
+    "image": null,
+    "publishedAt": "2026-12-24T04:35:08Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Shubman Gill could return to India's T20I plans for LA Olympics after 2027 ODI World Cup, suggest reporters",
+    "description": "Reporters suggest Shubman Gill isn't done in T20Is and could return for the LA 2028 Olympics after the 2027 ODI World Cup, amid huge player buzz for LA28.",
+    "url": "https://www.cricketnews.com/en/cricket/news/shubman-gill-return-india-t20i-plans-la-olympics-2027-world-cup-report/9aefb5ea31daec8fe008359e",
+    "image": "https://s.yimg.com/lo/mysterio/api/eef55f01fcd27fcc4fe0eb5a77e500003ccc6d1a9273b4940e5159953aa41cc3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fb1f6f9c86f06a3fc154bb67cbe764e1a",
+    "publishedAt": "2026-12-24T03:52:24Z",
+    "author": "Soham Mukherjee"
+  },
+  {
     "source": "Slickdeals.net",
     "title": "2-Oz McCormick Cake Batter Flavor Extract $2.93 w/ S&S + Free Shipping w/ Prime or on $35+",
     "description": "Amazon [amazon.com] has *2-Oz McCormick Cake Batter Flavor Extract* for $4.88 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe & Save =...",
@@ -142,123 +232,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/784a6855d18cd7c5778ac4e94c3fd1d18d89b9a3bf975f0431e32956f009225c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8380d0ef53a2ff7a4ca099312dd2233c",
     "publishedAt": "2026-12-23T13:21:50Z",
     "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Carse reprimanded for incident outside Derby nightclub",
-    "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_061f93fa-baec-4a8f-b101-11e9f916a8a2",
-    "image": null,
-    "publishedAt": "2026-12-23T12:08:35Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Brydon Carse avoids England ban over nightclub arrest",
-    "description": "The England and Wales Cricket Board says it now ‘considers the matter closed’",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39925119-34e4-4a86-ac43-d8b78484374d",
-    "image": null,
-    "publishedAt": "2026-12-23T12:08:05Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Carse reprimanded for incident outside Derby nightclub",
-    "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a66e/live/bb46e000-fec6-11f1-9636-1b6afc693e7b.jpg",
-    "publishedAt": "2026-12-23T12:01:37Z",
-    "author": null
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "ICC ODI Rankings: Shubman Gill maintains top spot while Kohli lessens the gap; Rohit rises to 4th",
-    "description": "Gill increases his lead at the top of the rankings for ODI batters following his superb unbeaten 172 in the series finale with Sri Lanka, leaving India with three players - Gill (first), Virat Kohli (second) and Rohit (fourth) - inside the top four in this ca…",
-    "url": "https://m.economictimes.com/news/sports/cricket/icc-odi-rankings-gill-maintains-top-spot-while-kohli-lessens-the-gap-rohit-rises-to-4th/articleshow/136981881.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-139116,resizemode-75,msid-136981881/news/sports/cricket/icc-odi-rankings-gill-maintains-top-spot-while-kohli-lessens-the-gap-rohit-rises-to-4th.jpg",
-    "publishedAt": "2026-12-23T11:28:52Z",
-    "author": "ANI"
-  },
-  {
-    "source": "The New Yorker",
-    "title": "Elizabeth Metzger Reads Jean Valentine",
-    "description": "On The New Yorker’s Poetry Podcast, the poet Elizabeth Metzger joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.”",
-    "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
-    "image": "https://media.newyorker.com/photos/6b2978b73fa37ea8b5b7dbb2/16:9/w_1200,h_675,c_limit/Metzger_Yvette_Roman(2).jpeg",
-    "publishedAt": "2026-12-23T11:00:00Z",
-    "author": "Kevin Young"
-  },
-  {
-    "source": "The Times of India",
-    "title": "Hapur: PM Modi & Mohammad Shami share a warm hug; RLD hints at Cricketer's political alignment",
-    "description": "<p>Prime Minister Narendra Modi and Indian cricketer Mohammad Shami shared a warm hug during an event in Hapur, Uttar Pradesh. The interaction has sparked political speculation, with the Rashtriya Lok Dal (RLD) hinting at Shami's possible political alignment.…",
-    "url": "https://economictimes.indiatimes.com/news/short-videos/hapur-pm-modi-mohammad-shami-share-a-warm-hug-rld-hints-at-cricketers-political-alignment/videoshow/136980203.cms",
-    "image": "https://img.etimg.com/thumb/msid-136980203,width-1200,height-900,overlay-economictimes/news/short-videos/hapur-pm-modi-mohammad-shami-share-a-warm-hug-rld-hints-at-cricketers-political-alignment.jpg",
-    "publishedAt": "2026-12-23T10:49:02Z",
-    "author": "ET Online"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Raiders’ Maxx Crosby injury update is a sigh of relief for Las Vegas defense",
-    "description": "The Las Vegas Raiders received an encouraging update on star defensive end Maxx Crosby after concerns emerged about his shoulder . The five-time Pro Bowler appeared to be dealing with discomfort during the team’s latest loss, raising questions about his avail…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6cb91bc6-8f40-47ce-bc80-77bc11f8ed1e",
-    "image": null,
-    "publishedAt": "2026-12-23T10:46:20Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Vaibhav Sooryavanshi opens the ‘kewadi’ to his village home in Bihar's Samastipur; gives a sneak peek into his humble life showing everything from 'bathani’, ‘naad’ and ‘kothi’, takes viewers down childhood's memory lane",
-    "description": "Vaibhav Sooryavanshi showed parts of his home in Tajpur, Samastipur, before India's series against Sri Lanka. He showed the courtyard, veranda, cooking stove, hand pump, grain-storage equipment and items used for cattle. He had played ten T20 internationals f…",
-    "url": "https://timesofindia.indiatimes.com/etimes/trending/vaibhav-sooryavanshi-opens-the-kewadi-to-his-village-home-in-bihars-samastipur-gives-a-sneak-peek-into-his-humble-life-showing-everything-from-bathani-naad-and-kothi-takes-viewers-down-childhoods-memory-lane/articleshow/136979284.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136979512/136979512.jpg",
-    "publishedAt": "2026-12-23T10:44:02Z",
-    "author": "TOI Lifestyle Desk"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jansen returns to Gloucestershire for 2027",
-    "description": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cxm224qevg5mo",
-    "image": "https://s.yimg.com/lo/mysterio/api/acca9343c9c1a24724ec57f8f410fb2054cec08aadad0bc8212fea8a8e490f3b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F59017c070598c4ea5f887ca88febb764.jpg",
-    "publishedAt": "2026-12-23T10:40:28Z",
-    "author": "BBC"
-  },
-  {
-    "source": "BBC News",
-    "title": "Jansen returns to Gloucestershire for 2027",
-    "description": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5f74/live/86991eb0-feba-11f1-b629-6b90790b66f4.jpg",
-    "publishedAt": "2026-12-23T10:34:01Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Why did Marco Jansen retire from the IPL at 26? South Africa star explains Rs 7 crore PBKS exit amid PSL rumours",
-    "description": "South Africa all-rounder Marco Jansen breaks his silence after retiring from the IPL at 26, explaining why he turned down Rs 7 crore from PBKS to prioritise the Proteas.",
-    "url": "https://www.cricketnews.com/en/cricket/news/marco-jansen-breaks-silence-ipl-retirement-punjab-kings-psl/dab2a4b471a96e2f45f160e7",
-    "image": "https://s.yimg.com/lo/mysterio/api/4e39b02c391ac81b5979347b45e40db7c11ded2f77c30da45d6cdbc16ea46a97/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbe6594973d698143ce555501c5c00025_up.jpg",
-    "publishedAt": "2026-12-23T09:41:22Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Business Standard",
-    "title": "IPL teams overpay in the race to spot the next superstar, says Dan Weston",
-    "description": "Former Punjab Kings analyst Dan Weston discusses Siddharth Joon's ₹19.75 crore IPL 2027 deal and why teams risk overvaluing performances in state T20 leagues.",
-    "url": "https://www.business-standard.com/sports/business/ipl-ipl-2027-auction-dan-weston-interview-uncapped-players-126122300279_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-03/22/full/1711089108-3549.jpg",
-    "publishedAt": "2026-12-23T07:03:37Z",
-    "author": "Anish Kumar"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "yorkerapi 0.4.1",
-    "description": "Cricket data in Python: matches, ball-by-ball deliveries, player stats, ratings, win probability and odds, as dicts or DataFrames. No dependencies. 500 free credits a month.",
-    "url": "https://pypi.org/project/yorkerapi/0.4.1/",
-    "image": null,
-    "publishedAt": "2026-12-23T06:15:49Z",
-    "author": null
   }
 ]
 ;
