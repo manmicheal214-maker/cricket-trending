@@ -1,5 +1,113 @@
 window.cricketNews = [
   {
+    "source": "Rlsbb.cc",
+    "title": "Babymonster – 2026-27 Babymonster World Tour (2026)",
+    "description": "Tracklist: Babymonster - 2026-27 Babymonster World Tour (2026):01 - WE GO UP (Live Version)02 - CHOOM (Live Version)03 - BATTER UP (Live Version)04 - DRIP (Live Version)05 - MOON (Live Version)06 - CLIK CLAK (Live Version)07 - SHEESH (Live Version)08 - PSYCHO…",
+    "url": "https://post.rlsbb.cc/babymonster-2026-27-babymonster-world-tour-2026/",
+    "image": null,
+    "publishedAt": "2026-12-24T17:21:23Z",
+    "author": "Kingman"
+  },
+  {
+    "source": "New Zealand Herald",
+    "title": "‘The Hat’ and farm life: A teenager’s two-week lesson in farming - Hunter Wells",
+    "description": "OPINION: Unlike cricket, farm work carries on, whatever the weather.",
+    "url": "https://www.nzherald.co.nz/the-country/news/the-hat-and-farm-life-a-teenagers-two-week-lesson-in-farming-hunter-wells/43YHSUQHBVHRDDFU3D3AVJU34U/",
+    "image": "https://www.nzherald.co.nz/resizer/v2/ERY7M7TMX5CDZJWHWRD2U373ZY.jpg?auth=b67f3d33c2eff62f9b19f94a6c111654acc704f3ac51f62800c6a292310035c4",
+    "publishedAt": "2026-12-24T16:15:00Z",
+    "author": "Hunter Wells"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Ajit Agarkar recalls why he picked Vaibhav Sooryavanshi in Indian team for the first time, defends removing SKY as India's T20 captain",
+    "description": "Vaibhav Sooryavanshi getting his senior team India call-up made him the youngest player to make their international debut and now Ajit Agarkar reveals why he picked the 15-year-old.",
+    "url": "https://www.cricketnews.com/en/cricket/news/agarkar-sooryavanshi-indian-team-bcci-chief-selector-broadcast-duty/6fa9d15bf115df03c52756d4",
+    "image": "https://s.yimg.com/lo/mysterio/api/6ac4f79090acba93946e676c84f022337e018a6a6bd8318d27641a42b18c7991/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F9f5aae9bea8dd6e814a1ed0c4c6c35e6_up.jpg",
+    "publishedAt": "2026-12-24T15:30:25Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'I’ve gotten a bit older now': Mitchell Marsh finally breaks silence on why he ditched IPL and LSG to join PSL",
+    "description": "After taking a shock retirement from the IPL to play for the PSL, Mitchell Marsh finally reveals why he finally",
+    "url": "https://www.cricketnews.com/en/cricket/news/mitchell-marsh-breaks-silence-ditched-ipl-lsg-join-psl/e1445f909b6c0fa2dbb2043e",
+    "image": "https://s.yimg.com/lo/mysterio/api/e7647eba20493b2798ec0e648c7dfebf22272a7ef409ea35fc4e6c1496f20380/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fdaa0a6c342c7f7697692387d9a07ab69",
+    "publishedAt": "2026-12-24T14:44:12Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Bank of Maharashtra contains cyber breach, reverses BCCI funds",
+    "description": "Bank of Maharashtra said it contained a cyber breach involving funds diverted from BCCI and government accounts. It reversed ₹3.92 crore taken from BCCI, which confirmed no financial loss. Police said attackers bypassed OTP checks and maker-checker controls, …",
+    "url": "https://m.economictimes.com/industry/banking/finance/banking/bank-of-maharashtra-contains-cyber-breach-reverses-bcci-funds/articleshow/136902763.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77270,resizemode-75,msid-136902763/industry/banking/finance/banking/bank-of-maharashtra-contains-cyber-breach-reverses-bcci-funds.jpg",
+    "publishedAt": "2026-12-24T13:37:38Z",
+    "author": "ET Bureau"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Highest successful run chases in all T20 cricket at Barabati Stadium, Cuttack: Full list of records including IPL and T20Is",
+    "description": "With the second T20I between India and Sri Lanka taking the two sides to Barabati stadium, here's a look at the highest successful run chases in Cuttack.",
+    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-t20-cricket-barabati-stadium-cuttack/610f2625a9422a9e48bf58e3",
+    "image": "https://s.yimg.com/lo/mysterio/api/0885835dba1bb3f57cb4a7a50b656072d23fe995831c0905dc0c51b33d65defe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0dc1400b4755be4002402c0006a2e0a2",
+    "publishedAt": "2026-12-24T12:31:25Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+    "description": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
+    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E38Q73E__v1__HighRes__CricketIndSriT20-1797950847.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-24T11:32:38Z",
+    "author": "Kevin Hand"
+  },
+  {
+    "source": "Al Jazeera English",
+    "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+    "description": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+    "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2cab0a8c-1798089482_fea467-1798092377.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-12-24T11:11:38Z",
+    "author": "Reuters"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Vaibhav Sooryavanshi sets breaking Virat Kohli's century record as career target",
+    "description": "15-year-old India prodigy Vaibhav Sooryavanshi reveals he wants the record for most ODI hundreds, held by Virat Kohli (57), in a candid rapid-fire interview.",
+    "url": "https://www.cricketnews.com/en/cricket/news/vaibhav-sooryavanshi-breaking-virat-kohli-century-record-career-target/922e779dfcb7ab22bc2edcd3",
+    "image": "https://s.yimg.com/lo/mysterio/api/ed3d29260fe126084825077d36b3998af3d0ae173ed698d8d8d4bab07e65850c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F2f8dfe7e7082bf32193662497ee81f8e",
+    "publishedAt": "2026-12-24T10:57:20Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses",
+    "description": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses\n \nAuthored by Gerry Bowler via The Epoch Times,\nIn Shakespeare's Hamlet, Marcellus, referring to the royal ghost, says: \"It faded on the crowing of the cock./Some say that ever …",
+    "url": "https://biztoc.com/x/bc278199fc052d2e",
+    "image": "https://cdn.biztoc.com/bc278199fc052d2e_s.webp",
+    "publishedAt": "2026-12-24T10:51:41Z",
+    "author": null
+  },
+  {
+    "source": "Zerohedge.com",
+    "title": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses",
+    "description": "Pig Jaws, Burning Shoes, & Polished Silver: Old Europe's Christmas Demon Defenses\n\n Authored by Gerry Bowler via The Epoch Times,\r\nIn Shakespeare's Hamlet, Marcellus, referring to the royal ghost, says: \"It faded on the crowing of the cock./Some say that ever…",
+    "url": "https://www.zerohedge.com/geopolitical/pig-jaws-burning-shoes-polished-silver-old-europes-christmas-demon-defenses",
+    "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11118-1-id6138947-GettyImages-460912113-1080x720.jpg",
+    "publishedAt": "2026-12-24T10:45:00Z",
+    "author": "Tyler Durden"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Barabati Stadium's shocking state before IND vs SL 2nd T20I: Concrete stairs painted as seats, wedding chairs stacked up",
+    "description": "Viral photos showing blue seating designs painted directly onto concrete at Barabati Stadium ahead of IND vs SL 2nd T20I have sparked fierce backlash against BCCI and OCA.",
+    "url": "https://www.cricketnews.com/en/cricket/news/barabati-stadium-shocking-state-ind-vs-sl-2nd-t20i-stairs-seats-chairs/7361c1ef398935a826d7a172",
+    "image": "https://s.yimg.com/lo/mysterio/api/d71d746d0ef55f526d4fe6b5e865cbe4106e220a43d978048caff0ab0354cbd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fe6aab28279690e394706814387968d06",
+    "publishedAt": "2026-12-24T10:26:36Z",
+    "author": "Soham Mukherjee"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "Why Indian fans are looking forward to the IPL more than bilateral cricket: Sanjay Manjrekar shares his observation",
     "description": "Former India batter Sanjay Manjrekar sparks a debate with his take on why Indian fans increasingly look forward to the IPL over routine bilateral cricket.",
@@ -133,105 +241,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/2f93c69294705122d99f125a5c6d51636c77d2bfdd84f26e8897bf8f35e269c7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fd1d154561bea08e77ab73f279eef79de.jpg_up.jpg",
     "publishedAt": "2026-12-23T20:15:50Z",
     "author": "ClutchPoints Josh Davis"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-    "description": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-    "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T085622Z_1774598791_UP1EMCI0OTX33_RTRMADP_3_CRICKET-TEST-ZAF-ENG-1798050604.jpg?resize=1872%2C1080",
-    "publishedAt": "2026-12-23T19:01:05Z",
-    "author": "Reuters"
-  },
-  {
-    "source": "CNA",
-    "title": "Australia's Smith retained by PSL franchise Multan Sultans",
-    "description": "Dec 23 : Pakistan Super League (PSL) franchise Multan Sultans announced the retention of Australian batter Steve Smith on Wednesday, making him their third direct signing ahead of the 2027 season.The 37-year-old Smith, Australia's second highest test run scor…",
-    "url": "https://www.channelnewsasia.com/sport/australias-smith-retained-psl-franchise-multan-sultans-6734736",
-    "image": "https://dam.mediacorp.sg/image/upload/s--a2nLLGoy--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T180026Z_1_LYNXMPEMBM1F1_RTROPTP_3_CRICKET-ASHES.JPG?itok=d0iAODDy",
-    "publishedAt": "2026-12-23T18:00:26Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "Pope stays behind to bolster England squad",
-    "description": "PRETORIA, Dec 23 : England have kept Ollie Pope in their squad for the rest of the series against South Africa after he was drafted in as batting cover for their first test win, the England and Wales Cricket Board said on Wednesday.Pope was part of the second…",
-    "url": "https://www.channelnewsasia.com/sport/pope-stays-behind-bolster-england-squad-6734536",
-    "image": "https://dam.mediacorp.sg/image/upload/s--KoXDLi9c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T152436Z_1_LYNXMPEMBM17T_RTROPTP_3_CRICKET-TEST-ENG-PAK-PREVIEW.JPG?itok=SVPGGqeN",
-    "publishedAt": "2026-12-23T15:24:36Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Lancashire sign Worcestershire paceman Finch",
-    "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
-    "url": "https://www.bbc.com/sport/cricket/articles/c5744lgegrjyo",
-    "image": "https://s.yimg.com/lo/mysterio/api/8f91164653aa3bc23e9839e7c53e85e47ddb0cfcf33f5c10a578aa23ccfb92f0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F026e262a3c4f486d1419e44032407063.jpg",
-    "publishedAt": "2026-12-23T15:15:31Z",
-    "author": "BBC"
-  },
-  {
-    "source": "BBC News",
-    "title": "Lancashire sign England Lions paceman Finch",
-    "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6927/live/eeefd340-fd58-11f1-bba1-1dc7aaef0ea9.jpg",
-    "publishedAt": "2026-12-23T15:15:26Z",
-    "author": null
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-    "description": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
-    "url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-01-08T005020Z_1895976435_UP1EM1802BV7X_RTRMADP_3_CRICKET-ASHES-1798036841.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-23T15:05:33Z",
-    "author": "The Associated Press"
-  },
-  {
-    "source": "CNA",
-    "title": "South Africa must believe in their number one status, says Rickelton",
-    "description": "PRETORIA, Dec 23 : South Africa batter Ryan Rickelton concedes his side sometimes struggle to believe they are the world's top-ranked test team and says watching free-scoring teammate Marques Ackerman bat fills him with anxiety.The home side lost the first te…",
-    "url": "https://www.channelnewsasia.com/sport/south-africa-must-believe-in-their-number-one-status-says-rickelton-6734451",
-    "image": "https://dam.mediacorp.sg/image/upload/s--JAKT2Zki--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T143747Z_1_LYNXMPEMBM14K_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=zlLG6t03",
-    "publishedAt": "2026-12-23T14:38:17Z",
-    "author": null
-  },
-  {
-    "source": "Socialsamosa.com",
-    "title": "Netflix India's Vamsi Murthy on mapping audiences before marketing a title",
-    "description": "From cricket and celebrity associations to creators and commerce partnerships, the streaming platform is using varied routes to build title visibility.",
-    "url": "https://www.socialsamosa.com/marketing-shorts/netflix-india-vamsi-murthy-marketing-12940155",
-    "image": "https://img-cdn.publive.online/fit-in/1200x675/filters:format(webp)/socialsamosa/media/media_files/2026/12/23/vamsi-murthy-2026-12-23-16-59-56.jpeg",
-    "publishedAt": "2026-12-23T14:18:07Z",
-    "author": "Soumya Gawri"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "England cricketer Carse reprimanded over incident in early hours in August",
-    "description": "LONDON (AP) — Brydon Carse, who plays cricket for England, has been reprimanded after an incident in August when he was handcuffed by police on suspicion of being drunk and disorderly on a night out in Derby. The Cricket Regulator has completed its investigat…",
-    "url": "https://sports.yahoo.com/cricket/articles/england-cricketer-carse-reprimanded-over-135201347.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/7f54b0c57e5cf87e11b6aa2085c1df7b36608cf16bebdc4925866ca0360a32be/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fc7c62790993b43192b161009585bade9.jpg",
-    "publishedAt": "2026-12-23T13:52:01Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "CNA",
-    "title": "Carse reprimanded over nightclub incident but avoids England ban",
-    "description": "Dec 23 : England bowler Brydon Carse has been reprimanded for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub, the Cricket Regulator said on Wednesday, with no further sanc…",
-    "url": "https://www.channelnewsasia.com/sport/carse-reprimanded-over-nightclub-incident-avoids-england-ban-6734391",
-    "image": "https://dam.mediacorp.sg/image/upload/s--l8Y3ILtJ--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T135049Z_1_LYNXMPEMBM10S_RTROPTP_3_CRICKET-ASHES.JPG?itok=SnJkpEsx",
-    "publishedAt": "2026-12-23T13:50:49Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'We pay fair value': Multan Sultans owner explains why overseas PSL stars earn more than Pakistan players because of IPL",
-    "description": "With more and more talks about the finances of PSL, Multan Sultans owner Gohar Shah explains how the league can bring in all the big stars.",
-    "url": "https://www.cricketnews.com/en/cricket/news/gohar-shah-explains-why-overseas-psl-stars-paid-more-pakistan-players-ipl/1a46785f52a13a7f036bf801",
-    "image": "https://s.yimg.com/lo/mysterio/api/784a6855d18cd7c5778ac4e94c3fd1d18d89b9a3bf975f0431e32956f009225c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8380d0ef53a2ff7a4ca099312dd2233c",
-    "publishedAt": "2026-12-23T13:21:50Z",
-    "author": "Deepanjan Mitra"
   }
 ]
 ;
