@@ -1,5 +1,59 @@
 window.cricketNews = [
   {
+    "source": "Dealnews.com",
+    "title": "Philips Lumea 7000 Series IPL Hair Removal Device w/ SenseIQ Technology for $250 + free shipping",
+    "description": "Best Buy has this Philips Lumea 7000 Series IPL hair removal device for $250, which is $150 off. That's $91 under the 90-day average at Amazon. It has five intensity settings, a skin sensor that recommends a setting, and a curved attachment for the body. My B…",
+    "url": "https://www.dealnews.com/Philips-Lumea-7000-Series-IPL-Hair-Removal-Device-w-Sense-IQ-Technology-for-250-free-shipping/22537801.html",
+    "image": "https://d.dlnws.com/64599/1798213746-cdb50a70-65e5-4147-a1e6-0034d99ca3d5.webp?h=887&w=900",
+    "publishedAt": "2026-12-25T15:49:12Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Seahawks reportedly plan to start RB Joe Mixon after activating him from practice squad",
+    "description": "Mixon, a two-time Pro Bowler, missed the entire 2025 season due to a foot injury.",
+    "url": "https://sports.yahoo.com/nfl/article/seahawks-reportedly-plan-to-start-rb-joe-mixon-after-activating-him-from-practice-squad-145125188.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/23fe77188c680eb26c0785741fd89e51f3501e0c92125f0f27a167a3e7ecbc97/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F78477dec-d578-4b2b-8edf-53a3e63ff7ee",
+    "publishedAt": "2026-12-25T14:51:25Z",
+    "author": "Ian Casselberry"
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+    "description": "New York City on Christmas Eve.\nAdam Gray/Getty Images\nPowerful storms on Christmas Eve brought heavy rainfall and strong winds to parts of the Northeast.\nThere was major disruption to travel, which has lingered on Christmas Day.\nElsewhere, blizzards have hit…",
+    "url": "https://biztoc.com/x/14d734d3f583d7ff",
+    "image": "https://cdn.biztoc.com/14d734d3f583d7ff_s.webp",
+    "publishedAt": "2026-12-25T11:39:00Z",
+    "author": null
+  },
+  {
+    "source": "Business Insider",
+    "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+    "description": "A massive winter storm hit the Northeast on Christmas Eve, causing flooding, heavy snow, and lingering travel delays.",
+    "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
+    "image": "https://i.insider.com/6b2e38af3b3f4da20865855f?width=1200&format=jpeg",
+    "publishedAt": "2026-12-25T11:25:10Z",
+    "author": "Roya Shahidi"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
+    "description": "JOHANNESBURG (AP) — Asa Tribe will miss the rest of England’s cricket tour of South Africa after undergoing eye surgery on Thursday in a Johannesburg hospital.The 22-year-old Glamorgan opener made his test debut in England’s 218-run win at the Wanderers Stadi…",
+    "url": "https://sports.yahoo.com/cricket/articles/tribe-miss-rest-england-cricket-102130577.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/9e2d190909d4b6b3ffb615675d0ab77acff017294ffd72dcddb32ab52f65bff8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fe4d2863c17ecf50b834fb7e9a08fb09c.jpg",
+    "publishedAt": "2026-12-25T10:21:30Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "CNA",
+    "title": "England's Asa Tribe out of South Africa test series after surgery",
+    "description": "PRETORIA, Dec 25 : England batsman Asa Tribe underwent successful eye surgery and will miss the rest of the test series against South Africa, the England and Wales Cricket Board said on Friday.Tribe had missed England’s training through illness on Thursday as…",
+    "url": "https://www.channelnewsasia.com/sport/englands-asa-tribe-out-south-africa-test-series-after-surgery-6736936",
+    "image": "https://dam.mediacorp.sg/image/upload/s--YytqEI6F--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T101740Z_1_LYNXMPEMBO0A5_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=zXc5USDj",
+    "publishedAt": "2026-12-25T10:17:40Z",
+    "author": null
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "Asa Tribe ruled out after surgery as England star set to return against South Africa",
     "description": "The batter impressed on debut with a half-century, but will now miss the second Test, leaving Jamie Smith in line to return from illness",
@@ -133,69 +187,6 @@ window.cricketNews = [
     "image": null,
     "publishedAt": "2026-12-24T17:21:23Z",
     "author": "Kingman"
-  },
-  {
-    "source": "New Zealand Herald",
-    "title": "‘The Hat’ and farm life: A teenager’s two-week lesson in farming - Hunter Wells",
-    "description": "OPINION: Unlike cricket, farm work carries on, whatever the weather.",
-    "url": "https://www.nzherald.co.nz/the-country/news/the-hat-and-farm-life-a-teenagers-two-week-lesson-in-farming-hunter-wells/43YHSUQHBVHRDDFU3D3AVJU34U/",
-    "image": "https://www.nzherald.co.nz/resizer/v2/ERY7M7TMX5CDZJWHWRD2U373ZY.jpg?auth=b67f3d33c2eff62f9b19f94a6c111654acc704f3ac51f62800c6a292310035c4",
-    "publishedAt": "2026-12-24T16:15:00Z",
-    "author": "Hunter Wells"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Ajit Agarkar recalls why he picked Vaibhav Sooryavanshi in Indian team for the first time, defends removing SKY as India's T20 captain",
-    "description": "Vaibhav Sooryavanshi getting his senior team India call-up made him the youngest player to make their international debut and now Ajit Agarkar reveals why he picked the 15-year-old.",
-    "url": "https://www.cricketnews.com/en/cricket/news/agarkar-sooryavanshi-indian-team-bcci-chief-selector-broadcast-duty/6fa9d15bf115df03c52756d4",
-    "image": "https://s.yimg.com/lo/mysterio/api/6ac4f79090acba93946e676c84f022337e018a6a6bd8318d27641a42b18c7991/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F9f5aae9bea8dd6e814a1ed0c4c6c35e6_up.jpg",
-    "publishedAt": "2026-12-24T15:30:25Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "'I’ve gotten a bit older now': Mitchell Marsh finally breaks silence on why he ditched IPL and LSG to join PSL",
-    "description": "After taking a shock retirement from the IPL to play for the PSL, Mitchell Marsh finally reveals why he finally",
-    "url": "https://www.cricketnews.com/en/cricket/news/mitchell-marsh-breaks-silence-ditched-ipl-lsg-join-psl/e1445f909b6c0fa2dbb2043e",
-    "image": "https://s.yimg.com/lo/mysterio/api/e7647eba20493b2798ec0e648c7dfebf22272a7ef409ea35fc4e6c1496f20380/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fdaa0a6c342c7f7697692387d9a07ab69",
-    "publishedAt": "2026-12-24T14:44:12Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "Bank of Maharashtra contains cyber breach, reverses BCCI funds",
-    "description": "Bank of Maharashtra said it contained a cyber breach involving funds diverted from BCCI and government accounts. It reversed ₹3.92 crore taken from BCCI, which confirmed no financial loss. Police said attackers bypassed OTP checks and maker-checker controls, …",
-    "url": "https://m.economictimes.com/industry/banking/finance/banking/bank-of-maharashtra-contains-cyber-breach-reverses-bcci-funds/articleshow/136902763.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77270,resizemode-75,msid-136902763/industry/banking/finance/banking/bank-of-maharashtra-contains-cyber-breach-reverses-bcci-funds.jpg",
-    "publishedAt": "2026-12-24T13:37:38Z",
-    "author": "ET Bureau"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Highest successful run chases in all T20 cricket at Barabati Stadium, Cuttack: Full list of records including IPL and T20Is",
-    "description": "With the second T20I between India and Sri Lanka taking the two sides to Barabati stadium, here's a look at the highest successful run chases in Cuttack.",
-    "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-t20-cricket-barabati-stadium-cuttack/610f2625a9422a9e48bf58e3",
-    "image": "https://s.yimg.com/lo/mysterio/api/0885835dba1bb3f57cb4a7a50b656072d23fe995831c0905dc0c51b33d65defe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F0dc1400b4755be4002402c0006a2e0a2",
-    "publishedAt": "2026-12-24T12:31:25Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-    "description": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
-    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E38Q73E__v1__HighRes__CricketIndSriT20-1797950847.jpg?resize=1920%2C1440",
-    "publishedAt": "2026-12-24T11:32:38Z",
-    "author": "Kevin Hand"
-  },
-  {
-    "source": "Al Jazeera English",
-    "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-    "description": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
-    "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2cab0a8c-1798089482_fea467-1798092377.jpg?resize=1200%2C630&quality=80",
-    "publishedAt": "2026-12-24T11:11:38Z",
-    "author": "Reuters"
   }
 ]
 ;
