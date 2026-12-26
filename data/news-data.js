@@ -1,5 +1,23 @@
 window.cricketNews = [
   {
+    "source": "Biztoc.com",
+    "title": "El Niño Could Bring Major Weather Changes to These States in January",
+    "description": "A powerful El Niño could bring significant weather changes to parts of the United States in January, with warmer temperatures and shifting precipitation patterns forecast as winter storms batter several regions around Christmas.\nThe National Oceanic and Atmos…",
+    "url": "https://biztoc.com/x/352329d4f113c027",
+    "image": "https://cdn.biztoc.com/352329d4f113c027_s.webp",
+    "publishedAt": "2026-12-24T23:16:37Z",
+    "author": null
+  },
+  {
+    "source": "YouTube",
+    "title": "JOSH (Join Squad For Health) vs CHC Khatauli live cricket match | 24-Dec-26 01:21 PM 20 live - HEAL",
+    "description": "JOSH (Join Squad For Health) vs CHC Khatauli live cricket match | 24-Dec-26 01:21 PM 20 live - HEALyoutube.com",
+    "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DnUkJEIJMixU",
+    "image": null,
+    "publishedAt": "2026-12-24T23:15:53Z",
+    "author": null
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "Lions' Amon-Ra St. Brown suffered broken rib against Vikings, says he wants to play Week 16 vs. Giants",
     "description": "The four-time Pro Bowler has played in all four of the Lions games this season and cited the importance of Detroit winning its next three games, which could earn the No. 2 seed in the NFC.",
@@ -214,42 +232,6 @@ window.cricketNews = [
     "image": "https://i.dailymail.com/1s/2026/12/24/02/113262893-0-image-m-34_1798079415155.jpg",
     "publishedAt": "2026-12-24T05:37:18Z",
     "author": "Josh Alston"
-  },
-  {
-    "source": "Foreign Policy",
-    "title": "How a Piece of Sandpaper Roughed Up Australia’s Self-Image",
-    "description": "The national cricket team was caught out eight years ago—so why won’t this scandal go away?",
-    "url": "https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/",
-    "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/Cricket-Illo-V2.png?resize=1200,1200",
-    "publishedAt": "2026-12-24T05:01:53Z",
-    "author": "Ashish Malhotra"
-  },
-  {
-    "source": "Business Standard",
-    "title": "What IPL history tells us about Lucknow's ₹19.75 cr bet on Siddharth Joon",
-    "description": "Of the 10 signings that drew the highest bids for uncapped Indians at the previous nine IPL mini-auctions, seven were back on sale a season later. Six fetched lower bids",
-    "url": "https://www.business-standard.com/sports/business/ipl-2027-siddharth-joon-lsg-players-auction-retention-how-most-expensive-uncapped-buys-performed-in-ipl-history-126122400144_1.html",
-    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/24/full/1798086944-2518.jpg",
-    "publishedAt": "2026-12-24T04:38:18Z",
-    "author": "Anish Kumar"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "South Africa legend Graeme Smith suggests 'blacklisting' players who 'keep breaking contracts' after IPL-PSL controversy",
-    "description": "South Africa legend Graeme Smith says players who repeatedly break T20 contracts should face accountability amid the IPL-PSL controversy, while also calling out unpaid franchises.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9e1631ce-304a-4428-8ac0-07268fe018c1",
-    "image": null,
-    "publishedAt": "2026-12-24T04:35:08Z",
-    "author": null
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Shubman Gill could return to India's T20I plans for LA Olympics after 2027 ODI World Cup, suggest reporters",
-    "description": "Reporters suggest Shubman Gill isn't done in T20Is and could return for the LA 2028 Olympics after the 2027 ODI World Cup, amid huge player buzz for LA28.",
-    "url": "https://www.cricketnews.com/en/cricket/news/shubman-gill-return-india-t20i-plans-la-olympics-2027-world-cup-report/9aefb5ea31daec8fe008359e",
-    "image": "https://s.yimg.com/lo/mysterio/api/eef55f01fcd27fcc4fe0eb5a77e500003ccc6d1a9273b4940e5159953aa41cc3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fb1f6f9c86f06a3fc154bb67cbe764e1a",
-    "publishedAt": "2026-12-24T03:52:24Z",
-    "author": "Soham Mukherjee"
   }
 ]
 ;
