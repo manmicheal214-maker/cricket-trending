@@ -1,6 +1,42 @@
 window.cricketNews = [
   {
     "source": "Yahoo Entertainment",
+    "title": "Divyam awards honour wheelchair, physically disabled cricketers",
+    "description": "At the Divyam Awards 2026 in New Delhi, DCCI celebrated wheelchair and physically disabled cricket performers, including Raja Babu, Shiva Prasad, Tamil Nadu, and Saurabh Malik. PD cricket honorees included Vintoo Yadav, Radhika Prasad, fellow players, teams, …",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_7f78c716-35d2-4fa1-9cf1-15a5804cfa63",
+    "image": null,
+    "publishedAt": "2026-12-26T20:52:00Z",
+    "author": null
+  },
+  {
+    "source": "Pypi.org",
+    "title": "python-lcms2 0.12.0",
+    "description": "Color management for NumPy: LittleCMS2 bindings, color spaces, ICC profile authoring and colormaps",
+    "url": "https://pypi.org/project/python-lcms2/0.12.0/",
+    "image": null,
+    "publishedAt": "2026-12-26T20:23:00Z",
+    "author": null
+  },
+  {
+    "source": "New York Post",
+    "title": "Coastal storm set to batter NYC, tri-state area with heavy rain, 50 mph wind gusts before giving way to clear NYE",
+    "description": "Heavy rains will drench NYC this week and then give way to a blizzard — of confetti — on a clear New Year's Eve.",
+    "url": "https://nypost.com/2026/12/26/us-news/coastal-storm-set-to-batter-nyc-with-heavy-rain-and-50-mph-wind-gusts-before-dry-nye/",
+    "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ofi7pfqet-1798315405068.jpg?quality=75&strip=all&1798297452&w=1200",
+    "publishedAt": "2026-12-26T20:04:29Z",
+    "author": "Angela Barbuti"
+  },
+  {
+    "source": "Protothema.gr",
+    "title": "Rivers burst their banks and homes flood as storms batter Evia, with Crete on red alert",
+    "description": "Heavy snow has forced the closure of Mount Parnassus ski resort, while powerful thunderstorms are forecast for the Cyclades and the Dodecanese on Sunday and gale-force winds are expected across the Aegean\nThe post Rivers burst their banks and homes flood as s…",
+    "url": "https://en.protothema.gr/2026/12/26/rivers-burst-their-banks-and-homes-flood-as-storms-batter-evia-with-crete-on-red-alert/",
+    "image": "https://en.protothema.gr/wp-content/uploads/2026/12/euboia32-mkt.webp",
+    "publishedAt": "2026-12-26T19:44:14Z",
+    "author": "Αλεξία Αμβράζη"
+  },
+  {
+    "source": "Yahoo Entertainment",
     "title": "'Unfair to demand the same valuations': PSL franchise owner says Pakistan players cannot expect overseas-level pay",
     "description": "Multan Sultans chief Gohar Shah says overseas players earn more as IPL competition lifts demand and contract values. He attributes pay gaps to market supply and national-team rankings, not Pakistani players’ ability, noting local salaries have quadrupled or q…",
     "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_34606e60-61dd-4636-95ac-a0f930ffaac7",
@@ -151,33 +187,6 @@ window.cricketNews = [
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
     "publishedAt": "2026-12-26T02:46:24Z",
     "author": "Nikita Yadav"
-  },
-  {
-    "source": "CNA",
-    "title": "New Zealand win toss, to field in third test v Australia",
-    "description": "MELBOURNE, Dec 26 : New Zealand captain Tom Latham won the toss and elected to field first in the third test against Australia at the Melbourne Cricket Ground on Saturday.• New Zealand hold a 1-0 lead in the four-match series after beating Australia by 77 run…",
-    "url": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
-    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
-    "publishedAt": "2026-12-25T23:11:04Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
-    "description": "MELBOURNE, Dec 26 : New Zealand's rejigged pace unit took three wickets before rain spared Australia further damage on a gloomy opening day of the third test at the Melbourne Cricket Ground on Saturday.Australia were 81 for three when rain halted play midway …",
-    "url": "https://www.channelnewsasia.com/sport/new-zealand-strike-early-australia-take-shelter-in-rain-hit-melbourne-test-6737246",
-    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
-    "publishedAt": "2026-12-25T23:11:04Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "Australia 50-2 v New Zealand in rain-hit third test",
-    "description": "MELBOURNE, Dec 26 : Australia were 50 for two when rain brought lunch early on day one of the third test at the Melbourne Cricket Ground (MCG) after New Zealand won the toss and elected to field on Saturday.• Opener Travis Head was 35 not out, with number fou…",
-    "url": "https://www.channelnewsasia.com/sport/australia-50-2-v-new-zealand-in-rain-hit-third-test-6737246",
-    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
-    "publishedAt": "2026-12-25T23:11:04Z",
-    "author": null
   }
 ]
 ;
