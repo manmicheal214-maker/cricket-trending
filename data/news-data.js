@@ -1,5 +1,32 @@
 window.cricketNews = [
   {
+    "source": "CNA",
+    "title": "New Zealand win toss, to field in third test v Australia",
+    "description": "MELBOURNE, Dec 26 : New Zealand captain Tom Latham won the toss and elected to field first in the third test against Australia at the Melbourne Cricket Ground on Saturday.• New Zealand hold a 1-0 lead in the four-match series after beating Australia by 77 run…",
+    "url": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
+    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
+    "publishedAt": "2026-12-25T23:11:04Z",
+    "author": null
+  },
+  {
+    "source": "CNA",
+    "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
+    "description": "MELBOURNE, Dec 26 : New Zealand's rejigged pace unit took three wickets before rain spared Australia further damage on a gloomy opening day of the third test at the Melbourne Cricket Ground on Saturday.Australia were 81 for three when rain halted play midway …",
+    "url": "https://www.channelnewsasia.com/sport/new-zealand-strike-early-australia-take-shelter-in-rain-hit-melbourne-test-6737246",
+    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
+    "publishedAt": "2026-12-25T23:11:04Z",
+    "author": null
+  },
+  {
+    "source": "CNA",
+    "title": "Australia 50-2 v New Zealand in rain-hit third test",
+    "description": "MELBOURNE, Dec 26 : Australia were 50 for two when rain brought lunch early on day one of the third test at the Melbourne Cricket Ground (MCG) after New Zealand won the toss and elected to field on Saturday.• Opener Travis Head was 35 not out, with number fou…",
+    "url": "https://www.channelnewsasia.com/sport/australia-50-2-v-new-zealand-in-rain-hit-third-test-6737246",
+    "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
+    "publishedAt": "2026-12-25T23:11:04Z",
+    "author": null
+  },
+  {
     "source": "Dealnews.com",
     "title": "Philips Lumea 7000 Series IPL Hair Removal Device w/ SenseIQ Technology for $250 + free shipping",
     "description": "Best Buy has this Philips Lumea 7000 Series IPL hair removal device for $250, which is $150 off. That's $91 under the 90-day average at Amazon. It has five intensity settings, a skin sensor that recommends a setting, and a curved attachment for the body. My B…",
@@ -133,24 +160,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/80752a207330e4144c4d217711f4929cf558390309a9b0278d2300ba84acb818/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcde63b34-526e-4fae-9778-7db0ab2fe92d",
     "publishedAt": "2026-12-24T22:04:08Z",
     "author": "Ian Casselberry"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Lions' Amon-Ra St. Brown 'better every day' with broken rib, status still uncertain vs. Giants",
-    "description": "The four-time Pro Bowler has played in all four of the Lions games this season and cited the importance of Detroit winning its next three games, which could earn the No. 2 seed in the NFC.",
-    "url": "https://sports.yahoo.com/nfl/article/lions-amon-ra-st-brown-better-every-day-with-broken-rib-status-still-uncertain-vs-giants-174501863.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/80752a207330e4144c4d217711f4929cf558390309a9b0278d2300ba84acb818/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcde63b34-526e-4fae-9778-7db0ab2fe92d",
-    "publishedAt": "2026-12-24T22:04:08Z",
-    "author": "Ian Casselberry"
-  },
-  {
-    "source": "CBC News",
-    "title": "Heavy wind and rains to batter southern Ontario, prompting weather alert",
-    "description": "Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain.",
-    "url": "https://www.cbc.ca/news/canada/ontario/heavy-wind-rains-southern-ontario-christmas-eve-9.7474654",
-    "image": "https://i.cbc.ca/ais/7af67cdb-439e-43d7-9fd9-becd6260372a,1798146107519/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6000%2C3375%29%3B",
-    "publishedAt": "2026-12-24T21:11:55Z",
-    "author": null
   }
 ]
 ;
