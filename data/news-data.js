@@ -1,5 +1,41 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "'Unfair to demand the same valuations': PSL franchise owner says Pakistan players cannot expect overseas-level pay",
+    "description": "Multan Sultans chief Gohar Shah says overseas players earn more as IPL competition lifts demand and contract values. He attributes pay gaps to market supply and national-team rankings, not Pakistani players’ ability, noting local salaries have quadrupled or q…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_34606e60-61dd-4636-95ac-a0f930ffaac7",
+    "image": null,
+    "publishedAt": "2026-12-26T17:22:00Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": ".IPL vs PSL: Ajinkya Rahane explains why Indian Premier League is much superior to Pakistan Super League",
+    "description": "After the ongoing tug-of-war between IPL and PSL, former KKR skipper and India star Ajinkya Rahane reveals why the Indian Premier League is the best in the world.",
+    "url": "https://www.cricketnews.com/en/cricket/news/ipl-psl-rahane-why-indian-premier-league-superior-pakistan-super-league/810b36e18bbd13f43eb238dc",
+    "image": "https://s.yimg.com/lo/mysterio/api/a0836125f59e207bf588ef64fd410dfa2711057ad14a6f7b436a227e50c3daa9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fc0803b43e0ab06e563e37f06b710d928",
+    "publishedAt": "2026-12-26T16:42:59Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'Super proud of him': Matt Henry hails Kyle Jamieson as Kiwi pacer achieves massive Test record",
+    "description": "New Zealand bowler Kyle Jamieson reached his 100th Test wicket against Australia, matching Richard Hadlee’s national record. Teammate Matt Henry praised his character, resilience and work ethic after a long recovery from back surgery. Jamieson achieved the mi…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_310a5d39-ba42-4060-95fc-bf32c9dcd2bb",
+    "image": null,
+    "publishedAt": "2026-12-26T15:35:00Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "'Undisputed best white-ball coach in the world': Ex-India cricketer's big praise for Gautam Gambhir",
+    "description": "Irfan Pathan defended Gautam Gambhir’s white-ball coaching, pointing to India’s victories over Sri Lanka and New Zealand as proof of consistent progress. He said young players had grown under Gambhir and urged critics to consider results alongside concerns. W…",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e54c7b92-1a45-4e20-9b63-fec8b05fcac2",
+    "image": null,
+    "publishedAt": "2026-12-26T14:43:00Z",
+    "author": null
+  },
+  {
     "source": "Cricketnews.com",
     "title": "'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma",
     "description": "With the 2027 ICC World Cup less than a year away, Tilak Varma has expressed his own ambition to be part of the squad in South Africa.",
@@ -142,42 +178,6 @@ window.cricketNews = [
     "image": "https://dam.mediacorp.sg/image/upload/s--55XIEk1M--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T231104Z_1_LYNXMPEMBO0I6_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=awoKiMOg",
     "publishedAt": "2026-12-25T23:11:04Z",
     "author": null
-  },
-  {
-    "source": "Dealnews.com",
-    "title": "Philips Lumea 7000 Series IPL Hair Removal Device w/ SenseIQ Technology for $250 + free shipping",
-    "description": "Best Buy has this Philips Lumea 7000 Series IPL hair removal device for $250, which is $150 off. That's $91 under the 90-day average at Amazon. It has five intensity settings, a skin sensor that recommends a setting, and a curved attachment for the body. My B…",
-    "url": "https://www.dealnews.com/Philips-Lumea-7000-Series-IPL-Hair-Removal-Device-w-Sense-IQ-Technology-for-250-free-shipping/22537801.html",
-    "image": "https://d.dlnws.com/64599/1798213746-cdb50a70-65e5-4147-a1e6-0034d99ca3d5.webp?h=887&w=900",
-    "publishedAt": "2026-12-25T15:49:12Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Seahawks reportedly plan to start RB Joe Mixon after activating him from practice squad",
-    "description": "Mixon, a two-time Pro Bowler, missed the entire 2025 season due to a foot injury.",
-    "url": "https://sports.yahoo.com/nfl/article/seahawks-reportedly-plan-to-start-rb-joe-mixon-after-activating-him-from-practice-squad-145125188.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/23fe77188c680eb26c0785741fd89e51f3501e0c92125f0f27a167a3e7ecbc97/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F78477dec-d578-4b2b-8edf-53a3e63ff7ee",
-    "publishedAt": "2026-12-25T14:51:25Z",
-    "author": "Ian Casselberry"
-  },
-  {
-    "source": "Biztoc.com",
-    "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
-    "description": "New York City on Christmas Eve.\nAdam Gray/Getty Images\nPowerful storms on Christmas Eve brought heavy rainfall and strong winds to parts of the Northeast.\nThere was major disruption to travel, which has lingered on Christmas Day.\nElsewhere, blizzards have hit…",
-    "url": "https://biztoc.com/x/14d734d3f583d7ff",
-    "image": "https://cdn.biztoc.com/14d734d3f583d7ff_s.webp",
-    "publishedAt": "2026-12-25T11:39:00Z",
-    "author": null
-  },
-  {
-    "source": "Business Insider",
-    "title": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
-    "description": "A massive winter storm hit the Northeast on Christmas Eve, causing flooding, heavy snow, and lingering travel delays.",
-    "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
-    "image": "https://i.insider.com/6b2e38af3b3f4da20865855f?width=1200&format=jpeg",
-    "publishedAt": "2026-12-25T11:25:10Z",
-    "author": "Roya Shahidi"
   }
 ]
 ;
