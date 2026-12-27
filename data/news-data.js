@@ -1,6 +1,51 @@
 window.cricketNews = [
   {
     "source": "Cricketnews.com",
+    "title": "'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma",
+    "description": "With the 2027 ICC World Cup less than a year away, Tilak Varma has expressed his own ambition to be part of the squad in South Africa.",
+    "url": "https://www.cricketnews.com/en/cricket/news/tilak-varma-ambition-2027-odi-world-cup-india-middle-order-dilemma/9b71e7b34673af1cb57f27fc",
+    "image": "https://s.yimg.com/lo/mysterio/api/3668d44a4f9c237c0aa5064d32e3f0d4a09167b05586caf976c132fd77edf8bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fad58a1b8299e65ad6081ef246e0e73bf",
+    "publishedAt": "2026-12-26T14:15:05Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "England captain Joe Root has injury scare in second test against South Africa",
+    "description": "CENTURION, South Africa (AP) — England captain Joe Root escaped an injury scare after hurting his right elbow during the opening day of the second cricket test against South Africa on Saturday.Root clutched his arm after sliding over the rope to save a bounda…",
+    "url": "https://sports.yahoo.com/cricket/articles/england-captain-joe-root-injury-140527351.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/6f6d53fc61ce96ba2bc0263e9a1b44cf393fda48dedab4f04ad2f40471435ba0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F3974702871d537fdee5eeaf171157aa6.jpg",
+    "publishedAt": "2026-12-26T14:05:27Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "'Greatest Indian batter ever': Ashok Malhotra clarifies his 'dictator' comment on Sunil Gavaskar",
+    "description": "Days after his comments on Sunil Gavaskar where he called the batting maestro a dictator, former Indian player Ashok Malhotra has backtracked on his comments...",
+    "url": "https://www.cricketnews.com/en/cricket/news/greatest-indian-batter-ashok-malhotra-dictator-comment-gavaskar/231b6a1bc25fe7b0f1e22c9f",
+    "image": "https://s.yimg.com/lo/mysterio/api/6e600f4f30426007641816b05787cddc0e8b51d5b017094ca1004bf0299bee61/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fbfec664f56d8d9647d789c56e6e23ded",
+    "publishedAt": "2026-12-26T13:14:20Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "CNA",
+    "title": "England rip through South Africa top order",
+    "description": "PRETORIA, Dec 26 : England had hosts South Africa reeling at 72-4 at lunch on the opening day of the second test at Centurion on Saturday, ripping through the top order as home batsman were guilty of loose shot selection.• Ollie Robinson, who went to the top …",
+    "url": "https://www.channelnewsasia.com/sport/england-rip-through-south-africa-top-order-6737486",
+    "image": "https://dam.mediacorp.sg/image/upload/s--Lrb710NI--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-26T084106Z_2_LYNXMPEMBP03F_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=Y8mfpUSF",
+    "publishedAt": "2026-12-26T08:33:57Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "IPL's Sunrisers Hyderabad interested in buying Melbourne Renegades: SRH contingent headed to Australia as BBL franchise sale nears climax",
+    "description": "Sunrisers Hyderabad owners are reportedly interested in buying a 100% stake in the Melbourne Renegades, with an SRH contingent due in Australia next month.",
+    "url": "https://www.cricketnews.com/en/cricket/news/sunrisers-hyderabad-melbourne-renegades-srh-australia-bbl-ipl/ebbb6774825ae656ab2e921c",
+    "image": "https://s.yimg.com/lo/mysterio/api/81783655e307c6f07ec0d3849235058e77be6f6346a0ac07662f2e1b6c896d30/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F51e438f8c9b2203e4068b43fc0b206ce_up.jpg",
+    "publishedAt": "2026-12-26T08:02:56Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Cricketnews.com",
     "title": "Highest successful run chases in all T20 cricket at Maharashtra Cricket Association Stadium, Pune: Full list of records including IPL and T20Is",
     "description": "Gujarat Lions' 196/7 (IPL 2016) is the highest T20 run chase at MCA Stadium, Pune, while India's 158/5 leads T20Is. Full list ahead of IND vs SL 3rd T20I.",
     "url": "https://www.cricketnews.com/en/cricket/news/highest-successful-run-chases-all-t20-cricket-pune-ipl-t20i/72da1468865e24a0b994a98a",
@@ -133,78 +178,6 @@ window.cricketNews = [
     "image": "https://i.insider.com/6b2e38af3b3f4da20865855f?width=1200&format=jpeg",
     "publishedAt": "2026-12-25T11:25:10Z",
     "author": "Roya Shahidi"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
-    "description": "JOHANNESBURG (AP) — Asa Tribe will miss the rest of England’s cricket tour of South Africa after undergoing eye surgery on Thursday in a Johannesburg hospital.The 22-year-old Glamorgan opener made his test debut in England’s 218-run win at the Wanderers Stadi…",
-    "url": "https://sports.yahoo.com/cricket/articles/tribe-miss-rest-england-cricket-102130577.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/9e2d190909d4b6b3ffb615675d0ab77acff017294ffd72dcddb32ab52f65bff8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fe4d2863c17ecf50b834fb7e9a08fb09c.jpg",
-    "publishedAt": "2026-12-25T10:21:30Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "CNA",
-    "title": "England's Asa Tribe out of South Africa test series after surgery",
-    "description": "PRETORIA, Dec 25 : England batsman Asa Tribe underwent successful eye surgery and will miss the rest of the test series against South Africa, the England and Wales Cricket Board said on Friday.Tribe had missed England’s training through illness on Thursday as…",
-    "url": "https://www.channelnewsasia.com/sport/englands-asa-tribe-out-south-africa-test-series-after-surgery-6736936",
-    "image": "https://dam.mediacorp.sg/image/upload/s--YytqEI6F--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T101740Z_1_LYNXMPEMBO0A5_RTROPTP_3_CRICKET-TEST-ZAF-ENG.JPG?itok=zXc5USDj",
-    "publishedAt": "2026-12-25T10:17:40Z",
-    "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Asa Tribe ruled out after surgery as England star set to return against South Africa",
-    "description": "The batter impressed on debut with a half-century, but will now miss the second Test, leaving Jamie Smith in line to return from illness",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d3e6f76f-6f1a-4b3a-afe3-753fce00fc58",
-    "image": null,
-    "publishedAt": "2026-12-25T09:24:15Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "BBC Sport's big cricket quiz of the year",
-    "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c4d4/live/dffea820-fe16-11f1-946f-6352b676968a.jpg",
-    "publishedAt": "2026-12-25T08:25:35Z",
-    "author": "Huzaifah Khan"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "What is Super50 ball? SG's new 50-over leatherette cricket ball detailed - cost, specs and why it was made",
-    "description": "What is the Super50 ball? Made of vegan leatherette by SG, it lasts 50 overs and costs Rs 400–450. Here is why it could disrupt amateur cricket in India.",
-    "url": "https://www.cricketnews.com/en/cricket/news/what-super50-ball-sg-vegan-leather-price-features/a4b1264bd3b560eb23bb3a66",
-    "image": "https://s.yimg.com/lo/mysterio/api/75d4432d0a6f0725b035d02071c591f0042ea77746732ef395d16c8d79532ef8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F949f8dc48b783ce780821ea0dba5d33b",
-    "publishedAt": "2026-12-25T06:44:11Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Sooryavanshi, Anahat, Kumkum, Atiqa: India's Teenage Sports Heroes Of 2026",
-    "description": "Led by record-shattering cricket prodigy Vaibhav Sooryavanshi, Asian Games archery champion Kumkum Mohod, and squash trailblazer Anahat Singh, a fearless generation of Indian teenagers turned 2026 into an unforgettable year of historic breakthroughs across gl…",
-    "url": "https://www.rediff.com/sports/report/sooryavanshi-anahat-kumkum-atiqa-indias-teenage-sports-heroes-of-2026/20261225.htm",
-    "image": "https://im.rediff.com/1600-900/cricket/2026/dec/25anahat1.jpg",
-    "publishedAt": "2026-12-25T06:23:38Z",
-    "author": "Harish Kotian"
-  },
-  {
-    "source": "Slickdeals.net",
-    "title": "Philips - Lumea 7000 Series IPL Hair Removal Device -with SenseIQ Technology, 1 Attachment for Body For Women & Men - Silver $249.99",
-    "description": "https://www.bestbuy.com/product/p...ku/6689973",
-    "url": "https://slickdeals.net/f/20586339-philips-lumea-7000-series-ipl-hair-removal-device-with-senseiq-technology-1-attachment-for-body-for-women-men-silver-249-99",
-    "image": "https://slickdeals.net/attachment/1/8/2/8/3/4/450x450/23070177.thumb",
-    "publishedAt": "2026-12-25T06:03:59Z",
-    "author": "neomatrixviper"
-  },
-  {
-    "source": "Israelnationalnews.com",
-    "title": "Federal judge strikes down part of Trump's ICC sanctions order",
-    "description": "A federal judge rules that part of Trump's ICC sanctions order violates the First Amendment, permanently blocking penalties for speech-related activities.",
-    "url": "https://www.israelnationalnews.com/flashes/701478",
-    "image": "https://2.a7.org/files/pictures/000/1075218.jpg",
-    "publishedAt": "2026-12-25T04:53:29Z",
-    "author": null
   }
 ]
 ;
