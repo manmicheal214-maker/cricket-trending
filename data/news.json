@@ -1,5 +1,32 @@
 [
   {
+    "source": "Tradingview.com",
+    "title": "ICC Market Structure and Phase Tracking — Indicator by jadetrue — TradingView",
+    "description": "ICC Market Structure and Phase Tracker\n\nICC Market Structure and Phase Tracker is a visual market-structure indicator based on the Indication → Correction → Continuation (ICC) framework — a structured approach to analyzing break-of-structure, pullback, consol…",
+    "url": "https://www.tradingview.com/script/9CSJgSsH-ICC-Market-Structure-and-Phase-Tracking/",
+    "image": "https://s3.tradingview.com/9/9CSJgSsH.png?v=1782872487",
+    "publishedAt": "2026-12-27T05:47:02Z",
+    "author": "sistrall"
+  },
+  {
+    "source": "Heavy.com",
+    "title": "Bears Land Encouraging Logan Jones Analysis From Five-Time Pro Bowler After First Start",
+    "description": "Former five-time Pro Bowl offensive tackle Terron Armstead broke down Logan Jones' first Chicago Bears start at center. The post Bears Land Encouraging Logan Jones Analysis From Five-Time Pro Bowler After First Start appeared first on HEAVY.",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/logan-jones-analysis-terron-armstead-news/",
+    "image": "https://s.yimg.com/lo/mysterio/api/097fbaf87d029af6c7e6e756fe42db159f38a783c6f98134893565787e69f11a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fb9dee1b55c2a3151c7f8b88c5a17826a.jpg",
+    "publishedAt": "2026-12-27T02:20:52Z",
+    "author": "Isaac Zuniga"
+  },
+  {
+    "source": "CNA",
+    "title": "Australia bowled out for 228 in third test v New Zealand",
+    "description": "MELBOURNE, Dec 27 : New Zealand bowled out Australia for 228 in their first innings after lunch on day two of the third test at the Melbourne Cricket Ground on Sunday.• Australia lost their last three wickets for 33 runs after resuming on 195 for seven after …",
+    "url": "https://www.channelnewsasia.com/sport/australia-bowled-out-228-in-third-test-v-new-zealand-6737986",
+    "image": "https://dam.mediacorp.sg/image/upload/s--QF4eeu-i--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-27T033607Z_1_LYNXMPEMBQ01Q_RTROPTP_3_CRICKET-ENG-NZL.JPG?itok=4-UOOGs9",
+    "publishedAt": "2026-12-27T01:48:33Z",
+    "author": null
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "Divyam awards honour wheelchair, physically disabled cricketers",
     "description": "At the Divyam Awards 2026 in New Delhi, DCCI celebrated wheelchair and physically disabled cricket performers, including Raja Babu, Shiva Prasad, Tamil Nadu, and Saurabh Malik. PD cricket honorees included Vintoo Yadav, Radhika Prasad, fellow players, teams, …",
@@ -133,59 +160,5 @@
     "image": "https://s.yimg.com/lo/mysterio/api/b25eac43eb7ca7fe018d3c43cc1e3fab01773cf0d99cf93a4fa366ca9e8bb5a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F73aa2f05e1199de7e0558f533e2b75dc",
     "publishedAt": "2026-12-26T05:05:04Z",
     "author": "Soham Mukherjee"
-  },
-  {
-    "source": "TechRadar",
-    "title": "How to watch South Africa vs England 2026 2nd Test: Free Cricket Streams & TV Channels",
-    "description": "All the ways to watch the South Africa vs England 2026 2nd Test for free from anywhere – it's advantage England as the sides head to Centurion for round two.",
-    "url": "https://www.techradar.com/entertainment/cricket/watch-south-africa-vs-england-2026-2nd-test-free",
-    "image": "https://cdn.mos.cms.futurecdn.net/NjmxAeDWmFMNuHGM4248DS-1920-80.jpg",
-    "publishedAt": "2026-12-26T05:00:00Z",
-    "author": "Adam Marshall"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Fastest to 100 Test wickets in cricket history: Where Kyle Jamieson ranks after matching Richard Hadlee",
-    "description": "Kyle Jamieson dismissed Travis Head at the MCG to reach 100 Test wickets in 25 matches, equalling Sir Richard Hadlee. See where he ranks in cricket history.",
-    "url": "https://www.cricketnews.com/en/cricket/news/fastest-100-test-wickets-list/31b0c625292ed613f92a75a9",
-    "image": "https://s.yimg.com/lo/mysterio/api/2c40f15902d27ab0a0cf0dab4c0a7a539089945fd4b00ad931cf66759f98748b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F403f529a86e98cd40796a6ec99022c93",
-    "publishedAt": "2026-12-26T03:50:03Z",
-    "author": "Soham Mukherjee"
-  },
-  {
-    "source": "Pypi.org",
-    "title": "detectaudit 0.1.0",
-    "description": "Paired Stability Audit of Detector and Judge Scores: control (resampling) flip, benign edit flip, excess flip, drift, within class ICC(A,1).",
-    "url": "https://pypi.org/project/detectaudit/0.1.0/",
-    "image": null,
-    "publishedAt": "2026-12-26T03:08:41Z",
-    "author": null
-  },
-  {
-    "source": "Pypi.org",
-    "title": "detectaudit added to PyPI",
-    "description": "Paired Stability Audit of Detector and Judge Scores: control (resampling) flip, benign edit flip, excess flip, drift, within class ICC(A,1).",
-    "url": "https://pypi.org/project/detectaudit/",
-    "image": null,
-    "publishedAt": "2026-12-26T03:08:37Z",
-    "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "2026: Protests, viral one-liners and cricket - what got India talking this year",
-    "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "url": "https://www.bbc.com/news/articles/c6x22n1gle1do",
-    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
-    "publishedAt": "2026-12-26T02:46:24Z",
-    "author": "Nikita Yadav"
-  },
-  {
-    "source": "BBC News",
-    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
-    "publishedAt": "2026-12-26T02:46:24Z",
-    "author": "Nikita Yadav"
   }
 ]
