@@ -1,5 +1,41 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "Raiders center Tyler Linderbaum to undergo season-ending surgery for bicep injury",
+    "description": "The Raiders' run game had improved and Mendoza had steadily improved with the three-time Pro Bowler leading the offensive line.",
+    "url": "https://sports.yahoo.com/nfl/article/raiders-center-tyler-linderbaum-to-undergo-season-ending-surgery-for-bicep-injury-221651940.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/ab5a34b8f0854a306757feb54f98bf2da70c1fc607a6fe7e25e750a8a2cd9199/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F16f8ca35-a7c5-46b3-8521-8b580de3636c",
+    "publishedAt": "2026-12-28T22:16:51Z",
+    "author": "Ian Casselberry"
+  },
+  {
+    "source": "ClutchPoints",
+    "title": "Tremaine Jackson wants HBCU champions to visit Donald Trump White House",
+    "description": "Prairie View A&M head coach Tremaine Jackson wants his team to be invited to the White House this spring. The Panthers beat South Carolina State 51-34 in the Cricket Celebration Bowl earlier in December. “Can’t wait for our team to visit the @WhiteHouse this …",
+    "url": "https://clutchpoints.com/hbcu/tremaine-jackson-wants-hbcu-champions-to-visit-donald-trump-white-house",
+    "image": "https://s.yimg.com/lo/mysterio/api/9ea652ea6ec99a6d7d5bb1625963912b2823b084e8f6e26bd54894ff9d721a50/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F12d23442ac01624dd6674c855c4bb23e.jpg_up.jpg",
+    "publishedAt": "2026-12-28T18:15:02Z",
+    "author": "ClutchPoints Randall Barnes"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Will Vaibhav Sooryavanshi part ways with Rajasthan Royals after IPL 2027? Report predicts ₹30 crore mega auction bid for RR star",
+    "description": "With reports suggesting that a mega bid of upto 30 crore can be made on Vaibhav Sooryavanshi at the 2028 mega auction, his spot with the Rajasthan Royals seems doubtful.",
+    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d605a51d-0505-41ce-80cf-96e722d64668",
+    "image": null,
+    "publishedAt": "2026-12-28T17:16:25Z",
+    "author": null
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Is Steve Smith retiring from Test cricket before BGT and Ashes? Australia star could end career with shock call at Sydney",
+    "description": "With Steve Smith continuing to struggle in Test cricket with his average falling below 55, the Sydney Test against New Zealand could very well be his last.",
+    "url": "https://www.cricketnews.com/en/cricket/news/steve-smith-retiring-test-cricket-bgt-ashes-australia-star-end-career/2f35957195b81deda2d106a8",
+    "image": "https://s.yimg.com/lo/mysterio/api/d9a13b0480ea8c3981fa8d9a01856711ff6c2240db42f794a27fe8fe7ca56559/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F00921d1527f7f2439db40496f29c6060",
+    "publishedAt": "2026-12-28T17:13:44Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
     "source": "Gossiplankanews.com",
     "title": "Massive trees uprooted at the Cricket Board",
     "description": "The 'Sunday Times' newspaper reports that the Sri Lanka Cricket Transition Committee is prepared to make several major changes within the senior management structure of Sri Lanka Cricket, as a result of which Ashley de Silva, who has served as its CEO for a l…",
@@ -133,51 +169,6 @@ window.cricketNews = [
     "image": "https://www.rte.ie/images/002593a5-1600.jpg",
     "publishedAt": "2026-12-27T21:41:30Z",
     "author": "Neil Treacy"
-  },
-  {
-    "source": "Lockergnome.com",
-    "title": "450 Mystery Punched Cards Labeled \"Simon's J's\" Turned Out to Be Herbert Simon's 1962 RAND AI Library",
-    "description": "A volunteer at the Computer History Museum cracked a 27-year-old mystery box after the donor forgot what he mailed in 1985 and a curator swore it could not be IPL.",
-    "url": "https://lockergnome.com/simons-js-mystery-punched-cards-rand-ai-library/",
-    "image": "https://lockergnome.com/_astro/simons-js-mystery-punched-cards-rand-ai-library.Dk5kNpFQ_Z3US1A.jpg",
-    "publishedAt": "2026-12-27T18:29:53Z",
-    "author": "Chris Pirillo"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "India wins high-scoring 3rd T20 to sweep cricket series against Sri Lanka",
-    "description": "PUNE, India (AP) — World champion India swept its T20 cricket series against Sri Lanka 3-0 with a 17-run victory on Sunday.The 15-year-old Vaibhav Sooryavanshi hit 66 off only 25 balls with seven sixes and five fours.",
-    "url": "https://sports.yahoo.com/cricket/articles/india-wins-high-scoring-3rd-180443132.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/c61f4b85e2d153947d337264d40fba5cfa4c8b157de99938dd0d442761f0197a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F4ca20be4dd81e1aa31ac3cc9a6a47540.jpg",
-    "publishedAt": "2026-12-27T18:04:43Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "All-action Atkinson papers over England cracks",
-    "description": "Gus Atkinson’s blood-spattered trousers were a vivid representation of what he gave to the England cause and the full-on ferocity of a tense day of Test cricket.",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_18ea3af5-10cf-4cc4-ab9e-f4d5a466a6e4",
-    "image": null,
-    "publishedAt": "2026-12-27T18:03:24Z",
-    "author": null
-  },
-  {
-    "source": "RTE",
-    "title": "South Africa apologise after England fan hit by flung bat",
-    "description": "South Africa have apologised to an England cricket fan who was accidentally struck by a bat thrown by despondent opener Aiden Markram at Centurion.",
-    "url": "https://www.rte.ie/sport/cricket/2026/1227/1604132-south-africa-apologise-after-england-fan-hit-by-flung-bat/",
-    "image": "https://www.rte.ie/images/0025936c-1600.jpg",
-    "publishedAt": "2026-12-27T17:34:37Z",
-    "author": "RTÉ Sport"
-  },
-  {
-    "source": "Slickdeals.net",
-    "title": "ASUS Chromebook CM14 (CM1402C) – $179.99 (40% Off)",
-    "description": "Grab the ASUS Chromebook CM14 (CM1402C) from the ASUS Store for $179.99, down from $299.99 (no promo code needed). It pairs an efficient 8-core MediaTek Kompanio 520 processor and up to 15-hour batter",
-    "url": "https://slickdeals.net/f/20595462-asus-chromebook-cm14-cm1402c-179-99-40-off",
-    "image": "https://slickdeals.net/attachment/5/1/9/1/1/6/9/450x450/23091225.thumb",
-    "publishedAt": "2026-12-27T16:35:09Z",
-    "author": "chrislnurse"
   }
 ]
 ;
