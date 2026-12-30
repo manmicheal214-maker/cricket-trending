@@ -1,5 +1,113 @@
 window.cricketNews = [
   {
+    "source": "BBC News",
+    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+    "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
+    "publishedAt": "2026-12-29T13:57:24Z",
+    "author": null
+  },
+  {
+    "source": "CNA",
+    "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested",
+    "description": "The unrest has raised fears of a wider campaign of reprisals against supporters of ousted prime minister Sheikh Hasina.",
+    "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
+    "image": "https://dam.mediacorp.sg/image/upload/s--IsOnsRNR--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T125450Z_2_LYNXMPEMBS0T3_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=RVm7Pg1Z",
+    "publishedAt": "2026-12-29T13:54:00Z",
+    "author": null
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "South Africa v England SECOND TEST RATINGS: Who gets just ONE out of 10 in thumping defeat? Whose Ashes dreams are in tatters? And whose 'swagger tipped into arrogance' as tourists fell apart?",
+    "description": "Cricket correspondent LAWRENCE BOOTH hands out his second Test ratings for both teams after South Africa ran riot to set up a winner-takes-all decider in Cape Town, starting on Sunday.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16399565/South-Africa-England-second-Test-ratings.html",
+    "image": "https://i.dailymail.com/1s/2026/12/29/13/113324627-0-image-m-14_1798550639507.jpg",
+    "publishedAt": "2026-12-29T13:27:18Z",
+    "author": "Lawrence Booth"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "English cricket figure could face charges of sexual assault and spiking - as police submit file of evidence to prosecutors",
+    "description": "A well-known figure in English cricket facing allegations of sexual assault and spiking could face charges - with police confirming they have submitted evidence to the CPS.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16399451/English-cricket-figure-face-charges-sexual-assault-spiking-police-submit-file-evidence-prosecutors.html",
+    "image": "https://i.dailymail.com/1s/2026/12/29/12/113324287-0-image-a-25_1798549032390.jpg",
+    "publishedAt": "2026-12-29T13:11:41Z",
+    "author": "Ben Winstanley"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "Yuvraj Singh hails Rishabh Pant as an all-time great Test player, compares India star to Adam Gilchrist",
+    "description": "Rishabh has quickly made himself into one of the most consistent names in Test cricket and former World Cup winner Yuvraj Singh even sees a little bit of Adam Gilchrist in him.",
+    "url": "https://www.cricketnews.com/en/cricket/news/yuvraj-singh-rishabh-pant-all-time-great-test-player-gilchrist/18f5d35390b153a8f5a9e7f9",
+    "image": "https://s.yimg.com/lo/mysterio/api/c70536c101f4e6115d3f1895219acab0cea9f997ce505915fb65239062376a07/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Feb828663e72188ace9f61aff2bbea894",
+    "publishedAt": "2026-12-29T12:53:17Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
+    "source": "Rediff.com",
+    "title": "Ex-Bangladesh Captain Mashrafe Mortaza Remanded",
+    "description": "Former Bangladesh cricket captain and ex-lawmaker Mashrafe Mortaza and his father, Golam Mortaza Swapan, have been remanded to six-day custody by a Dhaka court. They were arrested in connection with a case filed under the Anti-Terrorism Act and the Explosive …",
+    "url": "https://www.rediff.com/sports/report/bangladesh-ex-cricketer-mashrafe-remanded-in-anti-terror-case/20261229.htm",
+    "image": "https://im.rediff.com/worldrediff/pix/rediff_icon_red.png",
+    "publishedAt": "2026-12-29T11:30:09Z",
+    "author": "Rediff Sports Desk"
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "Paceman Rabada wrecks England top order after South Africa sets up 409-run target in 2nd test",
+    "description": "CENTURION, South Africa (AP) — Kagiso Rabada ran through England's top-order with a three-wicket burst that left South Africa in sight of a series-levelling victory on Day 4 of the second cricket test on Tuesday.Chasing a huge target of 409 on a spicy SuperSp…",
+    "url": "https://sports.yahoo.com/cricket/articles/paceman-rabada-wrecks-england-top-112839216.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/1a332e6ba04ad70d719040077300f7819166e48d73acbf74ce097a5fcfc31cd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F41778621c00056dae25e7456b70e2b4d.jpg",
+    "publishedAt": "2026-12-29T11:28:39Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "Dailymail.com",
+    "title": "Jim Maxwell legendary commentator and 'voice of summer' to hang up his mic",
+    "description": "The veteran commentator has called more than 370 Test cricket matches over the past 53 years.",
+    "url": "https://www.dailymail.com/sport/cricket/article-16399127/cricket-australia-jim-maxwell-retires.html",
+    "image": "https://i.dailymail.com/1s/2026/12/29/10/113321711-0-image-a-70_1798538488486.jpg",
+    "publishedAt": "2026-12-29T10:16:05Z",
+    "author": "Ashley Nickel"
+  },
+  {
+    "source": "Asbury Park Press",
+    "title": "VOTE Who'll be Shore Girls Bowler of the Year? | Alliance Orthopedics poll (Exclusive)",
+    "description": "Vote for the Shore Conference Girls Bowler of the Year in this poll presented by Alliance Orthopedics.",
+    "url": "https://www.app.com/story/sports/high-school/bowling/2026/12/29/vote-shore-conference-girls-bowler-of-the-year-poll/93366547007/",
+    "image": "https://s.yimg.com/lo/mysterio/api/f1b6289eaab685003657e255d9122f6b0d35a4d5eb2f6aea4958dd2f0ef64585/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2Ff0d8cbaa52a114fc53b9aa1b53f189d6.jpg_up.jpg",
+    "publishedAt": "2026-12-29T10:07:27Z",
+    "author": "Kevin Perrington-Turner"
+  },
+  {
+    "source": "Business Standard",
+    "title": "2026, the Boss Baby way: Vaibhav Sooryavanshi's year of sixes and records",
+    "description": "The 15-year-old hit 106 sixes in 30 T20 innings. That tally excludes the 15 he struck in the Under-19 World Cup final and the 28 in his record 52-ball List A double-century",
+    "url": "https://www.business-standard.com/cricket/news/vaibhav-sooryavanshi-2026-records-u19-ipl-list-a-t20i-stats-126122900069_1.html",
+    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/06/full/1783326317-6632.jpg",
+    "publishedAt": "2026-12-29T06:50:29Z",
+    "author": "Anish Kumar"
+  },
+  {
+    "source": "Gossiplankanews.com",
+    "title": "Despite the loss, we got a lot of positives from the India tour - Kusal Mendis",
+    "description": "Usually, a cricket team returning to the island after an unsuccessful tour to India is expected to offer a mix of sorrow and excuses. However, the words of Sri Lanka cricket captain Kusal Mendis, upon stepping out of the arrival terminal of the Bandaranaike I…",
+    "url": "https://english.gossiplankanews.com/2026/12/despite-loss-we-got-lot-of-positives.html",
+    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vmjmkHVoVz0v9bFHUQhxoyYiN4C1Kb-8uyqSb5pO8SPLDy5fbT05ayJsIjjURAoMR3lFXhLKR-Xkvj9-SbsYTyxjzcGFFQlXn4AFQnbsPcGE2PAXGmWtorZm0KLhFa09em4ajZgE_ezuzp7IyztLZe7iyedWGP3lSIZQ=w1200-h675-p-k-no-nu",
+    "publishedAt": "2026-12-29T06:50:14Z",
+    "author": "Unknown"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "'Is Azam Khan afraid of losing political ground': KC Tyagi questions Khan’s remarks after Shami joins RLD",
+    "description": "RLD leader KC Tyagi has criticised Samajwadi Party leader Azam Khan over his remarks on Mohammed Shami, suggesting Khan may be worried about losing political ground after the cricketer joined the RLD. Shami, who was appointed the party’s national general secr…",
+    "url": "https://m.economictimes.com/news/politics-and-nation/is-azam-khan-afraid-of-losing-political-ground-kc-tyagi-questions-azam-khans-remarks-after-shami-joins-rld/articleshow/137129120.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-215254,resizemode-75,msid-137129120/news/politics-and-nation/is-azam-khan-afraid-of-losing-political-ground-kc-tyagi-questions-azam-khans-remarks-after-shami-joins-rld.jpg",
+    "publishedAt": "2026-12-29T05:58:09Z",
+    "author": "ET Online"
+  },
+  {
     "source": "Economictimes.com",
     "title": "Indian cricket in 2026: Cup Of Joy, 'Soorya Uday' before a 'Gambhir' End",
     "description": "India's 2026 season brought a T20 World Cup title, leadership tensions, and concerns about Test bowling. Gambhir faced criticism after India retained the T20 title, while senior-player tensions continued through 2026. Vaibhav Sooryavanshi emerged as a batting…",
@@ -115,42 +223,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/8bc8cbe4f0429585228af3ddc8593cd681d5a3094ae19fec63c4344cfada6a6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F47225b8b067e59575948d5f085ca2096.jpg",
     "publishedAt": "2026-12-28T16:31:30Z",
     "author": "Abhimanyu Chaudhary"
-  },
-  {
-    "source": "CNA",
-    "title": "South Africa pick full-strength squad for England ODIs",
-    "description": "PRETORIA, Dec 28 : South Africa have selected a full-strength squad for next month's three-match one-day series against England as they continue preparations for the 2027 World Cup.• Temba Bavuma returns as captain after missing the final ODI against Australi…",
-    "url": "https://www.channelnewsasia.com/sport/south-africa-pick-full-strength-squad-england-odis-6739851",
-    "image": "https://dam.mediacorp.sg/image/upload/s--ofz5e03c--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-28T140020Z_2_LYNXMPEMBR12I_RTROPTP_3_CRICKET-WORLDCUP-ZAF-AUS-PREVIEW.JPG?itok=ilhqk8xF",
-    "publishedAt": "2026-12-28T13:56:27Z",
-    "author": null
-  },
-  {
-    "source": "Insurance Journal",
-    "title": "Storm Batters US Northeast, Canceling Hundreds of Flights",
-    "description": "New York City and the US Northeast face flooding rain, howling winds and a soggy commute as a powerful storm that has canceled hundreds of flights continues to batter the East Coast. The storm tracking close to the coast will …",
-    "url": "https://www.insurancejournal.com/news/east/2026/12/28/897157.htm",
-    "image": "https://www.insurancejournal.com/app/uploads/2026/12/NY-storm-2026-Bloomberg-scaled.jpg",
-    "publishedAt": "2026-12-28T13:34:18Z",
-    "author": "Brian K. Sullivan"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Has Trent Boult increased his bowling speed? PBKS' new IPL 2027 signing hits near 150kph in BBL",
-    "description": "Punjab Kings might have something to celebrate as, while the IPl inches closer, their newest signee Trent Boult continues to get faster with a 150 kph delivery for the Sydney Thunder.",
-    "url": "https://www.cricketnews.com/en/cricket/news/has-trent-boult-increased-his-bowling-speed-pbks-new-ipl-2027-signing/9de947fcc300a25b9838d5d6",
-    "image": "https://s.yimg.com/lo/mysterio/api/4adbdfeea2f917d22df409b4a4384ae43c470c9e3eac77c64ffd459b0b55ac95/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F92b72bf05d8a22eb54268bae01329547",
-    "publishedAt": "2026-12-28T11:13:00Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Bloomberg",
-    "title": "Police arrest couple in Bank of Maharashtra cyberattack; recover ₹22 crore of ₹92 crore stolen",
-    "description": "Multiple lenders including Axis Bank and Saraswat Bank report cybersecurity incidents in past two weeks; BCCI account fully reversed",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
-    "image": "https://bl-i.thgim.com/public/incoming/fqjnjn/article71861994.ece/alternates/LANDSCAPE_1200/eMudhras-flaweG07GMLJNV.5.jpg.jpg",
-    "publishedAt": "2026-12-28T07:06:14Z",
-    "author": "Bloomberg"
   }
 ]
 ;
