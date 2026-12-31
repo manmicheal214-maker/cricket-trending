@@ -1,5 +1,32 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "Australia is 323-7 at lunch on the 5th day, leading New Zealand by 177 runs in the 3rd cricket test",
+    "description": "MELBOURNE, Australia (AP) — Steve Smith fell short of his first century in almost 12 months in a blow to Australia’s chances of saving the third cricket test against New Zealand on Wednesday.In what could be his final innings at the Melbourne Cricket Ground, …",
+    "url": "https://sports.yahoo.com/cricket/articles/australia-323-7-lunch-5th-021818610.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/d44093980338e3c60ee5fb34acd715fe87a3b37d155965d2b577e6ee229510f4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F428ed041fbe486c515344bdf01127355.jpg",
+    "publishedAt": "2026-12-30T02:18:18Z",
+    "author": "Associated Press"
+  },
+  {
+    "source": "CNA",
+    "title": "Australia build lead to 177 runs in third test v New Zealand",
+    "description": "MELBOURNE, Dec 30 : New Zealand took three wickets early on day five of the third test as Australia went to lunch at 323 for seven, holding a lead of 177 runs at the Melbourne Cricket Ground to leave the match hanging in the balance on Wednesday.• Matt Henry,…",
+    "url": "https://www.channelnewsasia.com/sport/australia-build-lead-177-runs-in-third-test-v-new-zealand-6742256",
+    "image": "https://dam.mediacorp.sg/image/upload/s--Nc-TVmWl--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T015509Z_1_LYNXMPEMBT02Z_RTROPTP_3_CRICKET-ASHES.JPG?itok=1fiTGGcd",
+    "publishedAt": "2026-12-30T01:53:32Z",
+    "author": null
+  },
+  {
+    "source": "The Punch",
+    "title": "Cricket: Nigeria U-19 girls storm India camp ahead of World Cup",
+    "description": "Nigeria’s U-19 women’s cricket team are in India for a two-week camp ahead of the 2027 ICC U-19 Women’s T20 World Cup, aiming to beat their sixth-place fin\n\nRead More: https://punchng.com/cricket-nigeria-u-19-girls-storm-india-camp-ahead-of-world-cup/",
+    "url": "https://punchng.com/cricket-nigeria-u-19-girls-storm-india-camp-ahead-of-world-cup/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/29202840/Cricket-U19_1798572520.webp",
+    "publishedAt": "2026-12-30T00:24:43Z",
+    "author": "Abiodun Adewale"
+  },
+  {
     "source": "Fark.com",
     "title": "Carmen the bowler has gone to the big alley in the sky. Family plans to honor his legacy by having his skull inserted into a ball by the pro shop guy [Sad]",
     "description": "Carmen the bowler has gone to the big alley in the sky. Family plans to honor his legacy by having his skull inserted into a ball by the pro shop guy",
@@ -151,24 +178,6 @@ window.cricketNews = [
     "image": "https://s.yimg.com/lo/mysterio/api/1a332e6ba04ad70d719040077300f7819166e48d73acbf74ce097a5fcfc31cd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F41778621c00056dae25e7456b70e2b4d.jpg",
     "publishedAt": "2026-12-29T11:28:39Z",
     "author": "Associated Press"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "Jim Maxwell legendary commentator and 'voice of summer' to hang up his mic",
-    "description": "The veteran commentator has called more than 370 Test cricket matches over the past 53 years.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16399127/cricket-australia-jim-maxwell-retires.html",
-    "image": "https://i.dailymail.com/1s/2026/12/29/10/113321711-0-image-a-70_1798538488486.jpg",
-    "publishedAt": "2026-12-29T10:16:05Z",
-    "author": "Ashley Nickel"
-  },
-  {
-    "source": "Asbury Park Press",
-    "title": "VOTE Who'll be Shore Girls Bowler of the Year? | Alliance Orthopedics poll (Exclusive)",
-    "description": "Vote for the Shore Conference Girls Bowler of the Year in this poll presented by Alliance Orthopedics.",
-    "url": "https://www.app.com/story/sports/high-school/bowling/2026/12/29/vote-shore-conference-girls-bowler-of-the-year-poll/93366547007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/f1b6289eaab685003657e255d9122f6b0d35a4d5eb2f6aea4958dd2f0ef64585/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fapp-com-asbury-park-press%2Ff0d8cbaa52a114fc53b9aa1b53f189d6.jpg_up.jpg",
-    "publishedAt": "2026-12-29T10:07:27Z",
-    "author": "Kevin Perrington-Turner"
   }
 ]
 ;
