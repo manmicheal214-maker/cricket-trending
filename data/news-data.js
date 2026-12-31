@@ -1,5 +1,77 @@
 window.cricketNews = [
   {
+    "source": "Cricketnews.com",
+    "title": "'No one owns Indian cricket': Dilip Vengsarkar tears into selection status quo and demands Yashasvi Jaiswal’s inclusion in 2027 ODI World Cup squad",
+    "description": "Dilip Vengsarkar says Yashasvi Jaiswal must be picked for India's 2027 ODI World Cup squad after 664 VHT runs at 221.33. Check stats & back spasm update.",
+    "url": "https://www.cricketnews.com/en/cricket/news/dilip-vengsarkar-yashasvi-jaiswals-india-2027-odi-world-cup-squad/9aeb0038cce292d2b965e68b",
+    "image": "https://s.yimg.com/lo/mysterio/api/7e34de74fc2f0e2290118e3f4091dd526701ed7019dab408108e26b586e7715b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F8c1b8fbcd4293c91dc23fe41a71c4b4b",
+    "publishedAt": "2026-12-30T09:42:23Z",
+    "author": "Soham Mukherjee"
+  },
+  {
+    "source": "Economictimes.com",
+    "title": "Vaibhav Sooryavanshi jumps 27 places to 14th in ICC T20I rankings, Shubman Gill stays at top in ODIs",
+    "description": "Vaibhav Sooryavanshi climbed 27 places to 14th in T20I batting rankings after scoring 66 runs. Abhishek Sharma and Sahibzada Farhan shared first place, while Ishan Kishan ranked third and Shreyas Iyer ninth. Tilak Varma rose to 11th, while Arshdeep Singh reac…",
+    "url": "https://m.economictimes.com/news/sports/cricket/vaibhav-sooryavanshi-jumps-27-places-to-14th-in-icc-t20i-rankings-shubman-gill-stays-at-top-in-odis/articleshow/137164962.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-260078,resizemode-75,msid-137164962/news/sports/cricket/vaibhav-sooryavanshi-jumps-27-places-to-14th-in-icc-t20i-rankings-shubman-gill-stays-at-top-in-odis.jpg",
+    "publishedAt": "2026-12-30T09:13:57Z",
+    "author": "PTI"
+  },
+  {
+    "source": "CNA",
+    "title": "Australia skipper Cummins wants Smith playing tests for another decade",
+    "description": "MELBOURNE, Dec 30 : Australia captain Pat Cummins hopes Steve Smith will play test cricket for another \"10 years\" amid speculation over the champion batter's future.Smith was his team's top scorer with 84 runs in the drawn Melbourne test, helping to stave off…",
+    "url": "https://www.channelnewsasia.com/sport/australia-skipper-cummins-wants-smith-playing-tests-another-decade-6742846",
+    "image": "https://dam.mediacorp.sg/image/upload/s--wFo7UlkG--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T084512Z_1_LYNXMPEMBT0F7_RTROPTP_3_CRICKET-TEST-ENG-AUS-PREVIEW.JPG?itok=6EHWuHWy",
+    "publishedAt": "2026-12-30T08:45:12Z",
+    "author": null
+  },
+  {
+    "source": "Pro Football Network",
+    "title": "‘Fred (Warner) Doesn’t Need to Do That,’ ‘I’m Criticizing the Action’ — Former 49ers Pro Bowler Slams ‘Dirty’ Tackle on Patrick Mahomes",
+    "description": "Fred Warner is usually the last player San Francisco 49ers fans would expect to see criticized for his physical style of play, which is explicitly on his resume. However, his tackle on Patrick Mahomes during San Francisco’s loss to the Kansas City Chiefs has …",
+    "url": "https://www.profootballnetwork.com/donte-whitner-fred-warner-dirty-tackle-49ers-chiefs/",
+    "image": "https://s.yimg.com/lo/mysterio/api/ed25763f0b8db436987836ce66ad940564e02a980de3c83b8395d8f619ca8f55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F57c618f49e0108386287bda027197836.jpg",
+    "publishedAt": "2026-12-30T07:23:04Z",
+    "author": "Abhilasha Aditi"
+  },
+  {
+    "source": "ABC News (AU)",
+    "title": "Steve Smith says he is unsure if this is his last MCG Test",
+    "description": "Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.",
+    "url": "https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678",
+    "image": "https://live-production.wcms.abc-cdn.net.au/d722b9349c7c7150a1caba4cc1073d21?impolicy=wcms_crop_resize&cropH=1918&cropW=3410&xPos=0&yPos=177&width=862&height=485",
+    "publishedAt": "2026-12-30T04:27:13Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Who made India stop and look in 2026? Here are our 10 Newsmakers of the year",
+    "description": "<p>From a 15-year-old cricket star to two new Chief Ministers, a landmark listing and a private rocket in orbit, here are the 10 names that shaped India's 2026. Who is your NewsMaker of 2026? Who did we miss? Tell us in the comments, and subscribe to The Econ…",
+    "url": "https://economictimes.indiatimes.com/news/india/who-made-india-stop-and-look-in-2026-here-are-our-10-newsmakers-of-the-year/videoshow/137158069.cms",
+    "image": "https://img.etimg.com/thumb/msid-137158069,width-1200,height-900,overlay-economictimes/news/india/who-made-india-stop-and-look-in-2026-here-are-our-10-newsmakers-of-the-year.jpg",
+    "publishedAt": "2026-12-30T04:15:04Z",
+    "author": "ET Online"
+  },
+  {
+    "source": "CNA",
+    "title": "'Unrelenting' storms set to slam California",
+    "description": "LOS ANGELES: California on Tuesday (Dec 30) was buckling up for a week of extreme weather against the backdrop of El Nino, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain snow.The National We…",
+    "url": "https://www.channelnewsasia.com/world/unrelenting-storms-set-slam-california-6741856",
+    "image": "https://dam.mediacorp.sg/image/upload/s--iuUTRM8a--/c_crop,h_1125,w_1999,x_1,y_104/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/30/ap26364094233770.jpg?itok=iGLdyUWM",
+    "publishedAt": "2026-12-30T03:26:47Z",
+    "author": null
+  },
+  {
+    "source": "The Times of India",
+    "title": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls meeting Virat Kohli in Rishikesh, says \"He has a spiritual side to him\"",
+    "description": "On Kaun Banega Crorepati, Amitabh Bachchan told junior contestant Prince that he had met Virat Kohli in Rishikesh. After Prince shared his admiration for the cricketer, Bachchan described Kohli’s support for events, particularly sports initiatives, and mentio…",
+    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/kaun-banega-crorepati-18-amitabh-bachchan-recalls-meeting-virat-kohli-in-rishikesh-says-he-has-a-spiritual-side-to-him/articleshow/137156842.cms",
+    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137156895/137156895.jpg",
+    "publishedAt": "2026-12-30T03:03:19Z",
+    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
+  },
+  {
     "source": "Yahoo Entertainment",
     "title": "Australia is 323-7 at lunch on the 5th day, leading New Zealand by 177 runs in the 3rd cricket test",
     "description": "MELBOURNE, Australia (AP) — Steve Smith fell short of his first century in almost 12 months in a blow to Australia’s chances of saving the third cricket test against New Zealand on Wednesday.In what could be his final innings at the Melbourne Cricket Ground, …",
@@ -79,105 +151,6 @@ window.cricketNews = [
     "image": "https://d.dlnws.com/64599/1798560584-61dltukiw9l.jpg?h=1024&w=1024",
     "publishedAt": "2026-12-29T16:09:51Z",
     "author": null
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "ICC Rankings: Smriti Mandhana extends lead as No. 1 ODI batter; Shafali Verma makes big leap in T20Is",
-    "description": "Smriti Mandhana has extended her lead at No. 1 in the ICC ODI batting rankings after scoring 137 against South Africa. Shafali Verma climbed to 37th in ODIs and second in T20Is after impressive performances. Jemimah Rodrigues and Deepti Sharma also improved t…",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bf847090-cdf9-4805-a594-8a9de28ad33f",
-    "image": null,
-    "publishedAt": "2026-12-29T15:11:00Z",
-    "author": null
-  },
-  {
-    "source": "The Big Lead",
-    "title": "3x Pro Bowler explains why Lions can win Super Bowl after beating Giants",
-    "description": "Donte Whitner praises Detroit's defensive turnaround after the Lions beat the Giants despite offensive mistakes.",
-    "url": "https://www.thebiglead.com/3x-pro-bowler-lions-win-super-bowl-beating-giants/",
-    "image": "https://s.yimg.com/lo/mysterio/api/0b0d461c957a8ac654d2a90b302976d2d9f40c6d30ed995aa7a5cd656e858831/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F25df6a2e5cd336be0a9dc31ebce475f6.jpg",
-    "publishedAt": "2026-12-29T14:29:13Z",
-    "author": "Ankit Kumar"
-  },
-  {
-    "source": "Free Malaysia Today",
-    "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer arrested",
-    "description": "Ex-national cricket captain Mashrafe Bin Mortaza, who was a lawmaker for Sheikh Hasina's Awami League party, and his father were arrested over an alleged crude bomb attack on police.",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-arrested",
-    "image": null,
-    "publishedAt": "2026-12-29T14:14:15Z",
-    "author": "Reuters"
-  },
-  {
-    "source": "BBC News",
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cwvgge0d2jvpo",
-    "image": "https://s.yimg.com/lo/mysterio/api/b00837a11e438fa621d7a67c25b309aa9dff8229b9fbdff5fde4b85af427b047/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F081cd5ff859850fa686fc4ab3627cc9e.jpg_up.jpg",
-    "publishedAt": "2026-12-29T14:01:02Z",
-    "author": "BBC"
-  },
-  {
-    "source": "BBC News",
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
-    "publishedAt": "2026-12-29T13:57:24Z",
-    "author": null
-  },
-  {
-    "source": "CNA",
-    "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested",
-    "description": "The unrest has raised fears of a wider campaign of reprisals against supporters of ousted prime minister Sheikh Hasina.",
-    "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
-    "image": "https://dam.mediacorp.sg/image/upload/s--IsOnsRNR--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T125450Z_2_LYNXMPEMBS0T3_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=RVm7Pg1Z",
-    "publishedAt": "2026-12-29T13:54:00Z",
-    "author": null
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "South Africa v England SECOND TEST RATINGS: Who gets just ONE out of 10 in thumping defeat? Whose Ashes dreams are in tatters? And whose 'swagger tipped into arrogance' as tourists fell apart?",
-    "description": "Cricket correspondent LAWRENCE BOOTH hands out his second Test ratings for both teams after South Africa ran riot to set up a winner-takes-all decider in Cape Town, starting on Sunday.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16399565/South-Africa-England-second-Test-ratings.html",
-    "image": "https://i.dailymail.com/1s/2026/12/29/13/113324627-0-image-m-14_1798550639507.jpg",
-    "publishedAt": "2026-12-29T13:27:18Z",
-    "author": "Lawrence Booth"
-  },
-  {
-    "source": "Dailymail.com",
-    "title": "English cricket figure could face charges of sexual assault and spiking - as police submit file of evidence to prosecutors",
-    "description": "A well-known figure in English cricket facing allegations of sexual assault and spiking could face charges - with police confirming they have submitted evidence to the CPS.",
-    "url": "https://www.dailymail.com/sport/cricket/article-16399451/English-cricket-figure-face-charges-sexual-assault-spiking-police-submit-file-evidence-prosecutors.html",
-    "image": "https://i.dailymail.com/1s/2026/12/29/12/113324287-0-image-a-25_1798549032390.jpg",
-    "publishedAt": "2026-12-29T13:11:41Z",
-    "author": "Ben Winstanley"
-  },
-  {
-    "source": "Cricketnews.com",
-    "title": "Yuvraj Singh hails Rishabh Pant as an all-time great Test player, compares India star to Adam Gilchrist",
-    "description": "Rishabh has quickly made himself into one of the most consistent names in Test cricket and former World Cup winner Yuvraj Singh even sees a little bit of Adam Gilchrist in him.",
-    "url": "https://www.cricketnews.com/en/cricket/news/yuvraj-singh-rishabh-pant-all-time-great-test-player-gilchrist/18f5d35390b153a8f5a9e7f9",
-    "image": "https://s.yimg.com/lo/mysterio/api/c70536c101f4e6115d3f1895219acab0cea9f997ce505915fb65239062376a07/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Feb828663e72188ace9f61aff2bbea894",
-    "publishedAt": "2026-12-29T12:53:17Z",
-    "author": "Deepanjan Mitra"
-  },
-  {
-    "source": "Rediff.com",
-    "title": "Ex-Bangladesh Captain Mashrafe Mortaza Remanded",
-    "description": "Former Bangladesh cricket captain and ex-lawmaker Mashrafe Mortaza and his father, Golam Mortaza Swapan, have been remanded to six-day custody by a Dhaka court. They were arrested in connection with a case filed under the Anti-Terrorism Act and the Explosive …",
-    "url": "https://www.rediff.com/sports/report/bangladesh-ex-cricketer-mashrafe-remanded-in-anti-terror-case/20261229.htm",
-    "image": "https://im.rediff.com/worldrediff/pix/rediff_icon_red.png",
-    "publishedAt": "2026-12-29T11:30:09Z",
-    "author": "Rediff Sports Desk"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Paceman Rabada wrecks England top order after South Africa sets up 409-run target in 2nd test",
-    "description": "CENTURION, South Africa (AP) — Kagiso Rabada ran through England's top-order with a three-wicket burst that left South Africa in sight of a series-levelling victory on Day 4 of the second cricket test on Tuesday.Chasing a huge target of 409 on a spicy SuperSp…",
-    "url": "https://sports.yahoo.com/cricket/articles/paceman-rabada-wrecks-england-top-112839216.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/1a332e6ba04ad70d719040077300f7819166e48d73acbf74ce097a5fcfc31cd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F41778621c00056dae25e7456b70e2b4d.jpg",
-    "publishedAt": "2026-12-29T11:28:39Z",
-    "author": "Associated Press"
   }
 ]
 ;
