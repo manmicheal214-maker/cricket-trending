@@ -1,5 +1,32 @@
 window.cricketNews = [
   {
+    "source": "Yahoo Entertainment",
+    "title": "Puka Nacua Predicted To Ditch Rams For Lowly AFC Team In Free Agency",
+    "description": "The Los Angeles Rams face a tough decision with Puka Nacua, who will be a free agent when this season ends. Nacua is a two-time Pro Bowler and was a First-Team All-Pro last season. In 2025, he led the league in receptions and had 1,715 yards in 16 games. Howe…",
+    "url": "https://sports.yahoo.com/nfl/articles/puka-nacua-predicted-ditch-rams-190106327.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/ed976cb8ce52e6775db63069f301d14a0999ae33179a186cf44f6d79cd2c2d2c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgridiron_heroics_307%2Fe446eba1a47b0ac5b1d7501c69d1722f.jpg_up.jpg",
+    "publishedAt": "2026-12-31T19:01:06Z",
+    "author": "Aaliyan Mohammed"
+  },
+  {
+    "source": "ClutchPoints",
+    "title": "Lions fans talk about their successful scheme to get Caleb Williams to Pro Bowl and hurt Bears’ salary cap situation",
+    "description": "Recently, it was revealed that Chicago Bears quarterback Caleb Williams had been voted as a Pro Bowler for the 2026 season. It was an expected honor for Williams, who has put together an elite campaign since returning from a hamstring injury that kept him out…",
+    "url": "https://clutchpoints.com/nfl/detroit-lions/lions-news-fans-successful-scheme-get-caleb-williams-to-pro-bowl-hurt-bears-salary-cap-situation",
+    "image": "https://s.yimg.com/lo/mysterio/api/cd0f5ded4a02a60357f425af31db4c0d61cb48138b011327cb340aabd2becd6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fa3751fb40d49a2952774628e0178b049.jpg_up.jpg",
+    "publishedAt": "2026-12-31T17:41:55Z",
+    "author": "ClutchPoints Jackson Stone"
+  },
+  {
+    "source": "Cricketnews.com",
+    "title": "The Cricket News' Men's T20I Team of the Year 2026 revealed",
+    "description": "With 2026 officially over, here is The Cricket News' Men's T20I Team of the year with the eleven best players of the shortest format of the year alongside the twelth man.",
+    "url": "https://www.cricketnews.com/en/cricket/news/cricket-news-mens-t20i-team-year-2026/23f0c405073b7501cbac4a3c",
+    "image": "https://s.yimg.com/lo/mysterio/api/204d43210b86ccaf57fd0ab6dacc61722c229da29548dc6844ebf669f2b17f9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F44fd5ffc2f4e6575f3fb7641084fce42",
+    "publishedAt": "2026-12-31T17:20:02Z",
+    "author": "Deepanjan Mitra"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "The Cricket News' Men's ODI Team of the Year 2026 revealed",
     "description": "With 2026 wrapped up, here's the Cricket News' Men's ODI Team of the Year",
@@ -196,69 +223,6 @@ window.cricketNews = [
     "image": "https://live-production.wcms.abc-cdn.net.au/368e56b04bed23f08579f642546978b8?impolicy=wcms_crop_resize&cropH=1609&cropW=2861&xPos=0&yPos=32&width=862&height=485",
     "publishedAt": "2026-12-31T07:33:59Z",
     "author": null
-  },
-  {
-    "source": "BBC News",
-    "title": "Tribe could have lost some sight in right eye without Christmas operation",
-    "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-    "url": "https://www.bbc.com/sport/cricket/articles/cjzxx150rrpwo",
-    "image": "https://s.yimg.com/lo/mysterio/api/9d4ca7e750d07091cd328c78af74f641a7ca3580c42c3fca2f27b1d9d52c3209/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F6e1520de6c2bfa4c1ecbdfa20faa8d49.jpg_up.jpg",
-    "publishedAt": "2026-12-31T06:24:02Z",
-    "author": "Stephan Shemilt Cricket Correspondent in Johannesburg"
-  },
-  {
-    "source": "BBC News",
-    "title": "Tribe could have lost some sight in right eye without Christmas operation",
-    "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
-    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
-    "publishedAt": "2026-12-31T06:23:35Z",
-    "author": "Stephan Shemilt"
-  },
-  {
-    "source": "BusinessLine",
-    "title": "From Sooryavanshi to Sonny Baker: 11 young cricket stars who shone in 2026",
-    "description": "From record-breaking batting displays to match-winning bowling spells, these emerging talents delivered performances that could shape the future of international cricket",
-    "url": "https://www.thehindubusinessline.com/news/sports/from-sooryavanshi-to-sonny-baker-11-young-cricket-stars-who-shone-in-2026/article71875421.ece",
-    "image": "https://bl-i.thgim.com/public/incoming/8limah/article71875532.ece/alternates/LANDSCAPE_1200/Vaibhav%20Sooryavanshi.jpg",
-    "publishedAt": "2026-12-31T06:17:17Z",
-    "author": "ANI"
-  },
-  {
-    "source": "Economictimes.com",
-    "title": "Sir Kane Williamson: New Zealand batting legend knighted for services to cricket",
-    "description": "Kane Williamson will be knighted in New Zealand’s 2027 Honours list for his cricket services. He retired after a 16-year career during New Zealand’s tour of England earlier this year. He finished with 19,346 international runs, 48 centuries and six double-cen…",
-    "url": "https://m.economictimes.com/news/sports/cricket/sir-kane-williamson-new-zealand-batting-legend-knighted-for-services-to-cricket/articleshow/137187830.cms",
-    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-189005,resizemode-75,msid-137187830/news/sports/cricket/sir-kane-williamson-new-zealand-batting-legend-knighted-for-services-to-cricket.jpg",
-    "publishedAt": "2026-12-31T04:15:45Z",
-    "author": "ANI"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Xavier McKinney is the Packers’ lone Pro Bowler for 2026",
-    "description": "The Packers’ Xavier McKinney was named the NFC’s starting free safety for 2026",
-    "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f71ea148-2838-4b6f-9cb6-0fb2bb4e5357",
-    "image": null,
-    "publishedAt": "2026-12-31T03:30:47Z",
-    "author": null
-  },
-  {
-    "source": "USA Today",
-    "title": "Panthers completely snubbed from NFC's 2027 Pro Bowl roster",
-    "description": "Despite having their best season in about a decade, the Panthers will not have a single Pro Bowler for the 2026 campaign.",
-    "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/12/30/panthers-nfc-2027-pro-bowl-roster/93432286007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/66d30ada6185e0f9c2dc70dd977cc46bc2bf81038eba81778dd8331e5af8c84b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcarolina_panthers_wire_usa_today_sports_articles_855%2F43fd3a3d26d6ee4499e2c054bcaf0a48.jpg",
-    "publishedAt": "2026-12-31T03:18:30Z",
-    "author": "Anthony Rizzuti, Panthers Wire"
-  },
-  {
-    "source": "USA Today",
-    "title": "49ers have most players named to Pro Bowl since 2012",
-    "description": "The 13-2 San Francisco 49ers had a ton of players named to the Pro Bowl, including two special teams players and one first-time Pro Bowler.",
-    "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/30/2026-pro-bowl-rosters-49ers-players/93432473007/",
-    "image": "https://s.yimg.com/lo/mysterio/api/c0811fe9535b0af9a6df4c840760155e0028243506dae39c3939149ce40227d2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsan_francisco_49ers_wire_usa_today_sports_articles_952%2Feb952157269039ed1c04c8148a81c0c0.jpg",
-    "publishedAt": "2026-12-31T03:08:22Z",
-    "author": "Kyle Madson, Niners Wire"
   }
 ]
 ;
