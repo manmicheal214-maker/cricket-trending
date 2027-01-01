@@ -1,5 +1,68 @@
 [
   {
+    "source": "BBC News",
+    "title": "Cricket coach honoured after 30 years of service",
+    "description": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+    "url": "https://www.bbc.com/news/articles/cjx2254y40yzo",
+    "image": "https://s.yimg.com/lo/mysterio/api/2c3c70805c0ce100f6b90c7fcfa0d4eda32ade575fa59a92380cf6876d73693d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Febe7477f6a84fe0d0c161274d62d8554.jpg",
+    "publishedAt": "2026-12-30T22:54:17Z",
+    "author": "Ben Carr, Steve Beech East Midlands"
+  },
+  {
+    "source": "BBC News",
+    "title": "Cricket coach honoured after 30 years of service",
+    "description": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+    "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9dcb/live/5412a4f0-0466-11f2-bf77-69cfcc2b6d8b.jpg",
+    "publishedAt": "2026-12-30T22:54:13Z",
+    "author": "Ben Carr, Steve Beech"
+  },
+  {
+    "source": "BBC News",
+    "title": "Cricketer Woakes among New Year Honours recipients",
+    "description": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+    "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e6e1/live/62a40eb0-046a-11f2-bf77-69cfcc2b6d8b.png",
+    "publishedAt": "2026-12-30T22:31:25Z",
+    "author": null
+  },
+  {
+    "source": "Biztoc.com",
+    "title": "Rose Bowl Update as Powerful Storms Batter California",
+    "description": "The Tournament of Roses has issued an update on plans for the upcoming Rose Bowl Game and 2027 Rose Parade as a powerful atmospheric river threatens to bring severe weather to Southern California on New Year's Day.\nThe Rose Bowl Game and Rose Parade are two l…",
+    "url": "https://biztoc.com/x/54304a6698fe19d1",
+    "image": "https://cdn.biztoc.com/54304a6698fe19d1_s.webp",
+    "publishedAt": "2026-12-30T21:10:13Z",
+    "author": null
+  },
+  {
+    "source": "Pypi.org",
+    "title": "cricketdatabase 1.0.0",
+    "description": "Official Python client for the Cricket Database API: cricket scorecards, ball by ball data, live scores, players, teams, grounds, records and analytics.",
+    "url": "https://pypi.org/project/cricketdatabase/1.0.0/",
+    "image": null,
+    "publishedAt": "2026-12-30T19:46:21Z",
+    "author": null
+  },
+  {
+    "source": "Pypi.org",
+    "title": "cricketdatabase added to PyPI",
+    "description": "Official Python client for the Cricket Database API: cricket scorecards, ball by ball data, live scores, players, teams, grounds, records and analytics.",
+    "url": "https://pypi.org/project/cricketdatabase/",
+    "image": null,
+    "publishedAt": "2026-12-30T19:46:21Z",
+    "author": null
+  },
+  {
+    "source": "Yahoo Entertainment",
+    "title": "New Zealand great Kane Williamson knighted for services to cricket",
+    "description": "WELLINGTON, New Zealand (AP) — Former Black Caps captain Kane Williamson has been knighted for services to cricket in New Zealand's New Year's honors list — though he didn't believe it at first.Williamson dismissed letters informing him of his knighthood as “…",
+    "url": "https://sports.yahoo.com/cricket/articles/zealand-great-kane-williamson-knighted-193839349.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/939fb2854387ef4093be07fee09475540def6c7907cd189aef9ab2f3d61d4f56/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F69592b005e1c4c2dfec111ada6af0894.jpg",
+    "publishedAt": "2026-12-30T19:38:39Z",
+    "author": "Associated Press"
+  },
+  {
     "source": "Cricketnews.com",
     "title": "'There should be a template': R Ashwin reveals how India should manage Jasprit Bumrah's workload in international cricket",
     "description": "With Jasprit Bumrah struggling to maintain his workload amid injuries, former India spinner Ravichandran Ashwin reveals how India can manage his duties.",
@@ -124,68 +187,5 @@
     "image": "https://s.yimg.com/lo/mysterio/api/ed25763f0b8db436987836ce66ad940564e02a980de3c83b8395d8f619ca8f55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F57c618f49e0108386287bda027197836.jpg",
     "publishedAt": "2026-12-30T07:23:04Z",
     "author": "Abhilasha Aditi"
-  },
-  {
-    "source": "ABC News (AU)",
-    "title": "Steve Smith says he is unsure if this is his last MCG Test",
-    "description": "Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.",
-    "url": "https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678",
-    "image": "https://live-production.wcms.abc-cdn.net.au/d722b9349c7c7150a1caba4cc1073d21?impolicy=wcms_crop_resize&cropH=1918&cropW=3410&xPos=0&yPos=177&width=862&height=485",
-    "publishedAt": "2026-12-30T04:27:13Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Who made India stop and look in 2026? Here are our 10 Newsmakers of the year",
-    "description": "<p>From a 15-year-old cricket star to two new Chief Ministers, a landmark listing and a private rocket in orbit, here are the 10 names that shaped India's 2026. Who is your NewsMaker of 2026? Who did we miss? Tell us in the comments, and subscribe to The Econ…",
-    "url": "https://economictimes.indiatimes.com/news/india/who-made-india-stop-and-look-in-2026-here-are-our-10-newsmakers-of-the-year/videoshow/137158069.cms",
-    "image": "https://img.etimg.com/thumb/msid-137158069,width-1200,height-900,overlay-economictimes/news/india/who-made-india-stop-and-look-in-2026-here-are-our-10-newsmakers-of-the-year.jpg",
-    "publishedAt": "2026-12-30T04:15:04Z",
-    "author": "ET Online"
-  },
-  {
-    "source": "CNA",
-    "title": "'Unrelenting' storms set to slam California",
-    "description": "LOS ANGELES: California on Tuesday (Dec 30) was buckling up for a week of extreme weather against the backdrop of El Nino, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain snow.The National We…",
-    "url": "https://www.channelnewsasia.com/world/unrelenting-storms-set-slam-california-6741856",
-    "image": "https://dam.mediacorp.sg/image/upload/s--iuUTRM8a--/c_crop,h_1125,w_1999,x_1,y_104/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/30/ap26364094233770.jpg?itok=iGLdyUWM",
-    "publishedAt": "2026-12-30T03:26:47Z",
-    "author": null
-  },
-  {
-    "source": "The Times of India",
-    "title": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls meeting Virat Kohli in Rishikesh, says \"He has a spiritual side to him\"",
-    "description": "On Kaun Banega Crorepati, Amitabh Bachchan told junior contestant Prince that he had met Virat Kohli in Rishikesh. After Prince shared his admiration for the cricketer, Bachchan described Kohli’s support for events, particularly sports initiatives, and mentio…",
-    "url": "https://timesofindia.indiatimes.com/tv/news/hindi/kaun-banega-crorepati-18-amitabh-bachchan-recalls-meeting-virat-kohli-in-rishikesh-says-he-has-a-spiritual-side-to-him/articleshow/137156842.cms",
-    "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137156895/137156895.jpg",
-    "publishedAt": "2026-12-30T03:03:19Z",
-    "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
-  },
-  {
-    "source": "Yahoo Entertainment",
-    "title": "Australia is 323-7 at lunch on the 5th day, leading New Zealand by 177 runs in the 3rd cricket test",
-    "description": "MELBOURNE, Australia (AP) — Steve Smith fell short of his first century in almost 12 months in a blow to Australia’s chances of saving the third cricket test against New Zealand on Wednesday.In what could be his final innings at the Melbourne Cricket Ground, …",
-    "url": "https://sports.yahoo.com/cricket/articles/australia-323-7-lunch-5th-021818610.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/d44093980338e3c60ee5fb34acd715fe87a3b37d155965d2b577e6ee229510f4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F428ed041fbe486c515344bdf01127355.jpg",
-    "publishedAt": "2026-12-30T02:18:18Z",
-    "author": "Associated Press"
-  },
-  {
-    "source": "CNA",
-    "title": "Australia build lead to 177 runs in third test v New Zealand",
-    "description": "MELBOURNE, Dec 30 : New Zealand took three wickets early on day five of the third test as Australia went to lunch at 323 for seven, holding a lead of 177 runs at the Melbourne Cricket Ground to leave the match hanging in the balance on Wednesday.• Matt Henry,…",
-    "url": "https://www.channelnewsasia.com/sport/australia-build-lead-177-runs-in-third-test-v-new-zealand-6742256",
-    "image": "https://dam.mediacorp.sg/image/upload/s--Nc-TVmWl--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T015509Z_1_LYNXMPEMBT02Z_RTROPTP_3_CRICKET-ASHES.JPG?itok=1fiTGGcd",
-    "publishedAt": "2026-12-30T01:53:32Z",
-    "author": null
-  },
-  {
-    "source": "The Punch",
-    "title": "Cricket: Nigeria U-19 girls storm India camp ahead of World Cup",
-    "description": "Nigeria’s U-19 women’s cricket team are in India for a two-week camp ahead of the 2027 ICC U-19 Women’s T20 World Cup, aiming to beat their sixth-place fin\n\nRead More: https://punchng.com/cricket-nigeria-u-19-girls-storm-india-camp-ahead-of-world-cup/",
-    "url": "https://punchng.com/cricket-nigeria-u-19-girls-storm-india-camp-ahead-of-world-cup/",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/29202840/Cricket-U19_1798572520.webp",
-    "publishedAt": "2026-12-30T00:24:43Z",
-    "author": "Abiodun Adewale"
   }
 ]
